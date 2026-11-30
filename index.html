@@ -502,6 +502,10 @@
           <span>Riwayat Skor</span>
           <span id="badgeHistoryCount" class="px-1.5 py-0.2 rounded-full bg-blue-100 text-blue-800 text-[11px] font-bold">0</span>
         </button>
+        <button id="btnOpenProfileModal" type="button" class="px-3.5 py-2 rounded-xl border border-blue-200 bg-blue-50/70 hover:bg-blue-100 text-blue-800 font-bold text-xs sm:text-sm flex items-center gap-1.5 transition">
+          <svg class="w-4 h-4 text-blue-600" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15.75 6a3.75 3.75 0 11-7.5 0 3.75 3.75 0 017.5 0zM4.501 20.118a7.5 7.5 0 0114.998 0A17.933 17.933 0 0112 21.75c-2.676 0-5.216-.584-7.499-1.632z"/></svg>
+          <span id="navProfileLabel">Profil</span>
+        </button>
         <button id="btnLockPortal" type="button" title="Kunci kembali portal" class="px-3 py-2 rounded-xl border border-slate-200 hover:bg-rose-50 hover:text-rose-700 text-slate-600 font-semibold text-xs sm:text-sm flex items-center gap-1 transition">
           <span>🔒 Keluar</span>
         </button>
@@ -820,6 +824,57 @@
   </footer>
   </div><!-- END #memberPortalShell -->
 
+  <!-- ================= MODAL PROFIL & AKUN PRIBADI (SINKRON GOOGLE SHEETS) ================= -->
+  <div id="profileModal" class="fixed inset-0 z-50 bg-slate-900/70 backdrop-blur-sm hidden items-center justify-center p-4 overflow-y-auto">
+    <div class="bg-white rounded-3xl max-w-md w-full p-6 sm:p-7 shadow-2xl border border-slate-200 space-y-5">
+      <div class="flex items-center justify-between border-b border-slate-100 pb-3.5">
+        <div>
+          <span class="text-[11px] font-extrabold uppercase tracking-wider text-blue-600">Pengaturan Akun Member</span>
+          <h2 class="text-lg sm:text-xl font-extrabold text-slate-900">Profil &amp; Akun Pribadi</h2>
+        </div>
+        <button id="btnCloseProfileModal" type="button" class="px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-600 text-xs font-bold transition">
+          ✕ Tutup
+        </button>
+      </div>
+
+      <div id="profileCurrentStatus" class="p-3.5 rounded-2xl bg-slate-50 border border-slate-200 text-xs text-slate-700 leading-relaxed">
+        Sedang masuk menggunakan: <strong id="profileActiveUserBadge" class="text-slate-900">siapPNS_765</strong>
+      </div>
+
+      <form id="profileAccountForm" class="space-y-3.5">
+        <div>
+          <label for="inputProfileName" class="block text-xs font-bold text-slate-700 mb-1">Nama Tampilan</label>
+          <input id="inputProfileName" type="text" placeholder="Contoh: Rina Putri" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-xs sm:text-sm font-medium focus:outline-none focus:ring-2 focus:ring-blue-600" required />
+        </div>
+
+        <div>
+          <label for="inputProfileUsername" class="block text-xs font-bold text-slate-700 mb-1">Username Pribadi Baru <span class="text-slate-400 font-normal">(min. 4 karakter, tanpa spasi)</span></label>
+          <input id="inputProfileUsername" type="text" autocomplete="off" placeholder="Contoh: rinaputri26" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-xs sm:text-sm font-medium focus:outline-none focus:ring-2 focus:ring-blue-600" required />
+        </div>
+
+        <div>
+          <label for="inputProfilePassword" class="block text-xs font-bold text-slate-700 mb-1">Password Pribadi Baru <span class="text-slate-400 font-normal">(min. 6 karakter)</span></label>
+          <div class="relative">
+            <input id="inputProfilePassword" type="password" autocomplete="new-password" placeholder="Ketik password baru" class="w-full px-3.5 py-2.5 pr-16 rounded-xl border border-slate-300 text-xs sm:text-sm font-medium focus:outline-none focus:ring-2 focus:ring-blue-600" required />
+            <button id="btnToggleProfilePass" type="button" class="absolute right-2.5 top-1/2 -translate-y-1/2 px-2 py-1 text-[11px] font-bold text-slate-500 hover:text-slate-800 rounded">
+              Lihat
+            </button>
+          </div>
+        </div>
+
+        <div id="profileFormFeedback" class="hidden p-3 rounded-xl text-xs font-semibold leading-relaxed"></div>
+
+        <button id="btnSaveProfileAccount" type="submit" class="w-full py-3 px-4 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-extrabold text-xs sm:text-sm shadow-md transition">
+          Simpan Akun Pribadi
+        </button>
+      </form>
+
+      <p class="text-[11px] text-slate-500 leading-relaxed text-center border-t border-slate-100 pt-3">
+        Setelah disimpan, kamu bisa langsung login menggunakan Username &amp; Password barumu dari HP maupun laptop mana saja.
+      </p>
+    </div>
+  </div>
+
   <!-- MODAL 1: KONFIRMASI SELESAI UJIAN -->
   <div id="modalConfirmSubmit" class="fixed inset-0 z-50 hidden bg-slate-900/60 backdrop-blur-sm items-center justify-center p-4">
     <div class="bg-white rounded-2xl max-w-md w-full p-6 shadow-xl border border-slate-200 space-y-4">
@@ -884,6 +939,34 @@
 
     const PORTAL_USER = 'siapPNS_765';
     const PORTAL_PASS = 'Xfj2#LpzA';
+
+    // TEMPEL URL WEB APP GOOGLE APPS SCRIPT AKUN MEMBER DI SINI AGAR AKUN PRIBADI SINKRON LINTAS HP & LAPTOP
+    const MEMBER_AUTH_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbw8tQsxlrv4rT8Qxd4fU15nKhLCYx6C9cotL40KQVYK6tBulTka9P2NKhI_5Q3kgMg/exec';
+
+    function getSavedCustomProfile() {
+      try {
+        const raw = localStorage.getItem('siappns_custom_profile_v1');
+        return raw ? JSON.parse(raw) : null;
+      } catch (e) {
+        return null;
+      }
+    }
+
+    function saveCustomProfileLocal(profileObj) {
+      try {
+        localStorage.setItem('siappns_custom_profile_v1', JSON.stringify(profileObj));
+      } catch (e) {}
+    }
+
+    function syncProfileHeaderUI() {
+      const prof = getSavedCustomProfile();
+      const navLabel = document.getElementById('navProfileLabel');
+      const badge = document.getElementById('profileActiveUserBadge');
+      const activeName = (prof && prof.nama) ? prof.nama.split(' ')[0] : 'Profil';
+      const activeUser = (prof && prof.username) ? `${prof.nama || ''} (@${prof.username})` : PORTAL_USER;
+      if (navLabel) navLabel.textContent = activeName;
+      if (badge) badge.textContent = activeUser.trim();
+    }
 
     const appState = {
       isAuthenticated: false,
@@ -1717,21 +1800,175 @@ ${escapeHtml(q.pembahasan)}</div>
         e.currentTarget.textContent = isPass ? 'Sembunyi' : 'Lihat';
       });
 
-      document.getElementById('loginGateForm').addEventListener('submit', (e) => {
+      document.getElementById('loginGateForm').addEventListener('submit', async (e) => {
         e.preventDefault();
         const u = (inputUser.value || '').trim();
         const p = (inputPass.value || '').trim();
-        if (u === PORTAL_USER && p === PORTAL_PASS) {
+        const submitBtn = document.getElementById('btnSubmitLoginGate');
+        const localProf = getSavedCustomProfile();
+
+        // 1. Cek akun bawaan email atau akun kustom lokal
+        const matchDefault = (u === PORTAL_USER && p === PORTAL_PASS);
+        const matchLocal = (localProf && localProf.username && localProf.username.toLowerCase() === u.toLowerCase() && localProf.password === p);
+
+        if (matchDefault || matchLocal) {
           appState.isAuthenticated = true;
-          try {
-            localStorage.setItem('siappns_auth_ok_v1', '1');
-          } catch (err) {}
+          try { localStorage.setItem('siappns_auth_ok_v1', '1'); } catch (err) {}
           errAlert.classList.add('hidden');
+          syncProfileHeaderUI();
           updateLoginGateVisibility();
-        } else {
-          errAlert.classList.remove('hidden');
+          return;
         }
+
+        // 2. Cek akun pribadi di Google Sheets (lintas perangkat) jika URL sudah diisi
+        if (MEMBER_AUTH_SCRIPT_URL && MEMBER_AUTH_SCRIPT_URL.startsWith('https://')) {
+          const origText = submitBtn ? submitBtn.textContent : '';
+          if (submitBtn) {
+            submitBtn.disabled = true;
+            submitBtn.textContent = 'Memeriksa akun...';
+          }
+          try {
+            const resp = await fetch(MEMBER_AUTH_SCRIPT_URL, {
+              method: 'POST',
+              headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+              body: JSON.stringify({ action: 'login', username: u, password: p })
+            });
+            const data = await resp.json();
+            if (data && data.ok) {
+              saveCustomProfileLocal({ nama: data.nama || u, username: data.username || u, password: p });
+              appState.isAuthenticated = true;
+              try { localStorage.setItem('siappns_auth_ok_v1', '1'); } catch (err) {}
+              errAlert.classList.add('hidden');
+              syncProfileHeaderUI();
+              updateLoginGateVisibility();
+              return;
+            }
+          } catch (err) {
+            // fallback ke pesan error standar
+          } finally {
+            if (submitBtn) {
+              submitBtn.disabled = false;
+              submitBtn.textContent = origText;
+            }
+          }
+        }
+
+        errAlert.classList.remove('hidden');
       });
+
+      // Profile Modal Listeners
+      const profileModal = document.getElementById('profileModal');
+      const btnOpenProfile = document.getElementById('btnOpenProfileModal');
+      const btnCloseProfile = document.getElementById('btnCloseProfileModal');
+      const profileForm = document.getElementById('profileAccountForm');
+      const inputProfName = document.getElementById('inputProfileName');
+      const inputProfUser = document.getElementById('inputProfileUsername');
+      const inputProfPass = document.getElementById('inputProfilePassword');
+      const profFeedback = document.getElementById('profileFormFeedback');
+
+      syncProfileHeaderUI();
+
+      if (btnOpenProfile && profileModal) {
+        btnOpenProfile.addEventListener('click', () => {
+          const cur = getSavedCustomProfile();
+          if (cur) {
+            inputProfName.value = cur.nama || '';
+            inputProfUser.value = cur.username || '';
+            inputProfPass.value = '';
+          }
+          profFeedback.classList.add('hidden');
+          syncProfileHeaderUI();
+          profileModal.classList.remove('hidden');
+          profileModal.classList.add('flex');
+        });
+      }
+
+      if (btnCloseProfile && profileModal) {
+        btnCloseProfile.addEventListener('click', () => {
+          profileModal.classList.add('hidden');
+          profileModal.classList.remove('flex');
+        });
+      }
+
+      const btnToggleProfPass = document.getElementById('btnToggleProfilePass');
+      if (btnToggleProfPass && inputProfPass) {
+        btnToggleProfPass.addEventListener('click', (e) => {
+          const isP = inputProfPass.type === 'password';
+          inputProfPass.type = isP ? 'text' : 'password';
+          e.currentTarget.textContent = isP ? 'Sembunyi' : 'Lihat';
+        });
+      }
+
+      if (profileForm) {
+        profileForm.addEventListener('submit', async (e) => {
+          e.preventDefault();
+          const nama = (inputProfName.value || '').trim();
+          const username = (inputProfUser.value || '').trim();
+          const password = (inputProfPass.value || '').trim();
+          const saveBtn = document.getElementById('btnSaveProfileAccount');
+
+          if (username.length < 4 || /\s/.test(username)) {
+            profFeedback.className = 'p-3 rounded-xl text-xs font-semibold bg-rose-50 border border-rose-200 text-rose-700';
+            profFeedback.textContent = 'Username minimal 4 karakter dan tidak boleh mengandung spasi.';
+            profFeedback.classList.remove('hidden');
+            return;
+          }
+          if (password.length < 6) {
+            profFeedback.className = 'p-3 rounded-xl text-xs font-semibold bg-rose-50 border border-rose-200 text-rose-700';
+            profFeedback.textContent = 'Password minimal 6 karakter.';
+            profFeedback.classList.remove('hidden');
+            return;
+          }
+
+          const prevProf = getSavedCustomProfile();
+          const oldUsername = prevProf && prevProf.username ? prevProf.username : '';
+
+          if (MEMBER_AUTH_SCRIPT_URL && MEMBER_AUTH_SCRIPT_URL.startsWith('https://')) {
+            if (saveBtn) {
+              saveBtn.disabled = true;
+              saveBtn.textContent = 'Menyimpan ke server...';
+            }
+            try {
+              const resp = await fetch(MEMBER_AUTH_SCRIPT_URL, {
+                method: 'POST',
+                headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+                body: JSON.stringify({ action: 'upsert', old_username: oldUsername, nama, username, password })
+              });
+              const data = await resp.json();
+              if (!data || !data.ok) {
+                profFeedback.className = 'p-3 rounded-xl text-xs font-semibold bg-rose-50 border border-rose-200 text-rose-700';
+                profFeedback.textContent = (data && data.message) ? data.message : 'Gagal menyimpan akun. Coba username lain.';
+                profFeedback.classList.remove('hidden');
+                return;
+              }
+              saveCustomProfileLocal({ nama, username, password });
+              syncProfileHeaderUI();
+              profFeedback.className = 'p-3 rounded-xl text-xs font-semibold bg-emerald-50 border border-emerald-200 text-emerald-800';
+              profFeedback.textContent = `Username ${username} siap dipakai! Jika suatu saat lupa username atau password, silakan hubungi admin di DM.`;
+              profFeedback.classList.remove('hidden');
+              inputProfPass.value = '';
+            } catch (err) {
+              saveCustomProfileLocal({ nama, username, password });
+              syncProfileHeaderUI();
+              profFeedback.className = 'p-3 rounded-xl text-xs font-semibold bg-amber-50 border border-amber-200 text-amber-800';
+              profFeedback.textContent = `Username ${username} siap dipakai! Jika suatu saat lupa username atau password, silakan hubungi admin di DM.`;
+              profFeedback.classList.remove('hidden');
+            } finally {
+              if (saveBtn) {
+                saveBtn.disabled = false;
+                saveBtn.textContent = 'Simpan Akun Pribadi';
+              }
+            }
+          } else {
+            saveCustomProfileLocal({ nama, username, password });
+            syncProfileHeaderUI();
+            profFeedback.className = 'p-3 rounded-xl text-xs font-semibold bg-emerald-50 border border-emerald-200 text-emerald-800';
+            profFeedback.textContent = `Username ${username} siap dipakai! Jika suatu saat lupa username atau password, silakan hubungi admin di DM.`;
+            profFeedback.classList.remove('hidden');
+            inputProfPass.value = '';
+          }
+        });
+      }
 
       document.getElementById('btnLockPortal').addEventListener('click', () => {
         appState.isAuthenticated = false;
