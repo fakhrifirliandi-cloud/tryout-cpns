@@ -1,0 +1,619 @@
+{
+  "id": "latihan-tiu-2",
+  "judul": "Latihan Bab TIU - Paket 2 (35 Soal)",
+  "kategori": "latihan_bab",
+  "deskripsi": "Latihan fokus 35 soal TIU HOTS Kisi-Kisi 2026 lengkap dengan trik cepat & figural SVG.",
+  "durasi_menit": 35,
+  "jumlah_soal": 35,
+  "soal": [
+    {
+      "no": 1,
+      "subtes": "TIU",
+      "topik": "Verbal - Penalaran Induktif (Memperkuat Simpulan) [BARU 2026]",
+      "soal": "Dinas Kependudukan Kabupaten X meluncurkan layanan antrean daring lewat pesan WhatsApp. Setelah tiga bulan, rata-rata waktu tunggu warga di loket turun dari 65 menit menjadi 22 menit. Kepala dinas menyimpulkan bahwa sistem antrean daring tersebut merupakan penyebab utama turunnya waktu tunggu.\nInformasi manakah yang PALING MEMPERKUAT simpulan kepala dinas tersebut?",
+      "opsi": {
+        "A": "Warga yang datang pagi hari biasanya membawa berkas yang lebih lengkap.",
+        "B": "Jumlah petugas loket dan rata-rata jumlah pemohon harian sebelum dan sesudah penerapan antrean daring tercatat hampir sama.",
+        "C": "Waktu operasional kantor sempat dikurangi satu jam selama dua minggu terakhir apabila kondisi pendukung lainnya tetap sama sesuai pola kejadian yang diamati sebelumnya.",
+        "D": "Kabupaten tetangga juga berencana membeli perangkat komputer baru tahun depan.",
+        "E": "Sebagian besar warga Kabupaten X menyukai tampilan warna baru ruang tunggu kantor sesuai pola kejadian yang diamati sebelumnya."
+      },
+      "kunci": "B",
+      "inti_soal": "Penalaran Induktif (memperkuat hubungan sebab-akibat dengan menyingkirkan faktor perancu lain).",
+      "trik_cepat": "Trik 3 Tanda Bahaya Mentor: Coret opsi yang pakai kata mutlak (pasti/semua/selalu), menambah cerita di luar teks, atau melompat skala. Untuk MEMPERKUAT sebab-akibat X -> Y, cari bukti bahwa faktor lain (jumlah petugas & jumlah pemohon) TIDAK berubah!.",
+      "pembahasan": "📌 Inti Soal (Verbal - Penalaran Induktif (Memperkuat Simpulan) [BARU 2026]): Penalaran Induktif (memperkuat hubungan sebab-akibat dengan menyingkirkan faktor perancu lain).\n✅ Kunci Jawaban: Opsi B — Jika jumlah petugas dan jumlah pemohon harian tetap sama, maka penurunan waktu tunggu dari 65 ke 22 menit bukan disebabkan berkurangnya pengunjung atau bertambahnya petugas, melainkan kuat disebabkan oleh sistem antrean daring tersebut.\n🔍 Evaluasi & Eliminasi Opsi Lain:\n• Opsi A (Salah): \"Warga yang datang pagi hari biasanya membawa berkas yang lebih lengkap.\" — Tergolong pengecoh (mengandung klaim mutlak, asumsi di luar data teks, atau tidak menjawab hubungan sebab-akibat yang diuji).\n• Opsi C (Salah): \"Waktu operasional kantor sempat dikurangi satu jam selama dua minggu ter...\" — Tergolong pengecoh (mengandung klaim mutlak, asumsi di luar data teks, atau tidak menjawab hubungan sebab-akibat yang diuji).\n• Opsi D (Salah): \"Kabupaten tetangga juga berencana membeli perangkat komputer baru tahun ...\" — Tergolong pengecoh (mengandung klaim mutlak, asumsi di luar data teks, atau tidak menjawab hubungan sebab-akibat yang diuji).\n• Opsi E (Salah): \"Sebagian besar warga Kabupaten X menyukai tampilan warna baru ruang tung...\" — Tergolong pengecoh (mengandung klaim mutlak, asumsi di luar data teks, atau tidak menjawab hubungan sebab-akibat yang diuji)."
+    },
+    {
+      "no": 2,
+      "subtes": "TIU",
+      "topik": "Verbal - Penalaran Induktif (Memperlemah Simpulan) [BARU 2026]",
+      "soal": "Sebuah survei menunjukkan bahwa pegawai yang rutin minum kopi di pagi hari memiliki rata-rata penyelesaian tugas 18% lebih tinggi dibandingkan pegawai yang tidak minum kopi. Seorang pengamat menyimpulkan bahwa minum kopi secara langsung meningkatkan kecepatan kerja pegawai.\nInformasi manakah yang PALING MEMPERLEMAH simpulan pengamat tersebut?",
+      "opsi": {
+        "A": "Harga kopi di kantin kantor mengalami kenaikan tipis bulan ini.",
+        "B": "Kopi yang diminum pegawai berasal dari biji kopi lokal nusantara.",
+        "C": "Beberapa pegawai yang tidak minum kopi lebih memilih minum teh hangat apabila kondisi pendukung lainnya tetap sama.",
+        "D": "Sebagian besar peminum kopi dalam survei tersebut adalah pegawai senior berpengalaman yang memang sudah terbiasa menyelesaikan tugas lebih cepat.",
+        "E": "Pegawai yang minum kopi umumnya juga meminum air putih saat siang hari berdasarkan informasi yang tersedia pada kasus."
+      },
+      "kunci": "D",
+      "inti_soal": "Penalaran Induktif (memperlemah simpulan kausal dengan menghadirkan variabel perancu / confounding factor).",
+      "trik_cepat": "Trik 3 Tanda Bahaya Mentor: Coret opsi yang pakai kata mutlak (pasti/semua/selalu), menambah cerita di luar teks, atau melompat skala. Untuk MEMPERLEMAH X -> Y, cari penyebab alternatif lain yang lebih masuk akal (di sini: senioritas/pengalaman, bukan kopinya!).",
+      "pembahasan": "📌 Inti Soal (Verbal - Penalaran Induktif (Memperlemah Simpulan) [BARU 2026]): Penalaran Induktif (memperlemah simpulan kausal dengan menghadirkan variabel perancu / confounding factor).\n✅ Kunci Jawaban: Opsi D — Jika kelompok peminum kopi didominasi pegawai senior yang memang berpengalaman, maka kecepatan kerja 18% lebih tinggi kemungkinan besar disebabkan oleh pengalaman kerja, bukan semata-mata karena minum kopi.\n🔍 Evaluasi & Eliminasi Opsi Lain:\n• Opsi A (Salah): \"Harga kopi di kantin kantor mengalami kenaikan tipis bulan ini.\" — Tergolong pengecoh (mengandung klaim mutlak, asumsi di luar data teks, atau tidak menjawab hubungan sebab-akibat yang diuji).\n• Opsi B (Salah): \"Kopi yang diminum pegawai berasal dari biji kopi lokal nusantara.\" — Tergolong pengecoh (mengandung klaim mutlak, asumsi di luar data teks, atau tidak menjawab hubungan sebab-akibat yang diuji).\n• Opsi C (Salah): \"Beberapa pegawai yang tidak minum kopi lebih memilih minum teh hangat ap...\" — Tergolong pengecoh (mengandung klaim mutlak, asumsi di luar data teks, atau tidak menjawab hubungan sebab-akibat yang diuji).\n• Opsi E (Salah): \"Pegawai yang minum kopi umumnya juga meminum air putih saat siang hari b...\" — Tergolong pengecoh (mengandung klaim mutlak, asumsi di luar data teks, atau tidak menjawab hubungan sebab-akibat yang diuji)."
+    },
+    {
+      "no": 3,
+      "subtes": "TIU",
+      "topik": "Verbal - Penalaran Induktif (Generalisasi dari Data) [BARU 2026]",
+      "soal": "Data evaluasi di lima balai pelatihan kerja menunjukkan pola berikut: setiap kali porsi praktik lapangan dinaikkan di atas 60% dari total jam pelatihan, tingkat keterserapan lulusan di dunia kerja dalam 6 bulan selalu melampaui 80%. Sebaliknya, pada kelas dengan porsi teori di atas 70%, tingkat keterserapan tidak pernah mencapai 55%.\nGeneralisasi atau perkiraan yang PALING DIDUKUNG oleh data tersebut adalah...",
+      "opsi": {
+        "A": "Biaya penyelenggaraan kelas praktik selalu lebih murah daripada kelas teori dalam konteks situasi yang dijelaskan di atas.",
+        "B": "Seluruh lulusan balai pelatihan kerja pasti diterima kerja dalam waktu satu bulan apabila kondisi pendukung lainnya tetap sama.",
+        "C": "Peningkatan proporsi praktik lapangan berpeluang besar mendorong lebih tingginya serapan kerja lulusan.",
+        "D": "Materi teori sama sekali tidak dibutuhkan dalam pelatihan kerja.",
+        "E": "Peserta kelas teori memiliki motivasi belajar yang lebih rendah."
+      },
+      "kunci": "C",
+      "inti_soal": "Menarik generalisasi induktif yang proporsional (tidak ekstrem/berlebihan) dari sekumpulan data empiris.",
+      "trik_cepat": "Trik 3 Tanda Bahaya Mentor: Coret opsi yang pakai kata mutlak (pasti/semua/selalu), menambah cerita di luar teks, atau melompat skala. Eliminasi opsi ekstrem ('sama sekali tidak', 'pasti', 'seluruh'). Pilih kalimat probabilistik yang setia pada data ('berpeluang besar mendorong').",
+      "pembahasan": "📌 Inti Soal (Verbal - Penalaran Induktif (Generalisasi dari Data) [BARU 2026]): Menarik generalisasi induktif yang proporsional (tidak ekstrem/berlebihan) dari sekumpulan data empiris.\n✅ Kunci Jawaban: Opsi C — Data dari lima balai pelatihan secara konsisten memperlihatkan korelasi positif antara tingginya porsi praktik lapangan dan serapan kerja. jawaban yang benar merumuskan generalisasi secara tepat tanpa melampaui data.\n🔍 Evaluasi & Eliminasi Opsi Lain:\n• Opsi A (Salah): \"Biaya penyelenggaraan kelas praktik selalu lebih murah daripada kelas te...\" — Tergolong pengecoh (mengandung klaim mutlak, asumsi di luar data teks, atau tidak menjawab hubungan sebab-akibat yang diuji).\n• Opsi B (Salah): \"Seluruh lulusan balai pelatihan kerja pasti diterima kerja dalam waktu s...\" — Tergolong pengecoh (mengandung klaim mutlak, asumsi di luar data teks, atau tidak menjawab hubungan sebab-akibat yang diuji).\n• Opsi D (Salah): \"Materi teori sama sekali tidak dibutuhkan dalam pelatihan kerja.\" — Tergolong pengecoh (mengandung klaim mutlak, asumsi di luar data teks, atau tidak menjawab hubungan sebab-akibat yang diuji).\n• Opsi E (Salah): \"Peserta kelas teori memiliki motivasi belajar yang lebih rendah.\" — Tergolong pengecoh (mengandung klaim mutlak, asumsi di luar data teks, atau tidak menjawab hubungan sebab-akibat yang diuji)."
+    },
+    {
+      "no": 4,
+      "subtes": "TIU",
+      "topik": "Verbal - Penalaran Induktif (Penjelasan Paling Berpeluang Benar) [BARU 2026]",
+      "soal": "Selama dua tahun terakhir, jumlah pelamar yang gagal seleksi administrasi di instansi Z turun 40% meskipun jumlah total pendaftar naik dua kali lipat dan syarat dokumen tidak dipermudah.\nPenjelasan manakah yang PALING BERPELUANG BENAR untuk menerangkan fenomena tersebut?",
+      "opsi": {
+        "A": "Panitia seleksi tidak lagi memeriksa keaslian ijazah pelamar.",
+        "B": "Banyak pelamar tahun ini yang lupa menyelesaikan pendaftaran akun sesuai pola kejadian yang diamati sebelumnya.",
+        "C": "Kualitas jaringan internet nasional melambat selama masa pendaftaran dalam konteks situasi yang dijelaskan di atas.",
+        "D": "Persyaratan usia maksimal pelamar diturunkan lima tahun.",
+        "E": "Instansi Z menyediakan panduan visual detail, daftar periksa mandiri, dan fitur pratinjau berkas sebelum tombol kirim final."
+      },
+      "kunci": "E",
+      "inti_soal": "Memilih hipotesis penjelas terbaik (inference to the best explanation) atas paradoks data.",
+      "trik_cepat": "Trik 3 Tanda Bahaya Mentor: Coret opsi yang pakai kata mutlak (pasti/semua/selalu), menambah cerita di luar teks, atau melompat skala. Pendaftar naik 2x, syarat tetap ketat, tapi yang gagal turun 40% -> pasti ada perbaikan panduan/pencegahan kesalahan pelamar!.",
+      "pembahasan": "📌 Inti Soal (Verbal - Penalaran Induktif (Penjelasan Paling Berpeluang Benar) [BARU 2026]): Memilih hipotesis penjelas terbaik (inference to the best explanation) atas paradoks data.\n✅ Kunci Jawaban: Opsi E — Panduan visual, daftar periksa mandiri, dan pratinjau berkas secara langsung mencegah kesalahan teknis (salah format/salah unggah) sehingga angka kegagalan administrasi turun drastis meski syarat tetap ketat.\n🔍 Evaluasi & Eliminasi Opsi Lain:\n• Opsi A (Salah): \"Panitia seleksi tidak lagi memeriksa keaslian ijazah pelamar.\" — Tergolong pengecoh (mengandung klaim mutlak, asumsi di luar data teks, atau tidak menjawab hubungan sebab-akibat yang diuji).\n• Opsi B (Salah): \"Banyak pelamar tahun ini yang lupa menyelesaikan pendaftaran akun sesuai...\" — Tergolong pengecoh (mengandung klaim mutlak, asumsi di luar data teks, atau tidak menjawab hubungan sebab-akibat yang diuji).\n• Opsi C (Salah): \"Kualitas jaringan internet nasional melambat selama masa pendaftaran dal...\" — Tergolong pengecoh (mengandung klaim mutlak, asumsi di luar data teks, atau tidak menjawab hubungan sebab-akibat yang diuji).\n• Opsi D (Salah): \"Persyaratan usia maksimal pelamar diturunkan lima tahun.\" — Tergolong pengecoh (mengandung klaim mutlak, asumsi di luar data teks, atau tidak menjawab hubungan sebab-akibat yang diuji)."
+    },
+    {
+      "no": 5,
+      "subtes": "TIU",
+      "topik": "Verbal - Silogisme & Kontraposisi",
+      "soal": "Jika seorang pelamar dinyatakan lulus SKD, maka ia memenuhi nilai ambang batas TWK, TIU, dan TKP sekaligus masuk peringkat tiga kali formasi. Ternyata Raka tidak memenuhi nilai ambang batas TIU.\nSimpulan yang PASTI BENAR adalah...",
+      "opsi": {
+        "A": "Raka tetap lulus SKD jika skor totalnya di atas 400.",
+        "B": "Raka pasti tidak memenuhi ambang batas TWK dan TKP.",
+        "C": "Semua pelamar yang lulus SKD memiliki skor TIU di atas 120.",
+        "D": "Raka tidak dinyatakan lulus SKD.",
+        "E": "Raka masuk peringkat tiga kali formasi namun gagal di SKB."
+      },
+      "kunci": "D",
+      "inti_soal": "Modus Tollens dengan konjungsi: P -> (Q dan R); ~Q berarti ~(Q dan R), maka ~P.",
+      "trik_cepat": "Trik Cepat TIU: Syarat lulus pakai kata DAN (ketiganya wajib). Gagal satu saja (TIU) -> pasti tidak lulus SKD.",
+      "pembahasan": "📌 Inti Soal (Verbal - Silogisme & Kontraposisi): Modus Tollens dengan konjungsi: P -> (Q dan R); ~Q berarti ~(Q dan R), maka ~P.\n✅ Kunci Jawaban: Opsi D — Karena lulus SKD mensyaratkan pemenuhan ketiga ambang batas sekaligus, kegagalan Raka di TIU otomatis menggugurkan syarat akibat sehingga Raka pasti tidak lulus SKD.\n🔍 Evaluasi & Eliminasi Opsi Lain:\n• Opsi A (Salah): \"Raka tetap lulus SKD jika skor totalnya di atas 400.\" — Tidak memenuhi seluruh premis/syarat logika yang ditetapkan dalam soal.\n• Opsi B (Salah): \"Raka pasti tidak memenuhi ambang batas TWK dan TKP.\" — Tidak memenuhi seluruh premis/syarat logika yang ditetapkan dalam soal.\n• Opsi C (Salah): \"Semua pelamar yang lulus SKD memiliki skor TIU di atas 120.\" — Tidak memenuhi seluruh premis/syarat logika yang ditetapkan dalam soal.\n• Opsi E (Salah): \"Raka masuk peringkat tiga kali formasi namun gagal di SKB.\" — Tidak memenuhi seluruh premis/syarat logika yang ditetapkan dalam soal."
+    },
+    {
+      "no": 6,
+      "subtes": "TIU",
+      "topik": "Verbal - Silogisme Kuantor",
+      "soal": "Semua peserta yang memilih menggunakan nilai SKD 2024 tidak diperkenankan mengikuti ujian SKD 2026. Sebagian pelamar formasi Analis Kebijakan memilih menggunakan nilai SKD 2024.\nSimpulan yang sah adalah...",
+      "opsi": {
+        "A": "Semua peserta ujian SKD 2026 adalah pelamar Analis Kebijakan.",
+        "B": "Sebagian pelamar formasi Analis Kebijakan tidak diperkenankan mengikuti ujian SKD 2026.",
+        "C": "Tidak ada pelamar Analis Kebijakan yang mengikuti ujian SKD 2026.",
+        "D": "Sebagian peserta yang tidak mengikuti ujian SKD 2026 bukan pelamar Analis Kebijakan.",
+        "E": "Semua pelamar formasi Analis Kebijakan tidak mengikuti ujian SKD 2026."
+      },
+      "kunci": "B",
+      "inti_soal": "Silogisme kombinasi 'Semua A adalah B' dan 'Sebagian C adalah A' -> 'Sebagian C adalah B'.",
+      "trik_cepat": "Trik Cepat TIU: Coret term tengah ('memilih menggunakan nilai SKD 2024'): Sebagian pelamar Analis Kebijakan + tidak diperkenankan ikut SKD 2026.",
+      "pembahasan": "📌 Inti Soal (Verbal - Silogisme Kuantor): Silogisme kombinasi 'Semua A adalah B' dan 'Sebagian C adalah A' -> 'Sebagian C adalah B'.\n✅ Kunci Jawaban: Opsi B — Dengan menghilangkan term tengah yang identik pada kedua premis, kesimpulan sahnya adalah sebagian pelamar formasi Analis Kebijakan tidak diperkenankan mengikuti ujian SKD 2026.\n🔍 Evaluasi & Eliminasi Opsi Lain:\n• Opsi A (Salah): \"Semua peserta ujian SKD 2026 adalah pelamar Analis Kebijakan.\" — Tidak memenuhi seluruh premis/syarat logika yang ditetapkan dalam soal.\n• Opsi C (Salah): \"Tidak ada pelamar Analis Kebijakan yang mengikuti ujian SKD 2026.\" — Tidak memenuhi seluruh premis/syarat logika yang ditetapkan dalam soal.\n• Opsi D (Salah): \"Sebagian peserta yang tidak mengikuti ujian SKD 2026 bukan pelamar Anali...\" — Tidak memenuhi seluruh premis/syarat logika yang ditetapkan dalam soal.\n• Opsi E (Salah): \"Semua pelamar formasi Analis Kebijakan tidak mengikuti ujian SKD 2026.\" — Tidak memenuhi seluruh premis/syarat logika yang ditetapkan dalam soal."
+    },
+    {
+      "no": 7,
+      "subtes": "TIU",
+      "topik": "Verbal - Ingkaran Implikasi",
+      "soal": "Pernyataan: \"Jika sistem antrean diperbarui, maka waktu layanan lebih cepat dan kepuasan warga meningkat.\"\nIngkaran (negasi) yang tepat dari pernyataan tersebut adalah...",
+      "opsi": {
+        "A": "Sistem antrean diperbarui dan waktu layanan lebih cepat.",
+        "B": "Jika sistem antrean tidak diperbarui, maka waktu layanan tidak lebih cepat.",
+        "C": "Sistem antrean diperbarui, tetapi waktu layanan tidak lebih cepat atau kepuasan warga tidak meningkat.",
+        "D": "Sistem antrean tidak diperbarui dan kepuasan warga tidak meningkat.",
+        "E": "Waktu layanan lebih cepat meskipun sistem antrean tidak diperbarui."
+      },
+      "kunci": "C",
+      "inti_soal": "Hukum negasi implikasi ~(P -> (Q ^ R)) ≡ P ^ (~Q v ~R).",
+      "trik_cepat": "Trik Cepat TIU: Ingkaran 'Jika P maka (Q DAN R)' = 'P terjadi, TETAPI (tidak Q ATAU tidak R)'.",
+      "pembahasan": "📌 Inti Soal (Verbal - Ingkaran Implikasi): Hukum negasi implikasi ~(P -> (Q ^ R)) ≡ P ^ (~Q v ~R).\n✅ Kunci Jawaban: Opsi C — Negasi dari P -> (Q ∧ R) adalah P ∧ ~(Q ∧ R). Menurut hukum De Morgan, ~(Q ∧ R) ekuivalen dengan (~Q ∨ ~R). Jadi ingkarannya adalah sistem antrean diperbarui, tetapi waktu layanan tidak lebih cepat atau kepuasan warga tidak meningkat.\n🔍 Evaluasi & Eliminasi Opsi Lain:\n• Opsi A (Salah): \"Sistem antrean diperbarui dan waktu layanan lebih cepat.\" — Tidak memenuhi seluruh premis/syarat logika yang ditetapkan dalam soal.\n• Opsi B (Salah): \"Jika sistem antrean tidak diperbarui, maka waktu layanan tidak lebih cep...\" — Tidak memenuhi seluruh premis/syarat logika yang ditetapkan dalam soal.\n• Opsi D (Salah): \"Sistem antrean tidak diperbarui dan kepuasan warga tidak meningkat.\" — Tidak memenuhi seluruh premis/syarat logika yang ditetapkan dalam soal.\n• Opsi E (Salah): \"Waktu layanan lebih cepat meskipun sistem antrean tidak diperbarui.\" — Tidak memenuhi seluruh premis/syarat logika yang ditetapkan dalam soal."
+    },
+    {
+      "no": 8,
+      "subtes": "TIU",
+      "topik": "Verbal - Penalaran Analitis (Kombinasi Paling Hemat)",
+      "soal": "Seorang peserta ingin membeli 3 modul (TWK, TIU, TKP) dengan anggaran maksimal Rp110.000. Harga satuan: TWK Rp45.000, TIU Rp50.000, TKP Rp40.000. Tersedia Paket Bundling A (TWK + TIU) seharga Rp65.000 dan Paket Bundling B (TIU + TKP) seharga Rp70.000.\nKombinasi pembelian manakah yang PALING HEMAT sekaligus memenuhi anggaran untuk mendapatkan ketiga modul tersebut?",
+      "opsi": {
+        "A": "Membeli Paket Bundling A dan Paket Bundling B sekaligus",
+        "B": "Membeli Paket Bundling A ditambah TKP satuan",
+        "C": "Membeli Paket Bundling B ditambah TWK satuan sesuai pola kejadian yang diamati sebelumnya",
+        "D": "Membeli ketiga modul secara satuan",
+        "E": "Semua kombinasi melebihi anggaran Rp110.000"
+      },
+      "kunci": "B",
+      "inti_soal": "Evaluasi kombinasi biaya paling hemat (materi analitis CPNS 2026).",
+      "trik_cepat": "Trik Cepat TIU: Hitung cepat: Satuan = 135rb; A + TKP = 65 + 40 = 105rb (memenuhi!); B + TWK = 70 + 45 = 115rb.",
+      "pembahasan": "📌 Inti Soal (Verbal - Penalaran Analitis (Kombinasi Paling Hemat)): Evaluasi kombinasi biaya paling hemat (materi analitis CPNS 2026).\n✅ Kunci Jawaban: Opsi B — Bandingkan total biaya: (A) Satuan = 45rb + 50rb + 40rb = Rp135.000; (B) Bundling A + TKP = 65rb + 40rb = Rp105.000; (C) Bundling B + TWK = 70rb + 45rb = Rp115.000; (D) A + B = Rp135.000. Jadi kombinasi paling hemat yang masuk anggaran adalah jawaban yang benar (Rp105.000).\n🔍 Evaluasi & Eliminasi Opsi Lain:\n• Opsi A (Salah): \"Membeli Paket Bundling A dan Paket Bundling B sekaligus\" — Tidak memenuhi seluruh premis/syarat logika yang ditetapkan dalam soal.\n• Opsi C (Salah): \"Membeli Paket Bundling B ditambah TWK satuan sesuai pola kejadian yang d...\" — Tidak memenuhi seluruh premis/syarat logika yang ditetapkan dalam soal.\n• Opsi D (Salah): \"Membeli ketiga modul secara satuan\" — Tidak memenuhi seluruh premis/syarat logika yang ditetapkan dalam soal.\n• Opsi E (Salah): \"Semua kombinasi melebihi anggaran Rp110.000\" — Tidak memenuhi seluruh premis/syarat logika yang ditetapkan dalam soal."
+    },
+    {
+      "no": 9,
+      "subtes": "TIU",
+      "topik": "Verbal - Penalaran Analitis (Jadwal Mingguan)",
+      "soal": "Empat pelatihan (P, Q, R, S) dijadwalkan pada hari Senin sampai Kamis (satu pelatihan per hari):\n• P dilaksanakan sebelum R.\n• Q dilaksanakan tepat satu hari setelah S.\n• R bukan dilaksanakan pada hari Selasa.\nJika S dilaksanakan pada hari Senin, pelatihan apakah yang dilaksanakan pada hari Kamis?",
+      "opsi": {
+        "A": "P",
+        "B": "Q",
+        "C": "R",
+        "D": "S",
+        "E": "Tidak dapat ditentukan"
+      },
+      "kunci": "C",
+      "inti_soal": "Penempatan jadwal 4 hari berurutan dengan syarat tetap.",
+      "trik_cepat": "Trik Cepat TIU: Senin = S -> Selasa = Q (tepat setelah S). Sisa Rabu & Kamis untuk P dan R. Karena P sebelum R -> Rabu = P, Kamis = R!.",
+      "pembahasan": "📌 Inti Soal (Verbal - Penalaran Analitis (Jadwal Mingguan)): Penempatan jadwal 4 hari berurutan dengan syarat tetap.\n✅ Kunci Jawaban: Opsi C — Senin = S. Karena Q tepat sehari setelah S, maka Selasa = Q. Tersisa Rabu dan Kamis untuk P dan R. Karena P harus sebelum R, maka Rabu = P dan Kamis = R.\n🔍 Evaluasi & Eliminasi Opsi Lain:\n• Opsi A (Salah): \"P\" — Tidak memenuhi seluruh premis/syarat logika yang ditetapkan dalam soal.\n• Opsi B (Salah): \"Q\" — Tidak memenuhi seluruh premis/syarat logika yang ditetapkan dalam soal.\n• Opsi D (Salah): \"S\" — Tidak memenuhi seluruh premis/syarat logika yang ditetapkan dalam soal.\n• Opsi E (Salah): \"Tidak dapat ditentukan\" — Tidak memenuhi seluruh premis/syarat logika yang ditetapkan dalam soal."
+    },
+    {
+      "no": 10,
+      "subtes": "TIU",
+      "topik": "Verbal - Penalaran Analitis (Posisi Antrean)",
+      "soal": "Enam orang (F, G, H, I, J, K) mengantre di loket dari depan (nomor 1) ke belakang (nomor 6):\n• J berada di urutan paling depan (nomor 1).\n• H berada di urutan nomor 2.\n• F berada tepat di belakang H.\n• I berada tepat di depan K.\n• G berada di urutan paling belakang (nomor 6).\nSiapakah yang berada di urutan nomor 4?",
+      "opsi": {
+        "A": "F",
+        "B": "G",
+        "C": "H",
+        "D": "I",
+        "E": "K"
+      },
+      "kunci": "D",
+      "inti_soal": "Menyusun antrean 6 posisi dengan 3 posisi terkunci (1=J, 2=H, 6=G).",
+      "trik_cepat": "Trik Cepat TIU: Urutan terkunci langsung: 1=J, 2=H, 3=F (tepat belakang H), 6=G. Sisa 4 & 5 untuk I-K -> 4=I, 5=K!.",
+      "pembahasan": "📌 Inti Soal (Verbal - Penalaran Analitis (Posisi Antrean)): Menyusun antrean 6 posisi dengan 3 posisi terkunci (1=J, 2=H, 6=G).\n✅ Kunci Jawaban: Opsi D — Nomor 1 = J, Nomor 2 = H, Nomor 3 = F (tepat di belakang H), dan Nomor 6 = G. Tersisa Nomor 4 dan 5 untuk pasangan berurutan I di depan K, sehingga Nomor 4 = I dan Nomor 5 = K.\n🔍 Evaluasi & Eliminasi Opsi Lain:\n• Opsi A (Salah): \"F\" — Tidak memenuhi seluruh premis/syarat logika yang ditetapkan dalam soal.\n• Opsi B (Salah): \"G\" — Tidak memenuhi seluruh premis/syarat logika yang ditetapkan dalam soal.\n• Opsi C (Salah): \"H\" — Tidak memenuhi seluruh premis/syarat logika yang ditetapkan dalam soal.\n• Opsi E (Salah): \"K\" — Tidak memenuhi seluruh premis/syarat logika yang ditetapkan dalam soal."
+    },
+    {
+      "no": 11,
+      "subtes": "TIU",
+      "topik": "Numerik - Berhitung HOTS (Pecahan Istimewa Berlapis)",
+      "soal": "Hasil dari 33⅓% × (0,75 × 320) − 18,75% × 160 + (2/7 × 49) adalah...",
+      "opsi": {
+        "A": "54",
+        "B": "60",
+        "C": "64",
+        "D": "70",
+        "E": "74"
+      },
+      "kunci": "C",
+      "inti_soal": "Konversi cepat pecahan istimewa tingkat lanjut: 33⅓% = 1/3; 0,75 = 3/4; 18,75% = 3/16.",
+      "trik_cepat": "Trik Cepat TIU: 1/3 × (3/4 × 320) = 1/4 × 320 = 80! Lalu 18,75% = 3/16 -> 3/16 × 160 = 30. Terakhir 2/7 × 49 = 14. Jadi 80 − 30 + 14 = 64!.",
+      "pembahasan": "📌 Inti Soal (Numerik - Berhitung HOTS (Pecahan Istimewa Berlapis)): Konversi cepat pecahan istimewa tingkat lanjut: 33⅓% = 1/3; 0,75 = 3/4; 18,75% = 3/16.\n✅ Kunci Jawaban: Opsi C — Ubah ke pecahan: (1/3) × (3/4) × 320 = (1/4) × 320 = 80. Karena 18,75% = 3/16, maka (3/16) × 160 = 30. Lalu (2/7) × 49 = 14. Hasil akhir = 80 − 30 + 14 = 64.\n🔍 Evaluasi & Eliminasi Opsi Lain:\n• Opsi A (Salah): \"54\" — Hasil perhitungan tidak sesuai dengan rumus/pola yang benar (pengecoh kesalahan langkah hitung atau salah baca syarat soal).\n• Opsi B (Salah): \"60\" — Hasil perhitungan tidak sesuai dengan rumus/pola yang benar (pengecoh kesalahan langkah hitung atau salah baca syarat soal).\n• Opsi D (Salah): \"70\" — Hasil perhitungan tidak sesuai dengan rumus/pola yang benar (pengecoh kesalahan langkah hitung atau salah baca syarat soal).\n• Opsi E (Salah): \"74\" — Hasil perhitungan tidak sesuai dengan rumus/pola yang benar (pengecoh kesalahan langkah hitung atau salah baca syarat soal)."
+    },
+    {
+      "no": 12,
+      "subtes": "TIU",
+      "topik": "Numerik - Pasangan Nilai Sama HOTS (Desimal & Persen) [TREN 2026]",
+      "soal": "Nilai dari 0,875 × 3,2 setara dengan hasil operasi berikut, yaitu...",
+      "opsi": {
+        "A": "45% × 6",
+        "B": "35% × 8",
+        "C": "0,625 × 4,8",
+        "D": "28% × 12",
+        "E": "0,16 × 15"
+      },
+      "kunci": "B",
+      "inti_soal": "Konversi cepat 0,875 = 7/8 agar tidak mengalikan desimal 3 digit secara manual.",
+      "trik_cepat": "Trik Cepat TIU: 0,875 = 7/8 -> 7/8 × 3,2 = 7 × 0,4 = 2,8. Cek opsi: B = 0,35 × 8 = 2,8! (A=2,7; C=3,0; D=3,36; E=2,4).",
+      "pembahasan": "📌 Inti Soal (Numerik - Pasangan Nilai Sama HOTS (Desimal & Persen) [TREN 2026]): Konversi cepat 0,875 = 7/8 agar tidak mengalikan desimal 3 digit secara manual.\n✅ Kunci Jawaban: Opsi B — 0,875 = 7/8, sehingga (7/8) × 3,2 = 7 × 0,4 = 2,8. Bandingkan tiap opsi: A = 2,7; B = 35% × 8 = 2,8; C = (5/8) × 4,8 = 3,0; D = 3,36; E = 2,4.\n🔍 Evaluasi & Eliminasi Opsi Lain:\n• Opsi A (Salah): \"45% × 6\" — Hasil perhitungan tidak sesuai dengan rumus/pola yang benar (pengecoh kesalahan langkah hitung atau salah baca syarat soal).\n• Opsi C (Salah): \"0,625 × 4,8\" — Hasil perhitungan tidak sesuai dengan rumus/pola yang benar (pengecoh kesalahan langkah hitung atau salah baca syarat soal).\n• Opsi D (Salah): \"28% × 12\" — Hasil perhitungan tidak sesuai dengan rumus/pola yang benar (pengecoh kesalahan langkah hitung atau salah baca syarat soal).\n• Opsi E (Salah): \"0,16 × 15\" — Hasil perhitungan tidak sesuai dengan rumus/pola yang benar (pengecoh kesalahan langkah hitung atau salah baca syarat soal)."
+    },
+    {
+      "no": 13,
+      "subtes": "TIU",
+      "topik": "Numerik - Berhitung HOTS (Identitas Aljabar & Akar)",
+      "soal": "Nilai dari (48² − 32²) / (16 × 5) + √196 adalah...",
+      "opsi": {
+        "A": "24",
+        "B": "28",
+        "C": "30",
+        "D": "32",
+        "E": "34"
+      },
+      "kunci": "C",
+      "inti_soal": "Pemfaktoran a² − b² = (a + b)(a − b) untuk pencoretan cepat tanpa menguadratkan.",
+      "trik_cepat": "Trik Cepat TIU: (48+32)(48-32) / 80 = (80 × 16) / 80 -> coret 80 = 16. Lalu 16 + √196 (14) = 30!.",
+      "pembahasan": "📌 Inti Soal (Numerik - Berhitung HOTS (Identitas Aljabar & Akar)): Pemfaktoran a² − b² = (a + b)(a − b) untuk pencoretan cepat tanpa menguadratkan.\n✅ Kunci Jawaban: Opsi C — (48² − 32²) = (48 + 32)(48 − 32) = 80 × 16. Dibagi (16 × 5 = 80) menyisakan 16. Ditambah √196 = 14 menghasilkan 16 + 14 = 30.\n🔍 Evaluasi & Eliminasi Opsi Lain:\n• Opsi A (Salah): \"24\" — Hasil perhitungan tidak sesuai dengan rumus/pola yang benar (pengecoh kesalahan langkah hitung atau salah baca syarat soal).\n• Opsi B (Salah): \"28\" — Hasil perhitungan tidak sesuai dengan rumus/pola yang benar (pengecoh kesalahan langkah hitung atau salah baca syarat soal).\n• Opsi D (Salah): \"32\" — Hasil perhitungan tidak sesuai dengan rumus/pola yang benar (pengecoh kesalahan langkah hitung atau salah baca syarat soal).\n• Opsi E (Salah): \"34\" — Hasil perhitungan tidak sesuai dengan rumus/pola yang benar (pengecoh kesalahan langkah hitung atau salah baca syarat soal)."
+    },
+    {
+      "no": 14,
+      "subtes": "TIU",
+      "topik": "Numerik - Deret Angka HOTS (Pola Selisih Kuadrat)",
+      "soal": "Tentukan angka yang tepat untuk melengkapi deret berikut:\n3, 4, 8, 17, 33, ...",
+      "opsi": {
+        "A": "52",
+        "B": "55",
+        "C": "58",
+        "D": "61",
+        "E": "65"
+      },
+      "kunci": "C",
+      "inti_soal": "Deret bertingkat dengan selisih bilangan kuadrat sempurna (+1², +2², +3², +4², +5²).",
+      "trik_cepat": "Trik Cepat TIU: Cek selisih: +1 (1²), +4 (2²), +9 (3²), +16 (4²) -> berikutnya pasti +25 (5²)! Jadi 33 + 25 = 58.",
+      "pembahasan": "📌 Inti Soal (Numerik - Deret Angka HOTS (Pola Selisih Kuadrat)): Deret bertingkat dengan selisih bilangan kuadrat sempurna (+1², +2², +3², +4², +5²).\n✅ Kunci Jawaban: Opsi C — Selisih antar suku adalah barisan kuadrat: 3(+1)->4(+4)->8(+9)->17(+16)->33(+25)->58.\n🔍 Evaluasi & Eliminasi Opsi Lain:\n• Opsi A (Salah): \"52\" — Hasil perhitungan tidak sesuai dengan rumus/pola yang benar (pengecoh kesalahan langkah hitung atau salah baca syarat soal).\n• Opsi B (Salah): \"55\" — Hasil perhitungan tidak sesuai dengan rumus/pola yang benar (pengecoh kesalahan langkah hitung atau salah baca syarat soal).\n• Opsi D (Salah): \"61\" — Hasil perhitungan tidak sesuai dengan rumus/pola yang benar (pengecoh kesalahan langkah hitung atau salah baca syarat soal).\n• Opsi E (Salah): \"65\" — Hasil perhitungan tidak sesuai dengan rumus/pola yang benar (pengecoh kesalahan langkah hitung atau salah baca syarat soal)."
+    },
+    {
+      "no": 15,
+      "subtes": "TIU",
+      "topik": "Numerik - Deret Angka (Dua Larik)",
+      "soal": "Angka yang tepat untuk melengkapi deret berikut adalah:\n40, 5, 36, 10, 32, 20, 28, 40, ..., ...",
+      "opsi": {
+        "A": "24, 60",
+        "B": "24, 80",
+        "C": "22, 80",
+        "D": "26, 80",
+        "E": "24, 70"
+      },
+      "kunci": "B",
+      "inti_soal": "Deret selang-seling: larik ganjil −4, larik genap ×2.",
+      "trik_cepat": "Trik Cepat TIU: Ganjil: 40, 36, 32, 28 -> -4 = 24. Genap: 5, 10, 20, 40 -> ×2 = 80.",
+      "pembahasan": "📌 Inti Soal (Numerik - Deret Angka (Dua Larik)): Deret selang-seling: larik ganjil −4, larik genap ×2.\n✅ Kunci Jawaban: Opsi B — Larik posisi ganjil berkurang 4 setiap langkah (40, 36, 32, 28, 24). Larik posisi genap dikali 2 setiap langkah (5, 10, 20, 40, 80).\n🔍 Evaluasi & Eliminasi Opsi Lain:\n• Opsi A (Salah): \"24, 60\" — Hasil perhitungan tidak sesuai dengan rumus/pola yang benar (pengecoh kesalahan langkah hitung atau salah baca syarat soal).\n• Opsi C (Salah): \"22, 80\" — Hasil perhitungan tidak sesuai dengan rumus/pola yang benar (pengecoh kesalahan langkah hitung atau salah baca syarat soal).\n• Opsi D (Salah): \"26, 80\" — Hasil perhitungan tidak sesuai dengan rumus/pola yang benar (pengecoh kesalahan langkah hitung atau salah baca syarat soal).\n• Opsi E (Salah): \"24, 70\" — Hasil perhitungan tidak sesuai dengan rumus/pola yang benar (pengecoh kesalahan langkah hitung atau salah baca syarat soal)."
+    },
+    {
+      "no": 16,
+      "subtes": "TIU",
+      "topik": "Numerik - Deret Angka Bentuk Tabel HOTS [TREN 2026]",
+      "soal": "Perhatikan hubungan bilangan pada setiap baris tabel berikut. Berapakah nilai X yang tepat?",
+      "svg": "<div class=\"flex justify-center py-2\"><table class=\"border-collapse border border-slate-300 text-center text-sm font-bold bg-white\"><thead><tr class=\"bg-slate-100 text-slate-600\"><th class=\"border border-slate-300 px-5 py-2\">Kolom A</th><th class=\"border border-slate-300 px-5 py-2\">Kolom B</th><th class=\"border border-slate-300 px-5 py-2\">Hasil</th></tr></thead><tbody><tr><td class=\"border border-slate-300 px-5 py-2\">4</td><td class=\"border border-slate-300 px-5 py-2\">5</td><td class=\"border border-slate-300 px-5 py-2 text-blue-700\">11</td></tr><tr><td class=\"border border-slate-300 px-5 py-2\">6</td><td class=\"border border-slate-300 px-5 py-2\">7</td><td class=\"border border-slate-300 px-5 py-2 text-blue-700\">29</td></tr><tr><td class=\"border border-slate-300 px-5 py-2\">8</td><td class=\"border border-slate-300 px-5 py-2\">9</td><td class=\"border border-slate-300 px-5 py-2 bg-blue-50 text-blue-700\">X</td></tr></tbody></table></div>",
+      "opsi": {
+        "A": "47",
+        "B": "51",
+        "C": "55",
+        "D": "59",
+        "E": "63"
+      },
+      "kunci": "C",
+      "inti_soal": "Pola bilangan tabel HOTS 2 operasi: Hasil = (A × B) − (A + B).",
+      "trik_cepat": "Trik Cepat TIU: Cek pola: (4×5)-(4+5) = 20-9 = 11; (6×7)-(6+7) = 42-13 = 29; maka X = (8×9)-(8+9) = 72-17 = 55!.",
+      "pembahasan": "📌 Inti Soal (Numerik - Deret Angka Bentuk Tabel HOTS [TREN 2026]): Pola bilangan tabel HOTS 2 operasi: Hasil = (A × B) − (A + B).\n✅ Kunci Jawaban: Opsi C — Aturan tiap baris adalah hasil kali dikurangi jumlah kedua bilangan: (A × B) − (A + B). Pada baris ketiga: (8 × 9) − (8 + 9) = 72 − 17 = 55.\n🔍 Evaluasi & Eliminasi Opsi Lain:\n• Opsi A (Salah): \"47\" — Hasil perhitungan tidak sesuai dengan rumus/pola yang benar (pengecoh kesalahan langkah hitung atau salah baca syarat soal).\n• Opsi B (Salah): \"51\" — Hasil perhitungan tidak sesuai dengan rumus/pola yang benar (pengecoh kesalahan langkah hitung atau salah baca syarat soal).\n• Opsi D (Salah): \"59\" — Hasil perhitungan tidak sesuai dengan rumus/pola yang benar (pengecoh kesalahan langkah hitung atau salah baca syarat soal).\n• Opsi E (Salah): \"63\" — Hasil perhitungan tidak sesuai dengan rumus/pola yang benar (pengecoh kesalahan langkah hitung atau salah baca syarat soal)."
+    },
+    {
+      "no": 17,
+      "subtes": "TIU",
+      "topik": "Numerik - Deret Angka Bentuk Tabel [TREN 2026]",
+      "soal": "Amati hubungan bilangan antar-kolom pada tabel berikut. Nilai Y yang tepat adalah...",
+      "svg": "<div class=\"flex justify-center py-2\"><table class=\"border-collapse border border-slate-300 text-center text-sm font-bold bg-white\"><thead><tr class=\"bg-slate-100 text-slate-600\"><th class=\"border border-slate-300 px-5 py-2\">Baris 1</th><th class=\"border border-slate-300 px-5 py-2\">Baris 2</th><th class=\"border border-slate-300 px-5 py-2\">Baris 3</th></tr></thead><tbody><tr><td class=\"border border-slate-300 px-5 py-2\">9</td><td class=\"border border-slate-300 px-5 py-2\">3</td><td class=\"border border-slate-300 px-5 py-2 text-blue-700\">12</td></tr><tr><td class=\"border border-slate-300 px-5 py-2\">16</td><td class=\"border border-slate-300 px-5 py-2\">4</td><td class=\"border border-slate-300 px-5 py-2 text-blue-700\">20</td></tr><tr><td class=\"border border-slate-300 px-5 py-2\">25</td><td class=\"border border-slate-300 px-5 py-2\">5</td><td class=\"border border-slate-300 px-5 py-2 text-blue-700\">30</td></tr><tr><td class=\"border border-slate-300 px-5 py-2\">36</td><td class=\"border border-slate-300 px-5 py-2\">6</td><td class=\"border border-slate-300 px-5 py-2 bg-blue-50 text-blue-700\">Y</td></tr></tbody></table></div>",
+      "opsi": {
+        "A": "40",
+        "B": "42",
+        "C": "44",
+        "D": "46",
+        "E": "48"
+      },
+      "kunci": "B",
+      "inti_soal": "Pola bilangan tabel: Kolom 3 = Kolom 1 + Kolom 2 (sekaligus Kolom 1 = Kolom 2²).",
+      "trik_cepat": "Trik Cepat TIU: Cek tiap baris: 9+3=12, 16+4=20, 25+5=30 -> maka Y = 36 + 6 = 42!.",
+      "pembahasan": "📌 Inti Soal (Numerik - Deret Angka Bentuk Tabel [TREN 2026]): Pola bilangan tabel: Kolom 3 = Kolom 1 + Kolom 2 (sekaligus Kolom 1 = Kolom 2²).\n✅ Kunci Jawaban: Opsi B — Nilai pada kolom ketiga merupakan penjumlahan kolom pertama dan kolom kedua: 9+3 = 12, 16+4 = 20, 25+5 = 30, sehingga Y = 36 + 6 = 42.\n🔍 Evaluasi & Eliminasi Opsi Lain:\n• Opsi A (Salah): \"40\" — Hasil perhitungan tidak sesuai dengan rumus/pola yang benar (pengecoh kesalahan langkah hitung atau salah baca syarat soal).\n• Opsi C (Salah): \"44\" — Hasil perhitungan tidak sesuai dengan rumus/pola yang benar (pengecoh kesalahan langkah hitung atau salah baca syarat soal).\n• Opsi D (Salah): \"46\" — Hasil perhitungan tidak sesuai dengan rumus/pola yang benar (pengecoh kesalahan langkah hitung atau salah baca syarat soal).\n• Opsi E (Salah): \"48\" — Hasil perhitungan tidak sesuai dengan rumus/pola yang benar (pengecoh kesalahan langkah hitung atau salah baca syarat soal)."
+    },
+    {
+      "no": 18,
+      "subtes": "TIU",
+      "topik": "Numerik - Perbandingan Kuantitatif 3 Data [DIPERLUAS 2026]",
+      "soal": "Diketahui tiga besaran kuantitatif berikut:\n• P = 25% dari 160\n• Q = 3/5 dari 75\n• R = 0,2 × 210\nUrutan dari nilai TERKECIL ke TERBESAR adalah...",
+      "opsi": {
+        "A": "P < Q < R",
+        "B": "P < R < Q",
+        "C": "R < P < Q",
+        "D": "Q < R < P",
+        "E": "R < Q < P"
+      },
+      "kunci": "B",
+      "inti_soal": "Perbandingan kuantitatif tiga data (P, Q, R) sesuai perluasan KepmenPANRB 674/2026.",
+      "trik_cepat": "Trik Cepat TIU: P = 1/4 × 160 = 40; Q = 3 × 15 = 45; R = 2 × 21 = 42. Urutan kecil ke besar: 40 < 42 < 45 -> P < R < Q!.",
+      "pembahasan": "📌 Inti Soal (Numerik - Perbandingan Kuantitatif 3 Data [DIPERLUAS 2026]): Perbandingan kuantitatif tiga data (P, Q, R) sesuai perluasan KepmenPANRB 674/2026.\n✅ Kunci Jawaban: Opsi B — Hitung masing-masing: P = 0,25 × 160 = 40; Q = (3/5) × 75 = 45; R = 0,2 × 210 = 42. Maka urutan dari terkecil ke terbesar adalah P (40) < R (42) < Q (45).\n🔍 Evaluasi & Eliminasi Opsi Lain:\n• Opsi A (Salah): \"P < Q < R\" — Hasil perhitungan tidak sesuai dengan rumus/pola yang benar (pengecoh kesalahan langkah hitung atau salah baca syarat soal).\n• Opsi C (Salah): \"R < P < Q\" — Hasil perhitungan tidak sesuai dengan rumus/pola yang benar (pengecoh kesalahan langkah hitung atau salah baca syarat soal).\n• Opsi D (Salah): \"Q < R < P\" — Hasil perhitungan tidak sesuai dengan rumus/pola yang benar (pengecoh kesalahan langkah hitung atau salah baca syarat soal).\n• Opsi E (Salah): \"R < Q < P\" — Hasil perhitungan tidak sesuai dengan rumus/pola yang benar (pengecoh kesalahan langkah hitung atau salah baca syarat soal).",
+      "svg": "<svg viewBox=\"0 0 510 112\" class=\"w-full max-w-lg mx-auto rounded-xl border border-slate-200 bg-white shadow-xs\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"510\" height=\"32\" fill=\"#0f172a\"/><text x=\"255\" y=\"21\" text-anchor=\"middle\" fill=\"#f8fafc\" font-size=\"12\" font-weight=\"700\" font-family=\"sans-serif\">TABEL PERBANDINGAN KUANTITATIF 3 DATA</text><rect x=\"0\" y=\"32\" width=\"170\" height=\"30\" fill=\"#eff6ff\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><rect x=\"170\" y=\"32\" width=\"170\" height=\"30\" fill=\"#eff6ff\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><rect x=\"340\" y=\"32\" width=\"170\" height=\"30\" fill=\"#eff6ff\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"85\" y=\"52\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"14\" font-weight=\"800\" font-family=\"sans-serif\">P</text><text x=\"255\" y=\"52\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"14\" font-weight=\"800\" font-family=\"sans-serif\">Q</text><text x=\"425\" y=\"52\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"14\" font-weight=\"800\" font-family=\"sans-serif\">R</text><rect x=\"0\" y=\"62\" width=\"170\" height=\"50\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><rect x=\"170\" y=\"62\" width=\"170\" height=\"50\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><rect x=\"340\" y=\"62\" width=\"170\" height=\"50\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"85\" y=\"92\" text-anchor=\"middle\" fill=\"#0f172a\" font-size=\"14\" font-weight=\"700\" font-family=\"sans-serif\">25% × 160</text><text x=\"255\" y=\"92\" text-anchor=\"middle\" fill=\"#0f172a\" font-size=\"14\" font-weight=\"700\" font-family=\"sans-serif\">3/5 × 75</text><text x=\"425\" y=\"92\" text-anchor=\"middle\" fill=\"#0f172a\" font-size=\"14\" font-weight=\"700\" font-family=\"sans-serif\">0,2 × 210</text></svg>"
+    },
+    {
+      "no": 19,
+      "subtes": "TIU",
+      "topik": "Numerik - Perbandingan Kuantitatif 3 Data HOTS (Bilangan Negatif) [2026]",
+      "soal": "Diketahui −1 < x < 0. Jika:\n• P = x²\n• Q = x³\n• R = x\nUrutan dari nilai TERKECIL ke TERBESAR yang PASTI BENAR adalah...",
+      "opsi": {
+        "A": "P < Q < R",
+        "B": "R < Q < P",
+        "C": "Q < R < P",
+        "D": "R < P < Q",
+        "E": "Q < P < R"
+      },
+      "kunci": "B",
+      "inti_soal": "Perilaku pangkat ganjil vs genap pada pecahan negatif (−1 < x < 0) — jebakan favorit TIU HOTS!",
+      "trik_cepat": "Trik Cepat TIU: Substitusi angka uji x = −1/2: P = (−1/2)² = +1/4; Q = (−1/2)³ = −1/8; R = −1/2. Urutan terkecil ke terbesar: −1/2 < −1/8 < +1/4 -> R < Q < P!.",
+      "pembahasan": "📌 Inti Soal (Numerik - Perbandingan Kuantitatif 3 Data HOTS (Bilangan Negatif) [2026]): Perilaku pangkat ganjil vs genap pada pecahan negatif (−1 < x < 0) — jebakan favorit TIU HOTS!\n✅ Kunci Jawaban: Opsi B — Gunakan uji nilai x = −0,5 (memenuhi −1 < x < 0). Diperoleh P = +0,25, Q = −0,125, dan R = −0,5. Karena −0,5 paling kecil (paling kiri di garis bilangan) dan +0,25 positif, maka R < Q < P.\n🔍 Evaluasi & Eliminasi Opsi Lain:\n• Opsi A (Salah): \"P < Q < R\" — Hasil perhitungan tidak sesuai dengan rumus/pola yang benar (pengecoh kesalahan langkah hitung atau salah baca syarat soal).\n• Opsi C (Salah): \"Q < R < P\" — Hasil perhitungan tidak sesuai dengan rumus/pola yang benar (pengecoh kesalahan langkah hitung atau salah baca syarat soal).\n• Opsi D (Salah): \"R < P < Q\" — Hasil perhitungan tidak sesuai dengan rumus/pola yang benar (pengecoh kesalahan langkah hitung atau salah baca syarat soal).\n• Opsi E (Salah): \"Q < P < R\" — Hasil perhitungan tidak sesuai dengan rumus/pola yang benar (pengecoh kesalahan langkah hitung atau salah baca syarat soal).",
+      "svg": "<svg viewBox=\"0 0 510 112\" class=\"w-full max-w-lg mx-auto rounded-xl border border-slate-200 bg-white shadow-xs\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"510\" height=\"32\" fill=\"#0f172a\"/><text x=\"255\" y=\"21\" text-anchor=\"middle\" fill=\"#f8fafc\" font-size=\"12\" font-weight=\"700\" font-family=\"sans-serif\">TABEL PERBANDINGAN KUANTITATIF (−1 < x < 0)</text><rect x=\"0\" y=\"32\" width=\"170\" height=\"30\" fill=\"#eff6ff\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><rect x=\"170\" y=\"32\" width=\"170\" height=\"30\" fill=\"#eff6ff\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><rect x=\"340\" y=\"32\" width=\"170\" height=\"30\" fill=\"#eff6ff\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"85\" y=\"52\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"14\" font-weight=\"800\" font-family=\"sans-serif\">P</text><text x=\"255\" y=\"52\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"14\" font-weight=\"800\" font-family=\"sans-serif\">Q</text><text x=\"425\" y=\"52\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"14\" font-weight=\"800\" font-family=\"sans-serif\">R</text><rect x=\"0\" y=\"62\" width=\"170\" height=\"50\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><rect x=\"170\" y=\"62\" width=\"170\" height=\"50\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><rect x=\"340\" y=\"62\" width=\"170\" height=\"50\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"85\" y=\"92\" text-anchor=\"middle\" fill=\"#0f172a\" font-size=\"14\" font-weight=\"700\" font-family=\"sans-serif\">x²</text><text x=\"255\" y=\"92\" text-anchor=\"middle\" fill=\"#0f172a\" font-size=\"14\" font-weight=\"700\" font-family=\"sans-serif\">x³</text><text x=\"425\" y=\"92\" text-anchor=\"middle\" fill=\"#0f172a\" font-size=\"14\" font-weight=\"700\" font-family=\"sans-serif\">x</text></svg>"
+    },
+    {
+      "no": 20,
+      "subtes": "TIU",
+      "topik": "Numerik - Kecukupan Data & Pernyataan [TREN 2026]",
+      "soal": "Berapakah luas persegi panjang ABCD?\nPutuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut:\n(1) Keliling persegi panjang ABCD adalah 36 cm.\n(2) Panjang AB adalah dua kali lebar BC.",
+      "opsi": {
+        "A": "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) saja tidak cukup.",
+        "B": "Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) saja tidak cukup.",
+        "C": "DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan saja tidak cukup.",
+        "D": "Pernyataan (1) SAJA cukup dan pernyataan (2) SAJA cukup.",
+        "E": "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan."
+      },
+      "kunci": "C",
+      "inti_soal": "Soal Kecukupan Data: butuh 2 persamaan untuk mencari 2 variabel (p dan l).",
+      "trik_cepat": "Rumus Saku Mentor (A=Andalan 1, B=Bintang 2, C=Combo 1+2, D=Dua-duanya jago, E=Enggak cukup): Tutup (2) cek (1), lalu tutup (1) cek (2), baru gabungkan. Ada 2 variabel (p, l). (1) cuma kasih p+l=18 (belum cukup). (2) cuma kasih p=2l (belum cukup). Gabung (1)&(2): 3l=18 -> l=6, p=12 -> Luas=72 (CUKUP!).",
+      "pembahasan": "📌 Inti Soal (Numerik - Kecukupan Data & Pernyataan [TREN 2026]): Soal Kecukupan Data: butuh 2 persamaan untuk mencari 2 variabel (p dan l).\n✅ Kunci Jawaban: Opsi C — Dari (1): 2(p + l) = 36 -> p + l = 18 (banyak kemungkinan). Dari (2): p = 2l (belum ada angka pasti). Jika digabungkan: 2l + l = 18 -> l = 6 cm, p = 12 cm, sehingga luas = 72 cm². Jadi kedua pernyataan bersama-sama cukup.\n🔍 Evaluasi & Eliminasi Opsi Lain:\n• Opsi A (Salah): \"Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (...\" — Tidak sesuai hasil uji 3 langkah kecukupan pernyataan (1) secara terpisah, (2) secara terpisah, maupun gabungan keduanya.\n• Opsi B (Salah): \"Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (...\" — Tidak sesuai hasil uji 3 langkah kecukupan pernyataan (1) secara terpisah, (2) secara terpisah, maupun gabungan keduanya.\n• Opsi D (Salah): \"Pernyataan (1) SAJA cukup dan pernyataan (2) SAJA cukup.\" — Tidak sesuai hasil uji 3 langkah kecukupan pernyataan (1) secara terpisah, (2) secara terpisah, maupun gabungan keduanya.\n• Opsi E (Salah): \"Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.\" — Tidak sesuai hasil uji 3 langkah kecukupan pernyataan (1) secara terpisah, (2) secara terpisah, maupun gabungan keduanya."
+    },
+    {
+      "no": 21,
+      "subtes": "TIU",
+      "topik": "Numerik - Kecukupan Data HOTS (Jebakan Akar Kuadrat) [TREN 2026]",
+      "soal": "Berapakah nilai dari x + 3?\nPutuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut:\n(1) x² = 25\n(2) x < 0",
+      "opsi": {
+        "A": "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) saja tidak cukup.",
+        "B": "Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) saja tidak cukup.",
+        "C": "DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan saja tidak cukup.",
+        "D": "Pernyataan (1) SAJA cukup dan pernyataan (2) SAJA cukup.",
+        "E": "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan."
+      },
+      "kunci": "C",
+      "inti_soal": "Jebakan klasik Kecukupan Data: x² = 25 menghasilkan DUA nilai (x = 5 atau x = −5), sehingga belum tunggal tanpa syarat tanda.",
+      "trik_cepat": "Rumus Saku Mentor (A=Andalan 1, B=Bintang 2, C=Combo 1+2, D=Dua-duanya jago, E=Enggak cukup): Tutup (2) cek (1), lalu tutup (1) cek (2), baru gabungkan. Awas jebakan! (1) x² = 25 -> x bisa +5 ATAU −5 (belum unik!). (2) x < 0 saja terlalu banyak angka. Gabung (1)&(2): x PASTI −5 -> x + 3 = −2 (TUNGGAL & CUKUP!).",
+      "pembahasan": "📌 Inti Soal (Numerik - Kecukupan Data HOTS (Jebakan Akar Kuadrat) [TREN 2026]): Jebakan klasik Kecukupan Data: x² = 25 menghasilkan DUA nilai (x = 5 atau x = −5), sehingga belum tunggal tanpa syarat tanda.\n✅ Kunci Jawaban: Opsi C — Dari (1), x² = 25 memberi dua kemungkinan nilai: x = 5 (maka x+3 = 8) atau x = −5 (maka x+3 = −2), sehingga tidak tunggal. Dengan tambahan (2) x < 0, nilai x terkunci pasti −5 sehingga x + 3 = −2. Jadi kedua pernyataan bersama-sama cukup.\n🔍 Evaluasi & Eliminasi Opsi Lain:\n• Opsi A (Salah): \"Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (...\" — Tidak sesuai hasil uji 3 langkah kecukupan pernyataan (1) secara terpisah, (2) secara terpisah, maupun gabungan keduanya.\n• Opsi B (Salah): \"Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (...\" — Tidak sesuai hasil uji 3 langkah kecukupan pernyataan (1) secara terpisah, (2) secara terpisah, maupun gabungan keduanya.\n• Opsi D (Salah): \"Pernyataan (1) SAJA cukup dan pernyataan (2) SAJA cukup.\" — Tidak sesuai hasil uji 3 langkah kecukupan pernyataan (1) secara terpisah, (2) secara terpisah, maupun gabungan keduanya.\n• Opsi E (Salah): \"Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.\" — Tidak sesuai hasil uji 3 langkah kecukupan pernyataan (1) secara terpisah, (2) secara terpisah, maupun gabungan keduanya."
+    },
+    {
+      "no": 22,
+      "subtes": "TIU",
+      "topik": "Numerik - Soal Cerita HOTS (Menyusul dengan Waktu Istirahat)",
+      "soal": "Dina berangkat dari Kota A pukul 07.00 WIB dengan kecepatan rata-rata 45 km/jam dan sempat berhenti beristirahat selama 20 menit sebelum tersusul. Fajar menyusul dari titik dan jalur yang sama pukul 08.00 WIB dengan kecepatan 60 km/jam tanpa berhenti. Pukul berapa Fajar berhasil menyusul Dina?",
+      "opsi": {
+        "A": "09.30 WIB",
+        "B": "09.45 WIB",
+        "C": "10.00 WIB",
+        "D": "10.30 WIB",
+        "E": "11.00 WIB"
+      },
+      "kunci": "C",
+      "inti_soal": "Menyesuaikan jarak awal keunggulan dengan pengurangan waktu istirahat.",
+      "trik_cepat": "Trik Cepat TIU: Keunggulan waktu efektif Dina = 60 menit − 20 menit istirahat = 40 menit (2/3 jam). Jarak unggul = 45 × 2/3 = 30 km. Waktu susul = 30 / (60−45) = 2 jam -> 08.00 + 2 jam = 10.00 WIB!.",
+      "pembahasan": "📌 Inti Soal (Numerik - Soal Cerita HOTS (Menyusul dengan Waktu Istirahat)): Menyesuaikan jarak awal keunggulan dengan pengurangan waktu istirahat.\n✅ Kunci Jawaban: Opsi C — Selisih waktu berangkat 1 jam dikurangi istirahat 20 menit menghasilkan keunggulan gerak efektif Dina 40 menit (2/3 jam), yaitu 45 × (2/3) = 30 km. Fajar mengejar dengan selisih kecepatan 60 − 45 = 15 km/jam, sehingga t = 30 / 15 = 2 jam. Pukul susul = 08.00 + 2 jam = 10.00 WIB.\n🔍 Evaluasi & Eliminasi Opsi Lain:\n• Opsi A (Salah): \"09.30 WIB\" — Hasil perhitungan tidak sesuai dengan rumus/pola yang benar (pengecoh kesalahan langkah hitung atau salah baca syarat soal).\n• Opsi B (Salah): \"09.45 WIB\" — Hasil perhitungan tidak sesuai dengan rumus/pola yang benar (pengecoh kesalahan langkah hitung atau salah baca syarat soal).\n• Opsi D (Salah): \"10.30 WIB\" — Hasil perhitungan tidak sesuai dengan rumus/pola yang benar (pengecoh kesalahan langkah hitung atau salah baca syarat soal).\n• Opsi E (Salah): \"11.00 WIB\" — Hasil perhitungan tidak sesuai dengan rumus/pola yang benar (pengecoh kesalahan langkah hitung atau salah baca syarat soal)."
+    },
+    {
+      "no": 23,
+      "subtes": "TIU",
+      "topik": "Numerik - Soal Cerita HOTS (Diskon & Harga Beli dari Persentase Untung)",
+      "soal": "Sebuah toko buku memasang harga label Rp150.000 untuk satu paket modul CPNS, lalu memberikan diskon 20% kepada pembeli. Jika setelah diskon toko tersebut masih memperoleh keuntungan 20% dari harga modal, berapakah harga modal paket modul tersebut?",
+      "opsi": {
+        "A": "Rp90.000",
+        "B": "Rp96.000",
+        "C": "Rp100.000",
+        "D": "Rp105.000",
+        "E": "Rp110.000"
+      },
+      "kunci": "C",
+      "inti_soal": "Dua tahap aritmatika sosial: cari harga jual setelah diskon, lalu balikkan persentase untung untuk mencari modal (jangan kurangi 20% dari 120rb!).",
+      "trik_cepat": "Trik Cepat TIU: Harga jual = 80% × 150.000 = 120.000. Untung 20% artinya 120% × Modal = 120.000 -> Modal = 120.000 / 1,2 = Rp100.000!.",
+      "pembahasan": "📌 Inti Soal (Numerik - Soal Cerita HOTS (Diskon & Harga Beli dari Persentase Untung)): Dua tahap aritmatika sosial: cari harga jual setelah diskon, lalu balikkan persentase untung untuk mencari modal (jangan kurangi 20% dari 120rb!).\n✅ Kunci Jawaban: Opsi C — Harga jual setelah diskon 20% = 80% × Rp150.000 = Rp120.000. Karena untung 20% dihitung dari modal, maka 120% × Modal = Rp120.000, sehingga Modal = Rp120.000 / 1,2 = Rp100.000. (Jebakan umum: 80% × 120.000 = 96.000 adalah KELIRU!).\n🔍 Evaluasi & Eliminasi Opsi Lain:\n• Opsi A (Salah): \"Rp90.000\" — Hasil perhitungan tidak sesuai dengan rumus/pola yang benar (pengecoh kesalahan langkah hitung atau salah baca syarat soal).\n• Opsi B (Salah): \"Rp96.000\" — Hasil perhitungan tidak sesuai dengan rumus/pola yang benar (pengecoh kesalahan langkah hitung atau salah baca syarat soal).\n• Opsi D (Salah): \"Rp105.000\" — Hasil perhitungan tidak sesuai dengan rumus/pola yang benar (pengecoh kesalahan langkah hitung atau salah baca syarat soal).\n• Opsi E (Salah): \"Rp110.000\" — Hasil perhitungan tidak sesuai dengan rumus/pola yang benar (pengecoh kesalahan langkah hitung atau salah baca syarat soal)."
+    },
+    {
+      "no": 24,
+      "subtes": "TIU",
+      "topik": "Numerik - Soal Cerita (Perbandingan Berbalik Nilai)",
+      "soal": "Suatu pekerjaan penginputan arsip dapat diselesaikan oleh 12 staf dalam waktu 15 hari. Jika pimpinan ingin pekerjaan tersebut selesai dalam 10 hari, berapa jumlah staf TAMBAHAN yang dibutuhkan?",
+      "opsi": {
+        "A": "4 staf",
+        "B": "5 staf",
+        "C": "6 staf",
+        "D": "8 staf",
+        "E": "18 staf"
+      },
+      "kunci": "C",
+      "inti_soal": "Hati-hati kata 'TAMBAHAN' (total baru dikurangi jumlah awal).",
+      "trik_cepat": "Trik Cepat TIU: Total baru = (12 × 15) / 10 = 180 / 10 = 18 staf. Tambahan = 18 - 12 = 6 staf!.",
+      "pembahasan": "📌 Inti Soal (Numerik - Soal Cerita (Perbandingan Berbalik Nilai)): Hati-hati kata 'TAMBAHAN' (total baru dikurangi jumlah awal).\n✅ Kunci Jawaban: Opsi C — Total beban kerja = 12 × 15 = 180 orang-hari. Untuk selesai 10 hari butuh 180 / 10 = 18 staf. Jadi tambahan staf = 18 − 12 = 6 staf.\n🔍 Evaluasi & Eliminasi Opsi Lain:\n• Opsi A (Salah): \"4 staf\" — Hasil perhitungan tidak sesuai dengan rumus/pola yang benar (pengecoh kesalahan langkah hitung atau salah baca syarat soal).\n• Opsi B (Salah): \"5 staf\" — Hasil perhitungan tidak sesuai dengan rumus/pola yang benar (pengecoh kesalahan langkah hitung atau salah baca syarat soal).\n• Opsi D (Salah): \"8 staf\" — Hasil perhitungan tidak sesuai dengan rumus/pola yang benar (pengecoh kesalahan langkah hitung atau salah baca syarat soal).\n• Opsi E (Salah): \"18 staf\" — Hasil perhitungan tidak sesuai dengan rumus/pola yang benar (pengecoh kesalahan langkah hitung atau salah baca syarat soal)."
+    },
+    {
+      "no": 25,
+      "subtes": "TIU",
+      "topik": "Numerik - Soal Cerita (Perbandingan Senilai)",
+      "soal": "Sebuah mesin fotokopi mampu mencetak 240 lembar dokumen dalam 4 menit. Berapa lembar dokumen yang dapat dicetak mesin tersebut dalam waktu 7 menit dengan kecepatan yang sama?",
+      "opsi": {
+        "A": "360 lembar",
+        "B": "400 lembar",
+        "C": "420 lembar",
+        "D": "450 lembar",
+        "E": "480 lembar"
+      },
+      "kunci": "C",
+      "inti_soal": "Perbandingan senilai: cari kecepatan per 1 menit lalu kalikan 7.",
+      "trik_cepat": "Trik Cepat TIU: 240 / 4 = 60 lembar/menit. Dalam 7 menit = 60 × 7 = 420 lembar.",
+      "pembahasan": "📌 Inti Soal (Numerik - Soal Cerita (Perbandingan Senilai)): Perbandingan senilai: cari kecepatan per 1 menit lalu kalikan 7.\n✅ Kunci Jawaban: Opsi C — Kecepatan cetak = 240 / 4 = 60 lembar per menit. Dalam 7 menit = 60 × 7 = 420 lembar.\n🔍 Evaluasi & Eliminasi Opsi Lain:\n• Opsi A (Salah): \"360 lembar\" — Hasil perhitungan tidak sesuai dengan rumus/pola yang benar (pengecoh kesalahan langkah hitung atau salah baca syarat soal).\n• Opsi B (Salah): \"400 lembar\" — Hasil perhitungan tidak sesuai dengan rumus/pola yang benar (pengecoh kesalahan langkah hitung atau salah baca syarat soal).\n• Opsi D (Salah): \"450 lembar\" — Hasil perhitungan tidak sesuai dengan rumus/pola yang benar (pengecoh kesalahan langkah hitung atau salah baca syarat soal).\n• Opsi E (Salah): \"480 lembar\" — Hasil perhitungan tidak sesuai dengan rumus/pola yang benar (pengecoh kesalahan langkah hitung atau salah baca syarat soal)."
+    },
+    {
+      "no": 26,
+      "subtes": "TIU",
+      "topik": "Figural - Serial Gambar (Rotasi 45° & Inversi)",
+      "soal": "Perhatikan rotasi panah berurutan pada gambar 1 -> 2 -> 3. Arah panah manakah yang tepat pada gambar ke-4?",
+      "svg": "<div class=\"flex flex-wrap items-center gap-2 justify-center py-2\">\n       <svg viewBox=\"0 0 110 110\" class=\"w-24 h-24 border border-slate-300 rounded-xl bg-white p-1\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"55\" y1=\"85\" x2=\"55\" y2=\"25\" stroke=\"#0f172a\" stroke-width=\"4\"/><polygon points=\"55,20 46,35 64,35\" fill=\"#0f172a\"/><text x=\"8\" y=\"18\" font-size=\"11\" fill=\"#64748b\" font-weight=\"bold\">1</text></svg>\n       <span class=\"text-slate-400 font-bold\">→</span>\n       <svg viewBox=\"0 0 110 110\" class=\"w-24 h-24 border border-slate-300 rounded-xl bg-white p-1\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"32\" y1=\"78\" x2=\"78\" y2=\"32\" stroke=\"#2563eb\" stroke-width=\"4\"/><polygon points=\"82,28 66,31 79,44\" fill=\"#2563eb\"/><text x=\"8\" y=\"18\" font-size=\"11\" fill=\"#64748b\" font-weight=\"bold\">2</text></svg>\n       <span class=\"text-slate-400 font-bold\">→</span>\n       <svg viewBox=\"0 0 110 110\" class=\"w-24 h-24 border border-slate-300 rounded-xl bg-white p-1\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"25\" y1=\"55\" x2=\"85\" y2=\"55\" stroke=\"#0f172a\" stroke-width=\"4\"/><polygon points=\"90,55 75,46 75,64\" fill=\"#0f172a\"/><text x=\"8\" y=\"18\" font-size=\"11\" fill=\"#64748b\" font-weight=\"bold\">3</text></svg>\n       <span class=\"text-slate-400 font-bold\">→</span>\n       <svg viewBox=\"0 0 110 110\" class=\"w-24 h-24 border border-slate-300 rounded-xl bg-white p-1\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"20\" width=\"70\" height=\"70\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"2\" stroke-dasharray=\"4\"/><text x=\"48\" y=\"62\" font-size=\"22\" fill=\"#2563eb\" font-weight=\"bold\">?</text></svg>\n     </div>",
+      "opsi": {
+        "A": "Panah biru mengarah lurus ke atas (arah 0°)",
+        "B": "Panah biru mengarah lurus ke kiri (arah 270°)",
+        "C": "Panah hitam mengarah lurus ke bawah (arah 180°)",
+        "D": "Panah hitam mengarah serong kanan-bawah (arah 135°)",
+        "E": "Panah biru mengarah serong kanan-bawah (arah 135°)"
+      },
+      "kunci": "E",
+      "inti_soal": "Dua pola serentak: rotasi 45° searah jarum jam dan warna selang-seling (hitam-biru-hitam-biru).",
+      "trik_cepat": "Trik Cepat TIU: Arah: Atas(0°) -> Kanan-Atas(45°) -> Kanan(90°) -> Kanan-Bawah(135°). Warna: Hitam -> Biru -> Hitam -> Biru!.",
+      "pembahasan": "📌 Inti Soal (Figural - Serial Gambar (Rotasi 45° & Inversi)): Dua pola serentak: rotasi 45° searah jarum jam dan warna selang-seling (hitam-biru-hitam-biru).\n✅ Kunci Jawaban: Opsi E — Panah berputar 45° searah jarum jam setiap langkah, sementara warnanya bergantian hitam dan biru. Maka langkah ke-4 adalah panah biru mengarah serong kanan-bawah (135°).\n🔍 Evaluasi & Eliminasi Opsi Lain:\n• Opsi A (Salah): \"Panah biru mengarah lurus ke atas (arah 0°)\" — Tidak konsisten dengan kombinasi aturan pola (bentuk, rotasi, warna, atau jumlah elemen) pada matriks/serial/analogi.\n• Opsi B (Salah): \"Panah biru mengarah lurus ke kiri (arah 270°)\" — Tidak konsisten dengan kombinasi aturan pola (bentuk, rotasi, warna, atau jumlah elemen) pada matriks/serial/analogi.\n• Opsi C (Salah): \"Panah hitam mengarah lurus ke bawah (arah 180°)\" — Tidak konsisten dengan kombinasi aturan pola (bentuk, rotasi, warna, atau jumlah elemen) pada matriks/serial/analogi.\n• Opsi D (Salah): \"Panah hitam mengarah serong kanan-bawah (arah 135°)\" — Tidak konsisten dengan kombinasi aturan pola (bentuk, rotasi, warna, atau jumlah elemen) pada matriks/serial/analogi."
+    },
+    {
+      "no": 27,
+      "subtes": "TIU",
+      "topik": "Figural - Serial Gambar (Penambahan Garis & Pengurangan Titik)",
+      "soal": "Amati perubahan jumlah garis vertikal dan jumlah titik biru pada gambar 1 -> 2 -> 3. Isi gambar ke-4 yang paling tepat adalah...",
+      "svg": "<div class=\"flex flex-wrap items-center gap-2 justify-center py-2\">\n       <svg viewBox=\"0 0 110 110\" class=\"w-24 h-24 border border-slate-300 rounded-xl bg-white p-1\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"35\" y1=\"25\" x2=\"35\" y2=\"85\" stroke=\"#0f172a\" stroke-width=\"4\"/><circle cx=\"75\" cy=\"30\" r=\"6\" fill=\"#2563eb\"/><circle cx=\"75\" cy=\"48\" r=\"6\" fill=\"#2563eb\"/><circle cx=\"75\" cy=\"66\" r=\"6\" fill=\"#2563eb\"/><circle cx=\"75\" cy=\"84\" r=\"6\" fill=\"#2563eb\"/><text x=\"8\" y=\"18\" font-size=\"11\" fill=\"#64748b\" font-weight=\"bold\">1</text></svg>\n       <span class=\"text-slate-400 font-bold\">→</span>\n       <svg viewBox=\"0 0 110 110\" class=\"w-24 h-24 border border-slate-300 rounded-xl bg-white p-1\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"30\" y1=\"25\" x2=\"30\" y2=\"85\" stroke=\"#0f172a\" stroke-width=\"4\"/><line x1=\"45\" y1=\"25\" x2=\"45\" y2=\"85\" stroke=\"#0f172a\" stroke-width=\"4\"/><circle cx=\"75\" cy=\"35\" r=\"6\" fill=\"#2563eb\"/><circle cx=\"75\" cy=\"55\" r=\"6\" fill=\"#2563eb\"/><circle cx=\"75\" cy=\"75\" r=\"6\" fill=\"#2563eb\"/><text x=\"8\" y=\"18\" font-size=\"11\" fill=\"#64748b\" font-weight=\"bold\">2</text></svg>\n       <span class=\"text-slate-400 font-bold\">→</span>\n       <svg viewBox=\"0 0 110 110\" class=\"w-24 h-24 border border-slate-300 rounded-xl bg-white p-1\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"25\" y1=\"25\" x2=\"25\" y2=\"85\" stroke=\"#0f172a\" stroke-width=\"4\"/><line x1=\"38\" y1=\"25\" x2=\"38\" y2=\"85\" stroke=\"#0f172a\" stroke-width=\"4\"/><line x1=\"51\" y1=\"25\" x2=\"51\" y2=\"85\" stroke=\"#0f172a\" stroke-width=\"4\"/><circle cx=\"78\" cy=\"42\" r=\"6\" fill=\"#2563eb\"/><circle cx=\"78\" cy=\"68\" r=\"6\" fill=\"#2563eb\"/><text x=\"8\" y=\"18\" font-size=\"11\" fill=\"#64748b\" font-weight=\"bold\">3</text></svg>\n       <span class=\"text-slate-400 font-bold\">→</span>\n       <svg viewBox=\"0 0 110 110\" class=\"w-24 h-24 border border-slate-300 rounded-xl bg-white p-1\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"20\" width=\"70\" height=\"70\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"2\" stroke-dasharray=\"4\"/><text x=\"48\" y=\"62\" font-size=\"22\" fill=\"#2563eb\" font-weight=\"bold\">?</text></svg>\n     </div>",
+      "opsi": {
+        "A": "4 garis vertikal dan 1 titik biru",
+        "B": "3 garis vertikal dan 1 titik biru",
+        "C": "4 garis vertikal dan 2 titik biru",
+        "D": "4 garis vertikal tanpa titik biru",
+        "E": "5 garis vertikal dan 1 titik biru"
+      },
+      "kunci": "A",
+      "inti_soal": "Pola berlawanan: garis +1 setiap langkah (1,2,3,4), titik -1 setiap langkah (4,3,2,1).",
+      "trik_cepat": "Trik Cepat TIU: Garis: 1->2->3->4. Titik: 4->3->2->1. Jawabannya 4 garis & 1 titik biru.",
+      "pembahasan": "📌 Inti Soal (Figural - Serial Gambar (Penambahan Garis & Pengurangan Titik)): Pola berlawanan: garis +1 setiap langkah (1,2,3,4), titik -1 setiap langkah (4,3,2,1).\n✅ Kunci Jawaban: Opsi A — Jumlah garis vertikal bertambah 1 (1, 2, 3, 4) sedangkan jumlah titik biru berkurang 1 (4, 3, 2, 1). Jadi gambar ke-4 memiliki 4 garis vertikal dan 1 titik biru.\n🔍 Evaluasi & Eliminasi Opsi Lain:\n• Opsi B (Salah): \"3 garis vertikal dan 1 titik biru\" — Tidak konsisten dengan kombinasi aturan pola (bentuk, rotasi, warna, atau jumlah elemen) pada matriks/serial/analogi.\n• Opsi C (Salah): \"4 garis vertikal dan 2 titik biru\" — Tidak konsisten dengan kombinasi aturan pola (bentuk, rotasi, warna, atau jumlah elemen) pada matriks/serial/analogi.\n• Opsi D (Salah): \"4 garis vertikal tanpa titik biru\" — Tidak konsisten dengan kombinasi aturan pola (bentuk, rotasi, warna, atau jumlah elemen) pada matriks/serial/analogi.\n• Opsi E (Salah): \"5 garis vertikal dan 1 titik biru\" — Tidak konsisten dengan kombinasi aturan pola (bentuk, rotasi, warna, atau jumlah elemen) pada matriks/serial/analogi."
+    },
+    {
+      "no": 28,
+      "subtes": "TIU",
+      "topik": "Figural - Serial Gambar (Pergerakan Diagonal)",
+      "soal": "Perhatikan pergerakan titik merah di dalam persegi pada gambar 1 -> 2 -> 3. Di sudut manakah posisi titik merah pada gambar ke-4?",
+      "svg": "<div class=\"flex flex-wrap items-center gap-2 justify-center py-2\">\n       <svg viewBox=\"0 0 110 110\" class=\"w-24 h-24 border border-slate-300 rounded-xl bg-white p-1\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"20\" width=\"70\" height=\"70\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"3\"/><circle cx=\"32\" cy=\"32\" r=\"7\" fill=\"#dc2626\"/><text x=\"6\" y=\"16\" font-size=\"11\" fill=\"#64748b\" font-weight=\"bold\">1</text></svg>\n       <span class=\"text-slate-400 font-bold\">→</span>\n       <svg viewBox=\"0 0 110 110\" class=\"w-24 h-24 border border-slate-300 rounded-xl bg-white p-1\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"20\" width=\"70\" height=\"70\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"3\"/><circle cx=\"32\" cy=\"78\" r=\"7\" fill=\"#dc2626\"/><text x=\"6\" y=\"16\" font-size=\"11\" fill=\"#64748b\" font-weight=\"bold\">2</text></svg>\n       <span class=\"text-slate-400 font-bold\">→</span>\n       <svg viewBox=\"0 0 110 110\" class=\"w-24 h-24 border border-slate-300 rounded-xl bg-white p-1\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"20\" width=\"70\" height=\"70\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"3\"/><circle cx=\"78\" cy=\"78\" r=\"7\" fill=\"#dc2626\"/><text x=\"6\" y=\"16\" font-size=\"11\" fill=\"#64748b\" font-weight=\"bold\">3</text></svg>\n       <span class=\"text-slate-400 font-bold\">→</span>\n       <svg viewBox=\"0 0 110 110\" class=\"w-24 h-24 border border-slate-300 rounded-xl bg-white p-1\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"20\" width=\"70\" height=\"70\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"2\" stroke-dasharray=\"4\"/><text x=\"48\" y=\"62\" font-size=\"22\" fill=\"#2563eb\" font-weight=\"bold\">?</text></svg>\n     </div>",
+      "opsi": {
+        "A": "Sudut kanan atas",
+        "B": "Sudut kiri atas",
+        "C": "Sudut kiri bawah",
+        "D": "Tepat di tengah persegi",
+        "E": "Sudut kanan bawah"
+      },
+      "kunci": "A",
+      "inti_soal": "Rotasi sudut berlawanan arah jarum jam (CCW).",
+      "trik_cepat": "Trik Cepat TIU: Kiri-Atas -> Kiri-Bawah -> Kanan-Bawah -> berikutnya Kanan-Atas!.",
+      "pembahasan": "📌 Inti Soal (Figural - Serial Gambar (Pergerakan Diagonal)): Rotasi sudut berlawanan arah jarum jam (CCW).\n✅ Kunci Jawaban: Opsi A — Titik merah bergerak 1 sudut berlawanan arah jarum jam setiap langkah, sehingga setelah kanan bawah posisinya berpindah ke sudut kanan atas.\n🔍 Evaluasi & Eliminasi Opsi Lain:\n• Opsi B (Salah): \"Sudut kiri atas\" — Tidak konsisten dengan kombinasi aturan pola (bentuk, rotasi, warna, atau jumlah elemen) pada matriks/serial/analogi.\n• Opsi C (Salah): \"Sudut kiri bawah\" — Tidak konsisten dengan kombinasi aturan pola (bentuk, rotasi, warna, atau jumlah elemen) pada matriks/serial/analogi.\n• Opsi D (Salah): \"Tepat di tengah persegi\" — Tidak konsisten dengan kombinasi aturan pola (bentuk, rotasi, warna, atau jumlah elemen) pada matriks/serial/analogi.\n• Opsi E (Salah): \"Sudut kanan bawah\" — Tidak konsisten dengan kombinasi aturan pola (bentuk, rotasi, warna, atau jumlah elemen) pada matriks/serial/analogi."
+    },
+    {
+      "no": 29,
+      "subtes": "TIU",
+      "topik": "Figural - Analogi Gambar (Tukar Ukuran & Warna)",
+      "soal": "Amati transformasi pada pasangan kiri (lingkaran besar berisi persegi kecil menjadi persegi besar berisi lingkaran kecil). Terapkan aturan yang sama pada pasangan kanan:",
+      "svg": "<div class=\"flex flex-wrap items-center gap-2 justify-center py-2\">\n       <svg viewBox=\"0 0 110 110\" class=\"w-24 h-24 border border-slate-300 rounded-xl bg-white p-1\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"55\" cy=\"55\" r=\"36\" fill=\"#dbeafe\" stroke=\"#1d4ed8\" stroke-width=\"3\"/><rect x=\"42\" y=\"42\" width=\"26\" height=\"26\" fill=\"#0f172a\"/></svg>\n       <span class=\"font-extrabold text-slate-700\">:</span>\n       <svg viewBox=\"0 0 110 110\" class=\"w-24 h-24 border border-slate-300 rounded-xl bg-white p-1\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"20\" width=\"70\" height=\"70\" fill=\"#dbeafe\" stroke=\"#1d4ed8\" stroke-width=\"3\"/><circle cx=\"55\" cy=\"55\" r=\"14\" fill=\"#0f172a\"/></svg>\n       <span class=\"font-extrabold text-blue-600 px-1\">::</span>\n       <svg viewBox=\"0 0 110 110\" class=\"w-24 h-24 border border-slate-300 rounded-xl bg-white p-1\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"55,16 94,88 16,88\" fill=\"#dbeafe\" stroke=\"#1d4ed8\" stroke-width=\"3\"/><polygon points=\"55,52 68,65 55,78 42,65\" fill=\"#0f172a\"/></svg>\n       <span class=\"font-extrabold text-slate-700\">:</span>\n       <svg viewBox=\"0 0 110 110\" class=\"w-24 h-24 border border-slate-300 rounded-xl bg-white p-1\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"20\" width=\"70\" height=\"70\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"2\" stroke-dasharray=\"4\"/><text x=\"48\" y=\"62\" font-size=\"22\" fill=\"#2563eb\" font-weight=\"bold\">?</text></svg>\n     </div>",
+      "opsi": {
+        "A": "Belah ketupat besar hitam berisi lingkaran kecil putih",
+        "B": "Persegi besar biru muda berisi segitiga kecil hitam",
+        "C": "Segitiga besar hitam berisi belah ketupat kecil biru muda",
+        "D": "Belah ketupat besar biru muda berisi segitiga kecil hitam di tengah",
+        "E": "Dua segitiga berdampingan tanpa belah ketupat"
+      },
+      "kunci": "D",
+      "inti_soal": "Analogi tukar posisi bangun luar dan bangun dalam (warna luar tetap biru muda, warna dalam tetap hitam).",
+      "trik_cepat": "Trik Cepat TIU: Bangun luar <-> Bangun dalam bertukar bentuk! Segitiga (luar) & Belah ketupat (dalam) -> Belah ketupat (luar, biru muda) & Segitiga (dalam, hitam).",
+      "pembahasan": "📌 Inti Soal (Figural - Analogi Gambar (Tukar Ukuran & Warna)): Analogi tukar posisi bangun luar dan bangun dalam (warna luar tetap biru muda, warna dalam tetap hitam).\n✅ Kunci Jawaban: Opsi D — Aturan pasangan kiri adalah menukar bentuk bangun luar dengan bangun dalam, sementara gaya warna tetap (luar biru muda, dalam hitam pekat). Jadi hasilnya adalah belah ketupat besar biru muda berisi segitiga kecil hitam.\n🔍 Evaluasi & Eliminasi Opsi Lain:\n• Opsi A (Salah): \"Belah ketupat besar hitam berisi lingkaran kecil putih\" — Tidak konsisten dengan kombinasi aturan pola (bentuk, rotasi, warna, atau jumlah elemen) pada matriks/serial/analogi.\n• Opsi B (Salah): \"Persegi besar biru muda berisi segitiga kecil hitam\" — Tidak konsisten dengan kombinasi aturan pola (bentuk, rotasi, warna, atau jumlah elemen) pada matriks/serial/analogi.\n• Opsi C (Salah): \"Segitiga besar hitam berisi belah ketupat kecil biru muda\" — Tidak konsisten dengan kombinasi aturan pola (bentuk, rotasi, warna, atau jumlah elemen) pada matriks/serial/analogi.\n• Opsi E (Salah): \"Dua segitiga berdampingan tanpa belah ketupat\" — Tidak konsisten dengan kombinasi aturan pola (bentuk, rotasi, warna, atau jumlah elemen) pada matriks/serial/analogi."
+    },
+    {
+      "no": 30,
+      "subtes": "TIU",
+      "topik": "Figural - Analogi Gambar (Duplikasi & Rotasi 90°)",
+      "soal": "Pada pasangan kiri, 1 garis vertikal berubah menjadi 2 garis horizontal sejajar. Jika aturan yang sama diterapkan pada 1 segitiga menghadap ke atas di sebelah kanan, hasilnya adalah...",
+      "svg": "<div class=\"flex flex-wrap items-center gap-2 justify-center py-2\">\n       <svg viewBox=\"0 0 110 110\" class=\"w-24 h-24 border border-slate-300 rounded-xl bg-white p-1\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"55\" y1=\"22\" x2=\"55\" y2=\"88\" stroke=\"#0f172a\" stroke-width=\"5\"/></svg>\n       <span class=\"font-extrabold text-slate-700\">:</span>\n       <svg viewBox=\"0 0 110 110\" class=\"w-24 h-24 border border-slate-300 rounded-xl bg-white p-1\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"22\" y1=\"42\" x2=\"88\" y2=\"42\" stroke=\"#0f172a\" stroke-width=\"5\"/><line x1=\"22\" y1=\"68\" x2=\"88\" y2=\"68\" stroke=\"#0f172a\" stroke-width=\"5\"/></svg>\n       <span class=\"font-extrabold text-blue-600 px-1\">::</span>\n       <svg viewBox=\"0 0 110 110\" class=\"w-24 h-24 border border-slate-300 rounded-xl bg-white p-1\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"55,22 82,80 28,80\" fill=\"#2563eb\"/></svg>\n       <span class=\"font-extrabold text-slate-700\">:</span>\n       <svg viewBox=\"0 0 110 110\" class=\"w-24 h-24 border border-slate-300 rounded-xl bg-white p-1\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"20\" width=\"70\" height=\"70\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"2\" stroke-dasharray=\"4\"/><text x=\"48\" y=\"62\" font-size=\"22\" fill=\"#2563eb\" font-weight=\"bold\">?</text></svg>\n     </div>",
+      "opsi": {
+        "A": "3 segitiga biru menghadap ke atas",
+        "B": "2 lingkaran biru berdampingan",
+        "C": "1 segitiga biru terbalik menghadap ke bawah",
+        "D": "2 segitiga biru menghadap ke kanan (berputar 90° searah jarum jam)",
+        "E": "1 persegi biru di tengah"
+      },
+      "kunci": "D",
+      "inti_soal": "Analogi 2 aturan: jumlah digandakan (×2) dan diputar 90°.",
+      "trik_cepat": "Trik Cepat TIU: 1 -> 2 (digandakan), tegak -> mendatar (putar 90°). Maka 1 segitiga atas -> 2 segitiga hadap kanan!.",
+      "pembahasan": "📌 Inti Soal (Figural - Analogi Gambar (Duplikasi & Rotasi 90°)): Analogi 2 aturan: jumlah digandakan (×2) dan diputar 90°.\n✅ Kunci Jawaban: Opsi D — Elemen digandakan dari 1 menjadi 2 sekaligus diputar 90°. Maka 1 segitiga biru menghadap atas menjadi 2 segitiga biru menghadap ke kanan.\n🔍 Evaluasi & Eliminasi Opsi Lain:\n• Opsi A (Salah): \"3 segitiga biru menghadap ke atas\" — Tidak konsisten dengan kombinasi aturan pola (bentuk, rotasi, warna, atau jumlah elemen) pada matriks/serial/analogi.\n• Opsi B (Salah): \"2 lingkaran biru berdampingan\" — Tidak konsisten dengan kombinasi aturan pola (bentuk, rotasi, warna, atau jumlah elemen) pada matriks/serial/analogi.\n• Opsi C (Salah): \"1 segitiga biru terbalik menghadap ke bawah\" — Tidak konsisten dengan kombinasi aturan pola (bentuk, rotasi, warna, atau jumlah elemen) pada matriks/serial/analogi.\n• Opsi E (Salah): \"1 persegi biru di tengah\" — Tidak konsisten dengan kombinasi aturan pola (bentuk, rotasi, warna, atau jumlah elemen) pada matriks/serial/analogi."
+    },
+    {
+      "no": 31,
+      "subtes": "TIU",
+      "topik": "Figural - Analogi Gambar (Pecah Jadi Dua Bagian)",
+      "soal": "Pada pasangan kiri, sebuah persegi utuh terbelah vertikal menjadi dua persegi panjang terpisah. Jika pola yang sama diterapkan pada lingkaran utuh di sebelah kanan, hasilnya adalah...",
+      "svg": "<div class=\"flex flex-wrap items-center gap-2 justify-center py-2\">\n       <svg viewBox=\"0 0 110 110\" class=\"w-24 h-24 border border-slate-300 rounded-xl bg-white p-1\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"25\" y=\"25\" width=\"60\" height=\"60\" fill=\"#0f172a\"/></svg>\n       <span class=\"font-extrabold text-slate-700\">:</span>\n       <svg viewBox=\"0 0 110 110\" class=\"w-24 h-24 border border-slate-300 rounded-xl bg-white p-1\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"18\" y=\"25\" width=\"26\" height=\"60\" fill=\"#0f172a\"/><rect x=\"66\" y=\"25\" width=\"26\" height=\"60\" fill=\"#0f172a\"/></svg>\n       <span class=\"font-extrabold text-blue-600 px-1\">::</span>\n       <svg viewBox=\"0 0 110 110\" class=\"w-24 h-24 border border-slate-300 rounded-xl bg-white p-1\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"55\" cy=\"55\" r=\"32\" fill=\"#2563eb\"/></svg>\n       <span class=\"font-extrabold text-slate-700\">:</span>\n       <svg viewBox=\"0 0 110 110\" class=\"w-24 h-24 border border-slate-300 rounded-xl bg-white p-1\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"20\" width=\"70\" height=\"70\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"2\" stroke-dasharray=\"4\"/><text x=\"48\" y=\"62\" font-size=\"22\" fill=\"#2563eb\" font-weight=\"bold\">?</text></svg>\n     </div>",
+      "opsi": {
+        "A": "Dua lingkaran biru utuh berukuran kecil",
+        "B": "Lingkaran biru berlubang di tengah",
+        "C": "Dua setengah lingkaran biru yang terpisah ke kiri dan ke kanan",
+        "D": "Satu setengah lingkaran biru di bagian atas saja",
+        "E": "Persegi biru yang terbelah dua"
+      },
+      "kunci": "C",
+      "inti_soal": "Analogi pembelahan bangun secara simetris vertikal.",
+      "trik_cepat": "Trik Cepat TIU: Persegi dibelah vertikal & dipisah kiri-kanan -> Lingkaran dibelah vertikal jadi 2 setengah lingkaran kiri-kanan.",
+      "pembahasan": "📌 Inti Soal (Figural - Analogi Gambar (Pecah Jadi Dua Bagian)): Analogi pembelahan bangun secara simetris vertikal.\n✅ Kunci Jawaban: Opsi C — Bangun utuh dibelah tepat di sumbu vertikal dan digeser menjauh ke kiri dan kanan, sehingga lingkaran utuh menjadi dua setengah lingkaran biru yang terpisah kiri-kanan.\n🔍 Evaluasi & Eliminasi Opsi Lain:\n• Opsi A (Salah): \"Dua lingkaran biru utuh berukuran kecil\" — Tidak konsisten dengan kombinasi aturan pola (bentuk, rotasi, warna, atau jumlah elemen) pada matriks/serial/analogi.\n• Opsi B (Salah): \"Lingkaran biru berlubang di tengah\" — Tidak konsisten dengan kombinasi aturan pola (bentuk, rotasi, warna, atau jumlah elemen) pada matriks/serial/analogi.\n• Opsi D (Salah): \"Satu setengah lingkaran biru di bagian atas saja\" — Tidak konsisten dengan kombinasi aturan pola (bentuk, rotasi, warna, atau jumlah elemen) pada matriks/serial/analogi.\n• Opsi E (Salah): \"Persegi biru yang terbelah dua\" — Tidak konsisten dengan kombinasi aturan pola (bentuk, rotasi, warna, atau jumlah elemen) pada matriks/serial/analogi."
+    },
+    {
+      "no": 32,
+      "subtes": "TIU",
+      "topik": "Figural - Penalaran Matriks 3×3 (Distribusi Bentuk & Warna) [BARU 2026]",
+      "soal": "Perhatikan matriks gambar 3×3 berikut. Setiap baris dan kolom memuat tepat tiga bentuk berbeda (lingkaran, persegi, segitiga) dan tiga warna berbeda (hitam, biru, oranye). Gambar manakah yang tepat mengisi kotak bertanda '?'?",
+      "svg": "<div class=\"grid grid-cols-3 gap-1.5 max-w-[260px] mx-auto py-2\">\n       <svg viewBox=\"0 0 110 110\" class=\"w-20 h-20 border border-slate-300 rounded-xl bg-white p-1\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"55\" cy=\"55\" r=\"28\" fill=\"#0f172a\"/></svg>\n       <svg viewBox=\"0 0 110 110\" class=\"w-20 h-20 border border-slate-300 rounded-xl bg-white p-1\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"28\" y=\"28\" width=\"54\" height=\"54\" fill=\"#2563eb\"/></svg>\n       <svg viewBox=\"0 0 110 110\" class=\"w-20 h-20 border border-slate-300 rounded-xl bg-white p-1\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"55,22 86,82 24,82\" fill=\"#f59e0b\"/></svg>\n       <svg viewBox=\"0 0 110 110\" class=\"w-20 h-20 border border-slate-300 rounded-xl bg-white p-1\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"28\" y=\"28\" width=\"54\" height=\"54\" fill=\"#f59e0b\"/></svg>\n       <svg viewBox=\"0 0 110 110\" class=\"w-20 h-20 border border-slate-300 rounded-xl bg-white p-1\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"55,22 86,82 24,82\" fill=\"#0f172a\"/></svg>\n       <svg viewBox=\"0 0 110 110\" class=\"w-20 h-20 border border-slate-300 rounded-xl bg-white p-1\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"55\" cy=\"55\" r=\"28\" fill=\"#2563eb\"/></svg>\n       <svg viewBox=\"0 0 110 110\" class=\"w-20 h-20 border border-slate-300 rounded-xl bg-white p-1\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"55,22 86,82 24,82\" fill=\"#2563eb\"/></svg>\n       <svg viewBox=\"0 0 110 110\" class=\"w-20 h-20 border border-slate-300 rounded-xl bg-white p-1\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"55\" cy=\"55\" r=\"28\" fill=\"#f59e0b\"/></svg>\n       <svg viewBox=\"0 0 110 110\" class=\"w-20 h-20 border border-slate-300 rounded-xl bg-white p-1\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"48\" y=\"64\" font-size=\"26\" fill=\"#2563eb\" font-weight=\"bold\">?</text></svg>\n     </div>",
+      "opsi": {
+        "A": "Persegi berwarna biru",
+        "B": "Segitiga berwarna oranye",
+        "C": "Persegi berwarna hitam",
+        "D": "Lingkaran berwarna hitam",
+        "E": "Persegi berwarna oranye"
+      },
+      "kunci": "C",
+      "inti_soal": "Penalaran Matriks Latin-Square: tiap baris & kolom wajib memiliki 3 bentuk dan 3 warna lengkap tanpa pengulangan.",
+      "trik_cepat": "Trik Matriks Mentor: Jangan lihat gambar sekaligus! Pisah cek satu per satu: Bentuk -> Jumlah -> Arah/Warna per baris dan kolom. Cek Baris 3: sudah ada Segitiga & Lingkaran -> kurang PERSEGI. Sudah ada Biru & Oranye -> kurang HITAM. Jadi Persegi Hitam!.",
+      "pembahasan": "📌 Inti Soal (Figural - Penalaran Matriks 3×3 (Distribusi Bentuk & Warna) [BARU 2026]): Penalaran Matriks Latin-Square: tiap baris & kolom wajib memiliki 3 bentuk dan 3 warna lengkap tanpa pengulangan.\n✅ Kunci Jawaban: Opsi C — Pada baris ketiga sudah terdapat segitiga (biru) dan lingkaran (oranye). Bentuk yang belum muncul adalah persegi, dan warna yang belum muncul adalah hitam. Cek kolom ketiga (segitiga oranye, lingkaran biru) juga menyisakan persegi hitam.\n🔍 Evaluasi & Eliminasi Opsi Lain:\n• Opsi A (Salah): \"Persegi berwarna biru\" — Tidak konsisten dengan kombinasi aturan pola (bentuk, rotasi, warna, atau jumlah elemen) pada matriks/serial/analogi.\n• Opsi B (Salah): \"Segitiga berwarna oranye\" — Tidak konsisten dengan kombinasi aturan pola (bentuk, rotasi, warna, atau jumlah elemen) pada matriks/serial/analogi.\n• Opsi D (Salah): \"Lingkaran berwarna hitam\" — Tidak konsisten dengan kombinasi aturan pola (bentuk, rotasi, warna, atau jumlah elemen) pada matriks/serial/analogi.\n• Opsi E (Salah): \"Persegi berwarna oranye\" — Tidak konsisten dengan kombinasi aturan pola (bentuk, rotasi, warna, atau jumlah elemen) pada matriks/serial/analogi."
+    },
+    {
+      "no": 33,
+      "subtes": "TIU",
+      "topik": "Figural - Penalaran Matriks 3×3 (Operasi Jumlah Titik) [BARU 2026]",
+      "soal": "Pada matriks 3×3 di bawah ini, jumlah titik pada kolom ketiga merupakan penjumlahan jumlah titik kolom pertama dan kolom kedua pada setiap baris. Berapa titik yang harus ada pada kotak bertanda '?'?",
+      "svg": "<div class=\"grid grid-cols-3 gap-1.5 max-w-[260px] mx-auto py-2\">\n       <svg viewBox=\"0 0 110 110\" class=\"w-20 h-20 border border-slate-300 rounded-xl bg-white p-1\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"55\" cy=\"55\" r=\"9\" fill=\"#0f172a\"/></svg>\n       <svg viewBox=\"0 0 110 110\" class=\"w-20 h-20 border border-slate-300 rounded-xl bg-white p-1\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"38\" cy=\"55\" r=\"9\" fill=\"#0f172a\"/><circle cx=\"72\" cy=\"55\" r=\"9\" fill=\"#0f172a\"/></svg>\n       <svg viewBox=\"0 0 110 110\" class=\"w-20 h-20 border border-slate-300 rounded-xl bg-white p-1\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"28\" cy=\"55\" r=\"9\" fill=\"#0f172a\"/><circle cx=\"55\" cy=\"55\" r=\"9\" fill=\"#0f172a\"/><circle cx=\"82\" cy=\"55\" r=\"9\" fill=\"#0f172a\"/></svg>\n       <svg viewBox=\"0 0 110 110\" class=\"w-20 h-20 border border-slate-300 rounded-xl bg-white p-1\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"38\" cy=\"55\" r=\"9\" fill=\"#2563eb\"/><circle cx=\"72\" cy=\"55\" r=\"9\" fill=\"#2563eb\"/></svg>\n       <svg viewBox=\"0 0 110 110\" class=\"w-20 h-20 border border-slate-300 rounded-xl bg-white p-1\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"38\" cy=\"55\" r=\"9\" fill=\"#2563eb\"/><circle cx=\"72\" cy=\"55\" r=\"9\" fill=\"#2563eb\"/></svg>\n       <svg viewBox=\"0 0 110 110\" class=\"w-20 h-20 border border-slate-300 rounded-xl bg-white p-1\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"35\" cy=\"35\" r=\"8\" fill=\"#2563eb\"/><circle cx=\"75\" cy=\"35\" r=\"8\" fill=\"#2563eb\"/><circle cx=\"35\" cy=\"75\" r=\"8\" fill=\"#2563eb\"/><circle cx=\"75\" cy=\"75\" r=\"8\" fill=\"#2563eb\"/></svg>\n       <svg viewBox=\"0 0 110 110\" class=\"w-20 h-20 border border-slate-300 rounded-xl bg-white p-1\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"28\" cy=\"55\" r=\"8\" fill=\"#059669\"/><circle cx=\"55\" cy=\"55\" r=\"8\" fill=\"#059669\"/><circle cx=\"82\" cy=\"55\" r=\"8\" fill=\"#059669\"/></svg>\n       <svg viewBox=\"0 0 110 110\" class=\"w-20 h-20 border border-slate-300 rounded-xl bg-white p-1\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"38\" cy=\"55\" r=\"8\" fill=\"#059669\"/><circle cx=\"72\" cy=\"55\" r=\"8\" fill=\"#059669\"/></svg>\n       <svg viewBox=\"0 0 110 110\" class=\"w-20 h-20 border border-slate-300 rounded-xl bg-white p-1\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"48\" y=\"64\" font-size=\"26\" fill=\"#2563eb\" font-weight=\"bold\">?</text></svg>\n     </div>",
+      "opsi": {
+        "A": "4 titik hijau",
+        "B": "5 titik hijau",
+        "C": "6 titik hijau",
+        "D": "5 titik biru",
+        "E": "1 titik hijau"
+      },
+      "kunci": "B",
+      "inti_soal": "Penalaran Matriks kuantitatif: Kolom 1 + Kolom 2 = Kolom 3 dengan warna konsisten per baris.",
+      "trik_cepat": "Trik Matriks Mentor: Jangan lihat gambar sekaligus! Pisah cek satu per satu: Bentuk -> Jumlah -> Arah/Warna per baris dan kolom. Baris 1: 1+2=3 (hitam). Baris 2: 2+2=4 (biru). Baris 3: 3+2=5 titik HIJAU!.",
+      "pembahasan": "📌 Inti Soal (Figural - Penalaran Matriks 3×3 (Operasi Jumlah Titik) [BARU 2026]): Penalaran Matriks kuantitatif: Kolom 1 + Kolom 2 = Kolom 3 dengan warna konsisten per baris.\n✅ Kunci Jawaban: Opsi B — Aturan penjumlahan horizontal: baris 1 (1+2=3 hitam), baris 2 (2+2=4 biru), maka baris 3 (3+2=5 titik hijau).\n🔍 Evaluasi & Eliminasi Opsi Lain:\n• Opsi A (Salah): \"4 titik hijau\" — Tidak konsisten dengan kombinasi aturan pola (bentuk, rotasi, warna, atau jumlah elemen) pada matriks/serial/analogi.\n• Opsi C (Salah): \"6 titik hijau\" — Tidak konsisten dengan kombinasi aturan pola (bentuk, rotasi, warna, atau jumlah elemen) pada matriks/serial/analogi.\n• Opsi D (Salah): \"5 titik biru\" — Tidak konsisten dengan kombinasi aturan pola (bentuk, rotasi, warna, atau jumlah elemen) pada matriks/serial/analogi.\n• Opsi E (Salah): \"1 titik hijau\" — Tidak konsisten dengan kombinasi aturan pola (bentuk, rotasi, warna, atau jumlah elemen) pada matriks/serial/analogi."
+    },
+    {
+      "no": 34,
+      "subtes": "TIU",
+      "topik": "Figural - Penalaran Matriks 3×3 (Operasi Pengurangan Elemen / XOR) [BARU 2026]",
+      "soal": "Amati aturan matriks 3×3 berikut: kolom ketiga menggabungkan garis kolom pertama dan kolom kedua, namun garis yang SAMA (muncul di keduanya) saling meniadakan/hilang. Gambar manakah yang mengisi kotak '?'?",
+      "svg": "<div class=\"grid grid-cols-3 gap-1.5 max-w-[260px] mx-auto py-2\">\n       <svg viewBox=\"0 0 110 110\" class=\"w-20 h-20 border border-slate-300 rounded-xl bg-white p-1\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"20\" y1=\"55\" x2=\"90\" y2=\"55\" stroke=\"#0f172a\" stroke-width=\"5\"/><line x1=\"55\" y1=\"20\" x2=\"55\" y2=\"90\" stroke=\"#0f172a\" stroke-width=\"5\"/></svg>\n       <svg viewBox=\"0 0 110 110\" class=\"w-20 h-20 border border-slate-300 rounded-xl bg-white p-1\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"55\" y1=\"20\" x2=\"55\" y2=\"90\" stroke=\"#0f172a\" stroke-width=\"5\"/></svg>\n       <svg viewBox=\"0 0 110 110\" class=\"w-20 h-20 border border-slate-300 rounded-xl bg-white p-1\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"20\" y1=\"55\" x2=\"90\" y2=\"55\" stroke=\"#2563eb\" stroke-width=\"5\"/></svg>\n       <svg viewBox=\"0 0 110 110\" class=\"w-20 h-20 border border-slate-300 rounded-xl bg-white p-1\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"25\" y=\"25\" width=\"60\" height=\"60\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"4\"/><line x1=\"25\" y1=\"25\" x2=\"85\" y2=\"85\" stroke=\"#0f172a\" stroke-width=\"4\"/></svg>\n       <svg viewBox=\"0 0 110 110\" class=\"w-20 h-20 border border-slate-300 rounded-xl bg-white p-1\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"25\" y=\"25\" width=\"60\" height=\"60\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"4\"/></svg>\n       <svg viewBox=\"0 0 110 110\" class=\"w-20 h-20 border border-slate-300 rounded-xl bg-white p-1\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"25\" y1=\"25\" x2=\"85\" y2=\"85\" stroke=\"#2563eb\" stroke-width=\"4\"/></svg>\n       <svg viewBox=\"0 0 110 110\" class=\"w-20 h-20 border border-slate-300 rounded-xl bg-white p-1\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"55\" cy=\"55\" r=\"30\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"4\"/><line x1=\"25\" y1=\"55\" x2=\"85\" y2=\"55\" stroke=\"#0f172a\" stroke-width=\"4\"/></svg>\n       <svg viewBox=\"0 0 110 110\" class=\"w-20 h-20 border border-slate-300 rounded-xl bg-white p-1\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"25\" y1=\"55\" x2=\"85\" y2=\"55\" stroke=\"#0f172a\" stroke-width=\"4\"/></svg>\n       <svg viewBox=\"0 0 110 110\" class=\"w-20 h-20 border border-slate-300 rounded-xl bg-white p-1\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"48\" y=\"64\" font-size=\"26\" fill=\"#2563eb\" font-weight=\"bold\">?</text></svg>\n     </div>",
+      "opsi": {
+        "A": "Lingkaran beserta garis horizontal di tengahnya",
+        "B": "Lingkaran saja tanpa garis horizontal",
+        "C": "Lingkaran dengan garis vertikal di tengahnya",
+        "D": "Kotak kosong tanpa gambar",
+        "E": "Garis horizontal saja tanpa lingkaran"
+      },
+      "kunci": "B",
+      "inti_soal": "Logika XOR visual pada matriks 3×3 (elemen yang sama di Kolom 1 & 2 dihilangkan).",
+      "trik_cepat": "Trik Matriks Mentor: Jangan lihat gambar sekaligus! Pisah cek satu per satu: Bentuk -> Jumlah -> Arah/Warna per baris dan kolom. Baris 3: (Lingkaran + Garis Horizontal) dikurangi (Garis Horizontal) = tersisa LINGKARAN SAJA!.",
+      "pembahasan": "📌 Inti Soal (Figural - Penalaran Matriks 3×3 (Operasi Pengurangan Elemen / XOR) [BARU 2026]): Logika XOR visual pada matriks 3×3 (elemen yang sama di Kolom 1 & 2 dihilangkan).\n✅ Kunci Jawaban: Opsi B — Garis horizontal muncul di Kolom 1 dan Kolom 2 pada baris ketiga sehingga saling meniadakan. Yang tersisa di Kolom 3 hanyalah lingkaran tanpa garis horizontal.\n🔍 Evaluasi & Eliminasi Opsi Lain:\n• Opsi A (Salah): \"Lingkaran beserta garis horizontal di tengahnya\" — Tidak konsisten dengan kombinasi aturan pola (bentuk, rotasi, warna, atau jumlah elemen) pada matriks/serial/analogi.\n• Opsi C (Salah): \"Lingkaran dengan garis vertikal di tengahnya\" — Tidak konsisten dengan kombinasi aturan pola (bentuk, rotasi, warna, atau jumlah elemen) pada matriks/serial/analogi.\n• Opsi D (Salah): \"Kotak kosong tanpa gambar\" — Tidak konsisten dengan kombinasi aturan pola (bentuk, rotasi, warna, atau jumlah elemen) pada matriks/serial/analogi.\n• Opsi E (Salah): \"Garis horizontal saja tanpa lingkaran\" — Tidak konsisten dengan kombinasi aturan pola (bentuk, rotasi, warna, atau jumlah elemen) pada matriks/serial/analogi."
+    },
+    {
+      "no": 35,
+      "subtes": "TIU",
+      "topik": "Figural - Penalaran Matriks 3×3 (Rotasi Bertahap Baris & Kolom) [BARU 2026]",
+      "soal": "Pada matriks 3×3 berikut, jarum jam berputar 90° searah jarum jam setiap bergeser satu kolom ke kanan, dan juga berputar 90° searah jarum jam setiap turun satu baris. Ke arah manakah jarum pada kotak '?'?",
+      "svg": "<div class=\"grid grid-cols-3 gap-1.5 max-w-[260px] mx-auto py-2\">\n       <svg viewBox=\"0 0 110 110\" class=\"w-20 h-20 border border-slate-300 rounded-xl bg-white p-1\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"55\" cy=\"55\" r=\"34\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"2\"/><line x1=\"55\" y1=\"55\" x2=\"55\" y2=\"25\" stroke=\"#0f172a\" stroke-width=\"4\"/></svg>\n       <svg viewBox=\"0 0 110 110\" class=\"w-20 h-20 border border-slate-300 rounded-xl bg-white p-1\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"55\" cy=\"55\" r=\"34\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"2\"/><line x1=\"55\" y1=\"55\" x2=\"85\" y2=\"55\" stroke=\"#0f172a\" stroke-width=\"4\"/></svg>\n       <svg viewBox=\"0 0 110 110\" class=\"w-20 h-20 border border-slate-300 rounded-xl bg-white p-1\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"55\" cy=\"55\" r=\"34\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"2\"/><line x1=\"55\" y1=\"55\" x2=\"55\" y2=\"85\" stroke=\"#0f172a\" stroke-width=\"4\"/></svg>\n       <svg viewBox=\"0 0 110 110\" class=\"w-20 h-20 border border-slate-300 rounded-xl bg-white p-1\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"55\" cy=\"55\" r=\"34\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"2\"/><line x1=\"55\" y1=\"55\" x2=\"85\" y2=\"55\" stroke=\"#0f172a\" stroke-width=\"4\"/></svg>\n       <svg viewBox=\"0 0 110 110\" class=\"w-20 h-20 border border-slate-300 rounded-xl bg-white p-1\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"55\" cy=\"55\" r=\"34\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"2\"/><line x1=\"55\" y1=\"55\" x2=\"55\" y2=\"85\" stroke=\"#0f172a\" stroke-width=\"4\"/></svg>\n       <svg viewBox=\"0 0 110 110\" class=\"w-20 h-20 border border-slate-300 rounded-xl bg-white p-1\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"55\" cy=\"55\" r=\"34\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"2\"/><line x1=\"55\" y1=\"55\" x2=\"25\" y2=\"55\" stroke=\"#0f172a\" stroke-width=\"4\"/></svg>\n       <svg viewBox=\"0 0 110 110\" class=\"w-20 h-20 border border-slate-300 rounded-xl bg-white p-1\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"55\" cy=\"55\" r=\"34\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"2\"/><line x1=\"55\" y1=\"55\" x2=\"55\" y2=\"85\" stroke=\"#0f172a\" stroke-width=\"4\"/></svg>\n       <svg viewBox=\"0 0 110 110\" class=\"w-20 h-20 border border-slate-300 rounded-xl bg-white p-1\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"55\" cy=\"55\" r=\"34\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"2\"/><line x1=\"55\" y1=\"55\" x2=\"25\" y2=\"55\" stroke=\"#0f172a\" stroke-width=\"4\"/></svg>\n       <svg viewBox=\"0 0 110 110\" class=\"w-20 h-20 border border-slate-300 rounded-xl bg-white p-1\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"48\" y=\"64\" font-size=\"26\" fill=\"#2563eb\" font-weight=\"bold\">?</text></svg>\n     </div>",
+      "opsi": {
+        "A": "Ke bawah (arah jam 6)",
+        "B": "Serong kanan atas (arah jam 1.30)",
+        "C": "Ke kiri (arah jam 9)",
+        "D": "Ke kanan (arah jam 3)",
+        "E": "Ke atas (arah jam 12)"
+      },
+      "kunci": "E",
+      "inti_soal": "Penalaran Matriks rotasi konsisten secara baris maupun kolom.",
+      "trik_cepat": "Trik Matriks Mentor: Jangan lihat gambar sekaligus! Pisah cek satu per satu: Bentuk -> Jumlah -> Arah/Warna per baris dan kolom. Cek Baris 3: Bawah(6) -> Kiri(9) -> putar 90° CW = ATAS(12)! Cek Kolom 3: Bawah(6) -> Kiri(9) -> ATAS(12)!.",
+      "pembahasan": "📌 Inti Soal (Figural - Penalaran Matriks 3×3 (Rotasi Bertahap Baris & Kolom) [BARU 2026]): Penalaran Matriks rotasi konsisten secara baris maupun kolom.\n✅ Kunci Jawaban: Opsi E — Baik dibaca dari kiri ke kanan pada baris ketiga (jam 6 -> jam 9 -> jam 12) maupun dari atas ke bawah pada kolom ketiga (jam 6 -> jam 9 -> jam 12), hasilnya konsisten mengarah ke atas (jam 12).\n🔍 Evaluasi & Eliminasi Opsi Lain:\n• Opsi A (Salah): \"Ke bawah (arah jam 6)\" — Tidak konsisten dengan kombinasi aturan pola (bentuk, rotasi, warna, atau jumlah elemen) pada matriks/serial/analogi.\n• Opsi B (Salah): \"Serong kanan atas (arah jam 1.30)\" — Tidak konsisten dengan kombinasi aturan pola (bentuk, rotasi, warna, atau jumlah elemen) pada matriks/serial/analogi.\n• Opsi C (Salah): \"Ke kiri (arah jam 9)\" — Tidak konsisten dengan kombinasi aturan pola (bentuk, rotasi, warna, atau jumlah elemen) pada matriks/serial/analogi.\n• Opsi D (Salah): \"Ke kanan (arah jam 3)\" — Tidak konsisten dengan kombinasi aturan pola (bentuk, rotasi, warna, atau jumlah elemen) pada matriks/serial/analogi."
+    }
+  ]
+}

@@ -1,6 +1,10 @@
 {
   "id": "latihan-tkp-1",
   "judul": "Latihan Bab TKP - Paket 1 (45 Soal)",
+  "kategori": "latihan_bab",
+  "deskripsi": "Latihan fokus 45 soal TKP lengkap dengan bedah peringkat skor 5 → 1.",
+  "durasi_menit": 40,
+  "jumlah_soal": 45,
   "soal": [
     {
       "no": 1,
@@ -9,22 +13,22 @@
       "soal": "Saat Anda sedang bertugas di loket pelayanan terpadu menjelang jam istirahat siang, seorang warga lansia datang dengan nada bicara tinggi dan marah-marah karena berkas permohonannya ditolak oleh sistem daring padahal ia sudah dua kali bolak-balik dari desa yang jauh. Sikap Anda yang paling tepat adalah...",
       "opsi": {
         "A": "Meminta petugas keamanan menenangkan warga tersebut terlebih dahulu di ruang tunggu karena jam istirahat siang sudah tiba",
-        "B": "Mendengarkan keluhannya dengan tenang dan empati, memeriksa letak kendala pada berkasnya di sistem, lalu membantunya memperbaiki unggahan saat itu juga hingga tuntas",
-        "C": "Menjelaskan dengan tegas bahwa penolakan dilakukan secara otomatis oleh sistem komputer sehingga petugas loket tidak dapat disalahkan",
-        "D": "Memberikan brosur panduan penggunaan aplikasi daring dan memintanya meminta bantuan anggota keluarga di rumah untuk mengunggah ulang",
-        "E": "Menerima berkas fisiknya untuk disimpan di meja Anda dan berjanji akan mengeceknya besok pagi jika antrean sudah sepi"
+        "B": "Memberikan brosur panduan penggunaan aplikasi daring dan memintanya meminta bantuan anggota keluarga di rumah untuk mengunggah ulang",
+        "C": "Mendengarkan keluhannya dengan tenang dan empati, memeriksa letak kendala pada berkasnya di sistem",
+        "D": "Menerima berkas fisiknya untuk disimpan di meja Anda dan berjanji akan mengeceknya besok pagi jika antrean sudah sepi",
+        "E": "Menjelaskan dengan tegas bahwa penolakan dilakukan secara otomatis oleh sistem komputer sehingga petugas loket tidak dapat disalahkan"
       },
       "skor_opsi": {
         "A": 1,
-        "B": 5,
-        "C": 2,
-        "D": 3,
-        "E": 4
+        "B": 3,
+        "C": 5,
+        "D": 4,
+        "E": 2
       },
-      "kunci": "B",
+      "kunci": "C",
       "inti_soal": "Menghadapi pengguna layanan yang emosi/kesulitan (khususnya kelompok rentan/lansia) di loket pelayanan.",
-      "trik_cepat": "Rumus Pelayanan Publik: Tenangkan dengan empati + Cek akar masalah + Beri solusi tuntas saat itu juga sesuai prosedur (B = 5). Poin 4 (E) membantu tapi menunda hingga besok.",
-      "pembahasan": "Rincian Skor:\n• B (Poin 5): Responsif, empatik terhadap lansia, dan menyelesaikan masalah langsung hingga tuntas.\n• E (Poin 4): Berinisiatif membantu namun menunda penyelesaian hingga esok hari.\n• D (Poin 3): Memberi informasi standar tetapi membebankan lansia untuk mengulang sendiri di rumah.\n• C (Poin 2): Defensif dan menyalahkan sistem tanpa memberi solusi.\n• A (Poin 1): Menghindar dari tanggung jawab pelayanan."
+      "trik_cepat": "Trik 5 Ciri Poin 5 TKP: Pilih tindakan yang tuntas, proaktif, ramah/etis, dikomunikasikan jelas, dan tidak menimbulkan masalah baru. Rumus Pelayanan Publik: Tenangkan dengan empati + Cek akar masalah + Beri solusi tuntas saat itu juga sesuai prosedur (B = 5). Poin 4 (E) membantu tapi menunda hingga besok.",
+      "pembahasan": "📌 Inti Pengukuran (Pelayanan Publik - Penanganan Keluhan & Empati): Menghadapi pengguna layanan yang emosi/kesulitan (khususnya kelompok rentan/lansia) di loket pelayanan.\n✅ Analisis Kunci Terbaik — Opsi C (Skor 5): Rincian Skor:\n📊 Bedah Peringkat Skor Seluruh Opsi (5 → 1):\n• Opsi C (Skor 5): \"Mendengarkan keluhannya dengan tenang dan empati, memeriksa letak kendal...\" — Paling tuntas, proaktif, solutif, dan menjaga integritas/etika ASN.\n• Opsi D (Skor 4): \"Menerima berkas fisiknya untuk disimpan di meja Anda dan berjanji akan m...\" — Sudah berniat baik dan cukup kooperatif, namun langkah penyelesaiannya belum sekomprehensif opsi skor 5.\n• Opsi B (Skor 3): \"Memberikan brosur panduan penggunaan aplikasi daring dan memintanya memi...\" — Cenderung pasif, normatif, atau menyelesaikan masalah secara setengah jalan.\n• Opsi E (Skor 2): \"Menjelaskan dengan tegas bahwa penolakan dilakukan secara otomatis oleh ...\" — Kurang empatik/kurang inisiatif sehingga berpotensi menghambat kualitas layanan atau kerja sama.\n• Opsi A (Skor 1): \"Meminta petugas keamanan menenangkan warga tersebut terlebih dahulu di r...\" — Menghindari tanggung jawab, emosional, atau bertentangan langsung dengan kode etik ASN."
     },
     {
       "no": 2,
@@ -32,7 +36,7 @@
       "topik": "Pelayanan Publik - Ketidakadilan Antrean & Integritas Layanan",
       "soal": "Ketika antrean pelayanan pencetakan dokumen kependudukan sedang sangat padat, seorang kenalan lama orang tua Anda datang menghampiri meja kerja Anda dari pintu samping dan meminta tolong agar berkasnya didahulukan karena ia harus segera mengejar jadwal kereta. Tindakan Anda adalah...",
       "opsi": {
-        "A": "Menolak dengan sopan permintaan mendahului antrean, mengarahkannya mengambil nomor antrean reguler, serta menginformasikan opsi layanan dokumen digital (IKD) yang bisa diakses cepat lewat ponsel",
+        "A": "Menolak dengan sopan permintaan mendahului antrean, mengarahkannya mengambil nomor antrean reguler",
         "B": "Membantu memproses berkasnya secara diam-diam di sela-sela antrean warga lain demi menjaga hubungan baik keluarga",
         "C": "Menolak permintaannya dengan suara keras di depan antrean warga agar menjadi pelajaran bagi pemohon lain",
         "D": "Meminta rekan kerja di meja sebelah untuk memproses berkas kenalan tersebut agar Anda tidak terlihat memihak",
@@ -41,14 +45,14 @@
       "skor_opsi": {
         "A": 5,
         "B": 1,
-        "C": 2,
+        "C": 3,
         "D": 2,
         "E": 4
       },
       "kunci": "A",
       "inti_soal": "Menjaga keadilan standar pelayanan publik tanpa diskriminasi/favoritisme namun tetap solutif.",
-      "trik_cepat": "Jangan pernah memotong antrean publik demi kenalan (B/D = rendah). Pilih opsi yang tegas menjaga aturan antrean secara santun SEKALIGUS menawarkan alternatif resmi yang cepat seperti layanan digital (A = 5).",
-      "pembahasan": "Rincian Skor:\n• A (Poin 5): Konsisten menjaga keadilan antrean secara sopan sekaligus memberikan solusi alternatif resmi (layanan digital) yang menjawab kebutuhan mendesak pemohon.\n• E (Poin 4): Menjaga antrean warga lain tidak terganggu, namun kurang memberi solusi cepat yang sah.\n• C (Poin 3/2): Menegakkan aturan tetapi caranya mempermalukan pemohon (tidak ramah).\n• D (Poin 2): Melempar praktik nepotisme ke rekan kerja.\n• B (Poin 1): Melanggar SOP pelayanan dan mencederai keadilan publik."
+      "trik_cepat": "Trik 5 Ciri Poin 5 TKP: Pilih tindakan yang tuntas, proaktif, ramah/etis, dikomunikasikan jelas, dan tidak menimbulkan masalah baru. Jangan pernah memotong antrean publik demi kenalan (B/D = rendah). Pilih opsi yang tegas menjaga aturan antrean secara santun SEKALIGUS menawarkan alternatif resmi yang cepat seperti layanan digital (A = 5).",
+      "pembahasan": "📌 Inti Pengukuran (Pelayanan Publik - Ketidakadilan Antrean & Integritas Layanan): Menjaga keadilan standar pelayanan publik tanpa diskriminasi/favoritisme namun tetap solutif.\n✅ Analisis Kunci Terbaik — Opsi A (Skor 5): Rincian Skor:\n📊 Bedah Peringkat Skor Seluruh Opsi (5 → 1):\n• Opsi A (Skor 5): \"Menolak dengan sopan permintaan mendahului antrean, mengarahkannya menga...\" — Paling tuntas, proaktif, solutif, dan menjaga integritas/etika ASN.\n• Opsi E (Skor 4): \"Menyuruhnya menunggu sampai seluruh antrean hari itu habis baru kemudian...\" — Sudah berniat baik dan cukup kooperatif, namun langkah penyelesaiannya belum sekomprehensif opsi skor 5.\n• Opsi C (Skor 3): \"Menolak permintaannya dengan suara keras di depan antrean warga agar men...\" — Cenderung pasif, normatif, atau menyelesaikan masalah secara setengah jalan.\n• Opsi D (Skor 2): \"Meminta rekan kerja di meja sebelah untuk memproses berkas kenalan terse...\" — Kurang empatik/kurang inisiatif sehingga berpotensi menghambat kualitas layanan atau kerja sama.\n• Opsi B (Skor 1): \"Membantu memproses berkasnya secara diam-diam di sela-sela antrean warga...\" — Menghindari tanggung jawab, emosional, atau bertentangan langsung dengan kode etik ASN."
     },
     {
       "no": 3,
@@ -56,23 +60,23 @@
       "topik": "Pelayanan Publik - Gangguan Sistem & Komunikasi Krisis",
       "soal": "Server pusat layanan perizinan di kantor Anda tiba-tiba mengalami gangguan teknis nasional sehingga proses verifikasi terhenti selama minimal satu jam, sementara ruang tunggu sudah dipenuhi puluhan pemohon yang mulai gelisah. Sebagai petugas garda depan, langkah terbaik yang Anda lakukan adalah...",
       "opsi": {
-        "A": "Tetap duduk di balik loket sambil menunggu pengumuman resmi dari tim IT pusat tanpa memberi tahu pemohon",
-        "B": "Menyampaikan permohonan maaf secara terbuka kepada seluruh pemohon, menjelaskan estimasi waktu pemulihan, dan melakukan pengecekan kelengkapan berkas fisik terlebih dahulu agar begitu server pulih proses input langsung cepat",
+        "A": "Tetap duduk di balik loket sambil menunggu pengumuman resmi dari tim IT pusat tanpa memberi tahu pemohon sesuai pertimbangan pribadi pada kondisi tersebut",
+        "B": "Menjelaskan gangguan server hanya kepada pemohon yang bertanya langsung ke meja loket",
         "C": "Meminta seluruh pemohon pulang ke rumah masing-masing dan kembali lagi keesokan harinya",
-        "D": "Menempelkan kertas pengumuman 'Server Rusak' di kaca loket lalu menutup jendela pelayanan sementara",
-        "E": "Menjelaskan gangguan server hanya kepada pemohon yang bertanya langsung ke meja loket"
+        "D": "Menyampaikan permohonan maaf secara terbuka kepada seluruh pemohon, menjelaskan estimasi waktu pemulihan, dan melakukan pengecekan kelengkapan berkas fisik terlebih dahulu",
+        "E": "Menempelkan kertas pengumuman 'Server Rusak' di kaca loket lalu menutup jendela pelayanan sementara pada saat menghadapi situasi kerja tersebut"
       },
       "skor_opsi": {
         "A": 1,
-        "B": 5,
+        "B": 4,
         "C": 2,
-        "D": 3,
-        "E": 4
+        "D": 5,
+        "E": 3
       },
-      "kunci": "B",
+      "kunci": "D",
       "inti_soal": "Sikap proaktif petugas pelayanan saat terjadi gangguan sistem/server down.",
-      "trik_cepat": "Saat server down: (1) Komunikasikan transparan & minta maaf, (2) Lakukan langkah pra-verifikasi manual agar waktu tunggu warga tidak terbuang sia-sia (B = 5).",
-      "pembahasan": "Rincian Skor:\n• B (Poin 5): Komunikatif, menenangkan publik dengan kepastian informasi, dan proaktif mencicil pemeriksaan berkas sehingga layanan tetap produktif.\n• E (Poin 4): Memberi penjelasan namun pasif (hanya kepada yang bertanya).\n• D (Poin 3): Memberi informasi satu arah tanpa empati maupun solusi alternatif.\n• C (Poin 2): Merugikan waktu dan biaya warga yang sudah datang.\n• A (Poin 1): Pasif dan memicu kemarahan publik karena ketidakpastian."
+      "trik_cepat": "Trik 5 Ciri Poin 5 TKP: Pilih tindakan yang tuntas, proaktif, ramah/etis, dikomunikasikan jelas, dan tidak menimbulkan masalah baru. Saat server down: (1) Komunikasikan transparan & minta maaf, (2) Lakukan langkah pra-verifikasi manual agar waktu tunggu warga tidak terbuang sia-sia (B = 5).",
+      "pembahasan": "📌 Inti Pengukuran (Pelayanan Publik - Gangguan Sistem & Komunikasi Krisis): Sikap proaktif petugas pelayanan saat terjadi gangguan sistem/server down.\n✅ Analisis Kunci Terbaik — Opsi D (Skor 5): Rincian Skor:\n📊 Bedah Peringkat Skor Seluruh Opsi (5 → 1):\n• Opsi D (Skor 5): \"Menyampaikan permohonan maaf secara terbuka kepada seluruh pemohon, menj...\" — Paling tuntas, proaktif, solutif, dan menjaga integritas/etika ASN.\n• Opsi B (Skor 4): \"Menjelaskan gangguan server hanya kepada pemohon yang bertanya langsung ...\" — Sudah berniat baik dan cukup kooperatif, namun langkah penyelesaiannya belum sekomprehensif opsi skor 5.\n• Opsi E (Skor 3): \"Menempelkan kertas pengumuman 'Server Rusak' di kaca loket lalu menutup ...\" — Cenderung pasif, normatif, atau menyelesaikan masalah secara setengah jalan.\n• Opsi C (Skor 2): \"Meminta seluruh pemohon pulang ke rumah masing-masing dan kembali lagi k...\" — Kurang empatik/kurang inisiatif sehingga berpotensi menghambat kualitas layanan atau kerja sama.\n• Opsi A (Skor 1): \"Tetap duduk di balik loket sambil menunggu pengumuman resmi dari tim IT ...\" — Menghindari tanggung jawab, emosional, atau bertentangan langsung dengan kode etik ASN."
     },
     {
       "no": 4,
@@ -81,22 +85,22 @@
       "soal": "Anda melihat seorang pemohon pengguna kursi roda kesulitan menjangkau loket pelayanan di lantai dua karena lift gedung sedang dalam perawatan berkala. Sebagai petugas layanan di lantai satu yang sebenarnya menangani bagian informasi umum, tindakan Anda adalah...",
       "opsi": {
         "A": "Menghampiri pemohon tersebut, menyediakan meja layanan prioritas di lantai satu, dan berkoordinasi dengan petugas lantai dua untuk turun melayani langsung di lantai satu",
-        "B": "Menyarankan pemohon tersebut menunda pengurusan berkas hingga perbaikan lift selesai minggu depan",
-        "C": "Menginformasikan bahwa loket yang dituju berada di lantai dua dan meminta keluarganya membantu mengangkat kursi roda melewati tangga",
-        "D": "Menerima berkas pemohon tersebut di lantai satu lalu meletakkannya di tumpukan surat masuk lantai dua saat jam pulang kantor",
-        "E": "Melaporkan kendala lift tersebut kepada bagian rumah tangga gedung agar segera diperbaiki"
+        "B": "Menginformasikan bahwa loket yang dituju berada di lantai dua dan meminta keluarganya membantu mengangkat kursi roda melewati tangga dalam situasi pelayanan kerja saat itu juga",
+        "C": "Melaporkan kendala lift tersebut kepada bagian rumah tangga gedung agar segera diperbaiki",
+        "D": "Menerima berkas pemohon tersebut di lantai satu lalu meletakkannya di tumpukan surat masuk lantai dua saat jam pulang kantor selama jam operasional kerja berlangsung dalam situasi pelayanan kerja saat itu juga",
+        "E": "Menyarankan pemohon tersebut menunda pengurusan berkas hingga perbaikan lift selesai minggu depan"
       },
       "skor_opsi": {
         "A": 5,
-        "B": 1,
-        "C": 2,
+        "B": 2,
+        "C": 3,
         "D": 4,
-        "E": 3
+        "E": 1
       },
       "kunci": "A",
       "inti_soal": "Pelayanan inklusif dan jemput bola bagi penyandang disabilitas.",
-      "trik_cepat": "Prinsip pelayanan ramah disabilitas: jika fasilitas akses terkendala, petugas yang menjemput bola mendatangi pemohon (A = 5).",
-      "pembahasan": "Rincian Skor:\n• A (Poin 5): Sangat responsif, menerapkan prinsip layanan inklusif/jemput bola sehingga pemohon disabilitas terlayani tuntas dan bermartabat.\n• D (Poin 4): Membantu menerima berkas namun prosesnya tertunda hingga jam pulang.\n• E (Poin 3): Fokus pada pelaporan fasilitas namun belum menyelesaikan kebutuhan langsung pemohon saat itu.\n• C (Poin 2): Tidak empatik dan membahayakan keselamatan pemohon.\n• B (Poin 1): Menolak layanan secara halus dan merugikan warga."
+      "trik_cepat": "Trik 5 Ciri Poin 5 TKP: Pilih tindakan yang tuntas, proaktif, ramah/etis, dikomunikasikan jelas, dan tidak menimbulkan masalah baru. Prinsip pelayanan ramah disabilitas: jika fasilitas akses terkendala, petugas yang menjemput bola mendatangi pemohon (A = 5).",
+      "pembahasan": "📌 Inti Pengukuran (Pelayanan Publik - Aksesibilitas Kelompok Rentan/Disabilitas): Pelayanan inklusif dan jemput bola bagi penyandang disabilitas.\n✅ Analisis Kunci Terbaik — Opsi A (Skor 5): Rincian Skor:\n📊 Bedah Peringkat Skor Seluruh Opsi (5 → 1):\n• Opsi A (Skor 5): \"Menghampiri pemohon tersebut, menyediakan meja layanan prioritas di lant...\" — Paling tuntas, proaktif, solutif, dan menjaga integritas/etika ASN.\n• Opsi D (Skor 4): \"Menerima berkas pemohon tersebut di lantai satu lalu meletakkannya di tu...\" — Sudah berniat baik dan cukup kooperatif, namun langkah penyelesaiannya belum sekomprehensif opsi skor 5.\n• Opsi C (Skor 3): \"Melaporkan kendala lift tersebut kepada bagian rumah tangga gedung agar ...\" — Cenderung pasif, normatif, atau menyelesaikan masalah secara setengah jalan.\n• Opsi B (Skor 2): \"Menginformasikan bahwa loket yang dituju berada di lantai dua dan memint...\" — Kurang empatik/kurang inisiatif sehingga berpotensi menghambat kualitas layanan atau kerja sama.\n• Opsi E (Skor 1): \"Menyarankan pemohon tersebut menunda pengurusan berkas hingga perbaikan ...\" — Menghindari tanggung jawab, emosional, atau bertentangan langsung dengan kode etik ASN."
     },
     {
       "no": 5,
@@ -104,23 +108,23 @@
       "topik": "Pelayanan Publik - Inovasi & Penyederhanaan Prosedur",
       "soal": "Banyak masyarakat mengeluhkan melalui kolom ulasan Google Maps kantor Anda bahwa syarat pengurusan surat keterangan di unit Anda terlalu membingungkan sehingga banyak warga salah membawa dokumen. Sebagai staf pelayanan di unit tersebut, tindakan yang Anda ambil adalah...",
       "opsi": {
-        "A": "Membalas komentar di Google Maps satu per satu bahwa aturan persyaratan sudah ditempel di papan pengumuman kantor",
-        "B": "Merancang infografis daftar periksa (checklist) persyaratan yang sederhana beserta kode QR tautan unduh formulir untuk diusulkan kepada atasan agar dipasang di media sosial dan profil lokasi kantor",
-        "C": "Mengusulkan kepada atasan agar fitur ulasan publik dinonaktifkan supaya citra instansi tidak turun",
-        "D": "Menjelaskan persyaratan dengan lebih perlahan kepada warga yang sudah telanjur datang ke loket",
-        "E": "Menunggu instruksi pembaruan standar pelayanan dari kementerian pusat sebelum melakukan perubahan informasi"
+        "A": "Menunggu instruksi pembaruan standar pelayanan dari kementerian pusat sebelum melakukan perubahan informasi sesuai pertimbangan pribadi pada kondisi tersebut",
+        "B": "Mengusulkan kepada atasan agar fitur ulasan publik dinonaktifkan supaya citra instansi tidak turun",
+        "C": "Membalas komentar di Google Maps satu per satu bahwa aturan persyaratan sudah ditempel di papan pengumuman kantor selama jam operasional kerja berlangsung",
+        "D": "Merancang infografis daftar periksa (checklist) persyaratan yang sederhana beserta kode QR tautan unduh formulir untuk diusulkan kepada atasan",
+        "E": "Menjelaskan persyaratan dengan lebih perlahan kepada warga yang sudah telanjur datang ke loket"
       },
       "skor_opsi": {
-        "A": 2,
-        "B": 5,
-        "C": 1,
-        "D": 4,
-        "E": 3
+        "A": 3,
+        "B": 1,
+        "C": 2,
+        "D": 5,
+        "E": 4
       },
-      "kunci": "B",
+      "kunci": "D",
       "inti_soal": "Merespons umpan balik masyarakat dengan inovasi informasi layanan yang mudah dipahami.",
-      "trik_cepat": "Ubah keluhan warga menjadi inovasi konkret (infografis checklist + QR code di kanal digital) yang dikoordinasikan bersama atasan (B = 5).",
-      "pembahasan": "Rincian Skor:\n• B (Poin 5): Proaktif, solutif, dan menyentuh akar masalah (asimetri informasi sebelum warga datang ke kantor).\n• D (Poin 4): Sikap pelayanan baik di loket, namun belum mencegah warga salah membawa berkas dari rumah.\n• E (Poin 3): Pasif menunggu arahan.\n• A (Poin 2): Defensif terhadap kritik publik.\n• C (Poin 1): Anti-kritik dan menutup ruang transparansi publik."
+      "trik_cepat": "Trik 5 Ciri Poin 5 TKP: Pilih tindakan yang tuntas, proaktif, ramah/etis, dikomunikasikan jelas, dan tidak menimbulkan masalah baru. Ubah keluhan warga menjadi inovasi konkret (infografis checklist + QR code di kanal digital) yang dikoordinasikan bersama atasan (B = 5).",
+      "pembahasan": "📌 Inti Pengukuran (Pelayanan Publik - Inovasi & Penyederhanaan Prosedur): Merespons umpan balik masyarakat dengan inovasi informasi layanan yang mudah dipahami.\n✅ Analisis Kunci Terbaik — Opsi D (Skor 5): Rincian Skor:\n📊 Bedah Peringkat Skor Seluruh Opsi (5 → 1):\n• Opsi D (Skor 5): \"Merancang infografis daftar periksa (checklist) persyaratan yang sederha...\" — Paling tuntas, proaktif, solutif, dan menjaga integritas/etika ASN.\n• Opsi E (Skor 4): \"Menjelaskan persyaratan dengan lebih perlahan kepada warga yang sudah te...\" — Sudah berniat baik dan cukup kooperatif, namun langkah penyelesaiannya belum sekomprehensif opsi skor 5.\n• Opsi A (Skor 3): \"Menunggu instruksi pembaruan standar pelayanan dari kementerian pusat se...\" — Cenderung pasif, normatif, atau menyelesaikan masalah secara setengah jalan.\n• Opsi C (Skor 2): \"Membalas komentar di Google Maps satu per satu bahwa aturan persyaratan ...\" — Kurang empatik/kurang inisiatif sehingga berpotensi menghambat kualitas layanan atau kerja sama.\n• Opsi B (Skor 1): \"Mengusulkan kepada atasan agar fitur ulasan publik dinonaktifkan supaya ...\" — Menghindari tanggung jawab, emosional, atau bertentangan langsung dengan kode etik ASN."
     },
     {
       "no": 6,
@@ -128,23 +132,23 @@
       "topik": "Pelayanan Publik - Batas Kewenangan & Solusi Lintas Unit",
       "soal": "Seorang pelaku UMKM datang ke meja konsultasi Anda untuk menanyakan prosedur sertifikasi produk yang sebenarnya merupakan wewenang dinas lain di gedung berbeda. Sikap pelayanan prima yang Anda tunjukkan adalah...",
       "opsi": {
-        "A": "Menyampaikan dengan ramah bahwa layanan tersebut berada di dinas terkait, lalu memberikan informasi alamat, jam layanan, kontak resmi, serta ringkasan syarat awal yang perlu ia siapkan",
-        "B": "Mengatakan secara singkat 'Bukan di sini tempatnya, silakan langsung ke dinas sebelah' agar antrean cepat bergerak",
-        "C": "Mencoba memproses sertifikasi tersebut sendiri meskipun unit Anda tidak memiliki wewenang hukum",
-        "D": "Meminta pelaku UMKM tersebut mencari sendiri informasi dinas terkait melalui mesin pencari internet",
+        "A": "Mengatakan secara singkat 'Bukan di sini tempatnya, silakan langsung ke dinas sebelah' agar antrean cepat bergerak pada saat menghadapi situasi kerja tersebut",
+        "B": "Mencoba memproses sertifikasi tersebut sendiri meskipun unit Anda tidak memiliki wewenang hukum",
+        "C": "Meminta pelaku UMKM tersebut mencari sendiri informasi dinas terkait melalui mesin pencari internet di lingkungan unit kerja yang sedang berjalan",
+        "D": "Menyampaikan dengan ramah bahwa layanan tersebut berada di dinas terkait",
         "E": "Mengarahkan pemohon ke meja bagian umum di kantor Anda agar dijelaskan oleh staf lain"
       },
       "skor_opsi": {
-        "A": 5,
-        "B": 2,
-        "C": 1,
-        "D": 2,
+        "A": 3,
+        "B": 1,
+        "C": 2,
+        "D": 5,
         "E": 4
       },
-      "kunci": "A",
+      "kunci": "D",
       "inti_soal": "Sikap petugas saat pemohon salah alamat/salah loket kewenangan.",
-      "trik_cepat": "Jangan melampaui wewenang hukum (C salah), dan jangan mengusir ketus (B/D salah). Beri arahan jelas, ramah, dan informatif ke instansi yang berwenang (A = 5).",
-      "pembahasan": "Rincian Skor:\n• A (Poin 5): Menjaga batas kewenangan birokrasi sekaligus memberikan panduan rujukan yang jelas dan membantu masyarakat.\n• E (Poin 4): Tetap mengarahkan ke bagian informasi internal, meski menambah satu tahapan bagi pemohon.\n• B & D (Poin 3/2): Kurang ramah dan tidak informatif.\n• C (Poin 1): Melanggar batas kewenangan hukum administrasi pemerintahan."
+      "trik_cepat": "Trik 5 Ciri Poin 5 TKP: Pilih tindakan yang tuntas, proaktif, ramah/etis, dikomunikasikan jelas, dan tidak menimbulkan masalah baru. Jangan melampaui wewenang hukum (C salah), dan jangan mengusir ketus (B/D salah). Beri arahan jelas, ramah, dan informatif ke instansi yang berwenang (A = 5).",
+      "pembahasan": "📌 Inti Pengukuran (Pelayanan Publik - Batas Kewenangan & Solusi Lintas Unit): Sikap petugas saat pemohon salah alamat/salah loket kewenangan.\n✅ Analisis Kunci Terbaik — Opsi D (Skor 5): Rincian Skor:\n📊 Bedah Peringkat Skor Seluruh Opsi (5 → 1):\n• Opsi D (Skor 5): \"Menyampaikan dengan ramah bahwa layanan tersebut berada di dinas terkait\" — Paling tuntas, proaktif, solutif, dan menjaga integritas/etika ASN.\n• Opsi E (Skor 4): \"Mengarahkan pemohon ke meja bagian umum di kantor Anda agar dijelaskan o...\" — Sudah berniat baik dan cukup kooperatif, namun langkah penyelesaiannya belum sekomprehensif opsi skor 5.\n• Opsi A (Skor 3): \"Mengatakan secara singkat 'Bukan di sini tempatnya, silakan langsung ke ...\" — Cenderung pasif, normatif, atau menyelesaikan masalah secara setengah jalan.\n• Opsi C (Skor 2): \"Meminta pelaku UMKM tersebut mencari sendiri informasi dinas terkait mel...\" — Kurang empatik/kurang inisiatif sehingga berpotensi menghambat kualitas layanan atau kerja sama.\n• Opsi B (Skor 1): \"Mencoba memproses sertifikasi tersebut sendiri meskipun unit Anda tidak ...\" — Menghindari tanggung jawab, emosional, atau bertentangan langsung dengan kode etik ASN."
     },
     {
       "no": 7,
@@ -152,23 +156,23 @@
       "topik": "Pelayanan Publik - Penanganan Kesalahan Administrasi Internal",
       "soal": "Setelah seorang warga pulang membawa dokumen izin yang baru diterbitkan, Anda menyadari ada kesalahan ketik satu huruf pada nama jalan yang disebabkan oleh kekeliruan input dari pihak Anda. Langkah yang segera Anda lakukan adalah...",
       "opsi": {
-        "A": "Segera menghubungi warga tersebut, meminta maaf atas kekeliruan input, menyiapkan dokumen revisi yang benar, dan menawarkan pengiriman dokumen atau penggantian tanpa antre",
+        "A": "Menyiapkan cetak ulang dokumen yang benar di meja Anda untuk berjaga-jaga jika sewaktu-waktu warga tersebut kembali pada saat menghadapi situasi kerja tersebut",
         "B": "Membiarkannya saja karena kesalahan hanya satu huruf pada nama jalan dan kemungkinan tidak diperhatikan",
-        "C": "Menunggu apakah warga tersebut menyadari kesalahan itu dan datang mengajukan komplain ke kantor",
-        "D": "Menyiapkan cetak ulang dokumen yang benar di meja Anda untuk berjaga-jaga jika sewaktu-waktu warga tersebut kembali",
-        "E": "Menghubungi warga tersebut dan memintanya mengambil nomor antrean baru besok untuk mengurus perbaikan data"
+        "C": "Segera menghubungi warga tersebut, meminta maaf atas kekeliruan input, menyiapkan dokumen revisi yang benar, dan menawarkan pengiriman dokumen atau penggantian tanpa antre",
+        "D": "Menunggu apakah warga tersebut menyadari kesalahan itu dan datang mengajukan komplain ke kantor",
+        "E": "Menghubungi warga tersebut dan memintanya mengambil nomor antrean baru besok untuk mengurus perbaikan data di lingkungan unit kerja yang sedang berjalan"
       },
       "skor_opsi": {
-        "A": 5,
+        "A": 4,
         "B": 1,
-        "C": 2,
-        "D": 4,
+        "C": 5,
+        "D": 2,
         "E": 3
       },
-      "kunci": "A",
+      "kunci": "C",
       "inti_soal": "Tanggung jawab proaktif atas kesalahan pelayanan internal.",
-      "trik_cepat": "Jika kesalahan dari petugas: segera hubungi warga, akui & minta maaf, perbaiki dokumen, dan beri kemudahan pengambilan tanpa membebani warga antre ulang (A = 5).",
-      "pembahasan": "Rincian Skor:\n• A (Poin 5): Bertanggung jawab penuh, proaktif menghubungi, memperbaiki dokumen, dan meminimalkan kerepotan warga.\n• D (Poin 4): Sudah berinisiatif memperbaiki dokumen namun belum proaktif memberi tahu warga.\n• E (Poin 3): Menghubungi warga tetapi membebankan warga mengantre ulang atas kesalahan petugas.\n• C (Poin 2): Pasif menunggu komplain.\n• B (Poin 1): Mengabaikan akurasi dokumen hukum masyarakat."
+      "trik_cepat": "Trik 5 Ciri Poin 5 TKP: Pilih tindakan yang tuntas, proaktif, ramah/etis, dikomunikasikan jelas, dan tidak menimbulkan masalah baru. Jika kesalahan dari petugas: segera hubungi warga, akui & minta maaf, perbaiki dokumen, dan beri kemudahan pengambilan tanpa membebani warga antre ulang (A = 5).",
+      "pembahasan": "📌 Inti Pengukuran (Pelayanan Publik - Penanganan Kesalahan Administrasi Internal): Tanggung jawab proaktif atas kesalahan pelayanan internal.\n✅ Analisis Kunci Terbaik — Opsi C (Skor 5): Rincian Skor:\n📊 Bedah Peringkat Skor Seluruh Opsi (5 → 1):\n• Opsi C (Skor 5): \"Segera menghubungi warga tersebut, meminta maaf atas kekeliruan input, m...\" — Paling tuntas, proaktif, solutif, dan menjaga integritas/etika ASN.\n• Opsi A (Skor 4): \"Menyiapkan cetak ulang dokumen yang benar di meja Anda untuk berjaga-jag...\" — Sudah berniat baik dan cukup kooperatif, namun langkah penyelesaiannya belum sekomprehensif opsi skor 5.\n• Opsi E (Skor 3): \"Menghubungi warga tersebut dan memintanya mengambil nomor antrean baru b...\" — Cenderung pasif, normatif, atau menyelesaikan masalah secara setengah jalan.\n• Opsi D (Skor 2): \"Menunggu apakah warga tersebut menyadari kesalahan itu dan datang mengaj...\" — Kurang empatik/kurang inisiatif sehingga berpotensi menghambat kualitas layanan atau kerja sama.\n• Opsi B (Skor 1): \"Membiarkannya saja karena kesalahan hanya satu huruf pada nama jalan dan...\" — Menghindari tanggung jawab, emosional, atau bertentangan langsung dengan kode etik ASN."
     },
     {
       "no": 8,
@@ -176,23 +180,23 @@
       "topik": "Pelayanan Publik - Kepastian Waktu & Janji Layanan",
       "soal": "Sesuai Maklumat Pelayanan kantor Anda, penerbitan rekomendasi teknis dijanjikan selesai dalam 3 hari kerja. Pada hari ke-2, pejabat penanda tangan harus bertugas mendadak ke luar kota, sementara sistem tanda tangan elektronik (TTE) sedang mengalami kendala sinkronisasi pada akun beliau. Tindakan Anda sebagai staf pemroses berkas adalah...",
       "opsi": {
-        "A": "Segera berkoordinasi dengan tim IT dan sekretaris pimpinan untuk memulihkan akses TTE atau memproses pendelegasian wewenang resmi (Plh), serta mengabari pemohon mengenai progres berkasnya",
-        "B": "Membiarkan berkas menumpuk di meja sampai pimpinan kembali dari perjalanan dinas minggu depan",
-        "C": "Meniru tanda tangan basah pimpinan pada dokumen tersebut agar janji layanan 3 hari kerja tetap terpenuhi",
-        "D": "Memberi tahu pemohon pada hari ke-4 bahwa dokumennya terlambat karena pimpinan sedang dinas luar kota",
-        "E": "Menghubungi pimpinan terus-menerus agar segera pulang membatalkan tugas luar kotanya"
+        "A": "Segera berkoordinasi dengan tim IT dan sekretaris pimpinan untuk memulihkan akses TTE atau memproses pendelegasian wewenang resmi (Plh)",
+        "B": "Meniru tanda tangan basah pimpinan pada dokumen tersebut agar janji layanan 3 hari kerja tetap terpenuhi sesuai pertimbangan pribadi pada kondisi tersebut",
+        "C": "Membiarkan berkas menumpuk di meja sampai pimpinan kembali dari perjalanan dinas minggu depan",
+        "D": "Menghubungi pimpinan terus-menerus agar segera pulang membatalkan tugas luar kotanya",
+        "E": "Memberi tahu pemohon pada hari ke-4 bahwa dokumennya terlambat karena pimpinan sedang dinas luar kota pada saat menghadapi situasi kerja tersebut"
       },
       "skor_opsi": {
         "A": 5,
-        "B": 2,
-        "C": 1,
+        "B": 1,
+        "C": 2,
         "D": 3,
-        "E": 3
+        "E": 4
       },
       "kunci": "A",
       "inti_soal": "Menjaga kepastian waktu layanan (Service Level Agreement) melalui solusi teknis dan prosedural yang sah.",
-      "trik_cepat": "Jangan pernah memalsukan tanda tangan (C = 1, pidana!). Cari terobosan sah: perbaikan TTE bersama IT atau mekanisme Plh, disertai komunikasi transparan ke pemohon (A = 5).",
-      "pembahasan": "Rincian Skor:\n• A (Poin 5): Solutif, taat prosedur administrasi (TTE/Plh), dan komunikatif menjaga kepastian layanan.\n• D (Poin 3): Memberi kabar namun terlambat (setelah melewati batas waktu).\n• E (Poin 3): Kurang tepat karena mengganggu tugas kedinasan pimpinan tanpa mencari solusi teknis.\n• B (Poin 2): Pasif dan melanggar standar waktu pelayanan.\n• C (Poin 1): Pelanggaran hukum berat (pemalsuan dokumen)."
+      "trik_cepat": "Trik 5 Ciri Poin 5 TKP: Pilih tindakan yang tuntas, proaktif, ramah/etis, dikomunikasikan jelas, dan tidak menimbulkan masalah baru. Jangan pernah memalsukan tanda tangan (C = 1, pidana!). Cari terobosan sah: perbaikan TTE bersama IT atau mekanisme Plh, disertai komunikasi transparan ke pemohon (A = 5).",
+      "pembahasan": "📌 Inti Pengukuran (Pelayanan Publik - Kepastian Waktu & Janji Layanan): Menjaga kepastian waktu layanan (Service Level Agreement) melalui solusi teknis dan prosedural yang sah.\n✅ Analisis Kunci Terbaik — Opsi A (Skor 5): Rincian Skor:\n📊 Bedah Peringkat Skor Seluruh Opsi (5 → 1):\n• Opsi A (Skor 5): \"Segera berkoordinasi dengan tim IT dan sekretaris pimpinan untuk memulih...\" — Paling tuntas, proaktif, solutif, dan menjaga integritas/etika ASN.\n• Opsi E (Skor 4): \"Memberi tahu pemohon pada hari ke-4 bahwa dokumennya terlambat karena pi...\" — Sudah berniat baik dan cukup kooperatif, namun langkah penyelesaiannya belum sekomprehensif opsi skor 5.\n• Opsi D (Skor 3): \"Menghubungi pimpinan terus-menerus agar segera pulang membatalkan tugas ...\" — Cenderung pasif, normatif, atau menyelesaikan masalah secara setengah jalan.\n• Opsi C (Skor 2): \"Membiarkan berkas menumpuk di meja sampai pimpinan kembali dari perjalan...\" — Kurang empatik/kurang inisiatif sehingga berpotensi menghambat kualitas layanan atau kerja sama.\n• Opsi B (Skor 1): \"Meniru tanda tangan basah pimpinan pada dokumen tersebut agar janji laya...\" — Menghindari tanggung jawab, emosional, atau bertentangan langsung dengan kode etik ASN."
     },
     {
       "no": 9,
@@ -200,23 +204,23 @@
       "topik": "Jejaring Kerja - Kolaborasi Lintas Instansi & Ego Sektoral",
       "soal": "Anda ditunjuk mewakili instansi dalam rapat gugus tugas penanganan kemiskinan ekstrem bersama lima dinas lain. Dalam rapat tersebut, perwakilan salah satu dinas bersikap tertutup dan enggan berbagi data sasaran karena khawatir kinerjanya dikritik oleh unit lain. Sikap Anda untuk mencairkan kebuntuan kolaborasi tersebut adalah...",
       "opsi": {
-        "A": "Menegur perwakilan dinas tersebut secara terbuka di dalam rapat karena menghambat program prioritas nasional",
-        "B": "Membangun komunikasi persuasif dengan menekankan bahwa integrasi data bertujuan saling melengkapi capaian bersama, serta mengusulkan kesepakatan protokol berbagi data resmi yang melindungi akuntabilitas tiap dinas",
-        "C": "Melanjutkan program kerja instansi Anda sendiri menggunakan data perkiraan seadanya tanpa memedulikan dinas tersebut",
-        "D": "Melaporkan sikap tertutup dinas tersebut kepada kepala daerah melalui surat keluhan sepihak",
-        "E": "Mengikuti sikap dinas tersebut dengan ikut menahan data milik instansi Anda agar posisi tawar seimbang"
+        "A": "Melanjutkan program kerja instansi Anda sendiri menggunakan data perkiraan seadanya tanpa memedulikan dinas tersebut",
+        "B": "Menegur perwakilan dinas tersebut secara terbuka di dalam rapat karena menghambat program prioritas nasional dalam situasi pelayanan kerja saat itu juga",
+        "C": "Membangun komunikasi persuasif dengan menekankan bahwa integrasi data bertujuan saling melengkapi capaian bersama",
+        "D": "Mengikuti sikap dinas tersebut dengan ikut menahan data milik instansi Anda agar posisi tawar seimbang",
+        "E": "Melaporkan sikap tertutup dinas tersebut kepada kepala daerah melalui surat keluhan sepihak"
       },
       "skor_opsi": {
-        "A": 2,
-        "B": 5,
-        "C": 3,
-        "D": 3,
-        "E": 1
+        "A": 4,
+        "B": 2,
+        "C": 5,
+        "D": 1,
+        "E": 3
       },
-      "kunci": "B",
+      "kunci": "C",
       "inti_soal": "Mengatasi ego sektoral antarinstansi melalui komunikasi kolaboratif dan tata kelola berbagi data.",
-      "trik_cepat": "Kunci Jejaring Kerja: Runtuhkan ego sektoral dengan pendekatan win-win solution, rasa aman bersama, dan payung kesepakatan kolaborasi (B = 5).",
-      "pembahasan": "Rincian Skor:\n• B (Poin 5): Membangun kepercayaan (trust), mengedepankan tujuan bersama (shared goal), dan memberikan solusi tata kelola data yang aman.\n• C & D (Poin 3): Tetap bekerja atau melapor, namun gagal membangun kolaborasi horizontal.\n• A (Poin 2): Konfrontatif dan memperkeruh hubungan antarinstansi.\n• E (Poin 1): Memperparah ego sektoral."
+      "trik_cepat": "Trik 5 Ciri Poin 5 TKP: Pilih tindakan yang tuntas, proaktif, ramah/etis, dikomunikasikan jelas, dan tidak menimbulkan masalah baru. Kunci Jejaring Kerja: Runtuhkan ego sektoral dengan pendekatan win-win solution, rasa aman bersama, dan payung kesepakatan kolaborasi (B = 5).",
+      "pembahasan": "📌 Inti Pengukuran (Jejaring Kerja - Kolaborasi Lintas Instansi & Ego Sektoral): Mengatasi ego sektoral antarinstansi melalui komunikasi kolaboratif dan tata kelola berbagi data.\n✅ Analisis Kunci Terbaik — Opsi C (Skor 5): Rincian Skor:\n📊 Bedah Peringkat Skor Seluruh Opsi (5 → 1):\n• Opsi C (Skor 5): \"Membangun komunikasi persuasif dengan menekankan bahwa integrasi data be...\" — Paling tuntas, proaktif, solutif, dan menjaga integritas/etika ASN.\n• Opsi A (Skor 4): \"Melanjutkan program kerja instansi Anda sendiri menggunakan data perkira...\" — Sudah berniat baik dan cukup kooperatif, namun langkah penyelesaiannya belum sekomprehensif opsi skor 5.\n• Opsi E (Skor 3): \"Melaporkan sikap tertutup dinas tersebut kepada kepala daerah melalui su...\" — Cenderung pasif, normatif, atau menyelesaikan masalah secara setengah jalan.\n• Opsi B (Skor 2): \"Menegur perwakilan dinas tersebut secara terbuka di dalam rapat karena m...\" — Kurang empatik/kurang inisiatif sehingga berpotensi menghambat kualitas layanan atau kerja sama.\n• Opsi D (Skor 1): \"Mengikuti sikap dinas tersebut dengan ikut menahan data milik instansi A...\" — Menghindari tanggung jawab, emosional, atau bertentangan langsung dengan kode etik ASN."
     },
     {
       "no": 10,
@@ -224,23 +228,23 @@
       "topik": "Jejaring Kerja - Pembagian Peran & Sinergi Tim Baru",
       "soal": "Anda baru saja dipindahkan ke sebuah tim proyek lintas divisi yang anggotanya belum saling mengenal dan berasal dari latar belakang keahlian yang sangat beragam. Agar tim dapat segera bekerja secara kompak dan efektif mengejar tenggat waktu yang ketat, langkah pertama yang Anda usulkan dalam rapat perdana adalah...",
       "opsi": {
-        "A": "Meminta setiap anggota bekerja secara mandiri sesuai cara kerja di divisi asalnya masing-masing tanpa perlu banyak rapat",
-        "B": "Mengajak seluruh anggota memetakan keahlian masing-masing, menyepakati pembagian peran yang jelas, serta membuat kanal komunikasi bersama untuk pemantauan progres harian",
-        "C": "Mengambil alih sebagian besar tugas teknis sendirian karena Anda ragu dengan kemampuan anggota dari divisi lain",
-        "D": "Menunggu anggota yang paling senior untuk membagi tugas dan hanya mengerjakan bagian yang diperintahkan",
+        "A": "Mengambil alih sebagian besar tugas teknis sendirian karena Anda ragu dengan kemampuan anggota dari divisi lain",
+        "B": "Menunggu anggota yang paling senior untuk membagi tugas dan hanya mengerjakan bagian yang diperintahkan",
+        "C": "Meminta setiap anggota bekerja secara mandiri sesuai cara kerja di divisi asalnya masing-masing tanpa perlu banyak rapat",
+        "D": "Mengajak seluruh anggota memetakan keahlian masing-masing, menyepakati pembagian peran yang jelas",
         "E": "Mengusulkan acara ramah tamah di luar kota selama tiga hari penuh sebelum mulai membahas pekerjaan proyek"
       },
       "skor_opsi": {
         "A": 2,
-        "B": 5,
-        "C": 2,
-        "D": 3,
+        "B": 4,
+        "C": 3,
+        "D": 5,
         "E": 1
       },
-      "kunci": "B",
+      "kunci": "D",
       "inti_soal": "Membangun sinergi cepat pada tim baru yang heterogen.",
-      "trik_cepat": "Langkah terbaik tim lintas fungsi: Petakan kekuatan/keahlian tiap anggota + Bagi peran jelas + Buat saluran koordinasi terbuka (B = 5).",
-      "pembahasan": "Rincian Skor:\n• B (Poin 5): Mengintegrasikan keahlian beragam menjadi sinergi terstruktur dengan komunikasi yang jelas.\n• D (Poin 3): Kooperatif tetapi pasif.\n• A & C (Poin 2): Bekerja silo (sendiri-sendiri) atau one-man show, berlawanan dengan prinsip jejaring kerja.\n• E (Poin 1): Membuang waktu di tengah tenggat waktu yang ketat."
+      "trik_cepat": "Trik 5 Ciri Poin 5 TKP: Pilih tindakan yang tuntas, proaktif, ramah/etis, dikomunikasikan jelas, dan tidak menimbulkan masalah baru. Langkah terbaik tim lintas fungsi: Petakan kekuatan/keahlian tiap anggota + Bagi peran jelas + Buat saluran koordinasi terbuka (B = 5).",
+      "pembahasan": "📌 Inti Pengukuran (Jejaring Kerja - Pembagian Peran & Sinergi Tim Baru): Membangun sinergi cepat pada tim baru yang heterogen.\n✅ Analisis Kunci Terbaik — Opsi D (Skor 5): Rincian Skor:\n📊 Bedah Peringkat Skor Seluruh Opsi (5 → 1):\n• Opsi D (Skor 5): \"Mengajak seluruh anggota memetakan keahlian masing-masing, menyepakati p...\" — Paling tuntas, proaktif, solutif, dan menjaga integritas/etika ASN.\n• Opsi B (Skor 4): \"Menunggu anggota yang paling senior untuk membagi tugas dan hanya menger...\" — Sudah berniat baik dan cukup kooperatif, namun langkah penyelesaiannya belum sekomprehensif opsi skor 5.\n• Opsi C (Skor 3): \"Meminta setiap anggota bekerja secara mandiri sesuai cara kerja di divis...\" — Cenderung pasif, normatif, atau menyelesaikan masalah secara setengah jalan.\n• Opsi A (Skor 2): \"Mengambil alih sebagian besar tugas teknis sendirian karena Anda ragu de...\" — Kurang empatik/kurang inisiatif sehingga berpotensi menghambat kualitas layanan atau kerja sama.\n• Opsi E (Skor 1): \"Mengusulkan acara ramah tamah di luar kota selama tiga hari penuh sebelu...\" — Menghindari tanggung jawab, emosional, atau bertentangan langsung dengan kode etik ASN."
     },
     {
       "no": 11,
@@ -248,23 +252,23 @@
       "topik": "Jejaring Kerja - Membantu Rekan Tim & Kinerja Kolektif",
       "soal": "Menjelang batas akhir pengumpulan laporan triwulanan tim, tugas bagian Anda sudah selesai 100% dan telah diverifikasi. Namun, Anda melihat rekan satu tim yang mengolah data statistik masih kewalahan karena volume data wilayahnya dua kali lipat lebih banyak. Sikap Anda adalah...",
       "opsi": {
-        "A": "Menawarkan bantuan secara proaktif untuk mengolah sebagian data mentahnya menggunakan format yang sudah disepakati agar laporan tim secara keseluruhan selesai tepat waktu",
-        "B": "Langsung menyerahkan bagian laporan Anda sendiri kepada atasan dan menegaskan bahwa keterlambatan tim bukan kesalahan Anda",
-        "C": "Memberi semangat secara lisan kepada rekan tersebut sambil merapikan meja kerja untuk bersiap pulang",
-        "D": "Mengambil alih seluruh pekerjaan rekan tersebut tanpa berdiskusi lalu mengganti namanya dengan nama Anda di laporan",
-        "E": "Membantu rekan tersebut hanya jika atasan memberikan perintah resmi dan uang lembur tambahan"
+        "A": "Membantu rekan tersebut hanya jika atasan memberikan perintah resmi dan uang lembur tambahan",
+        "B": "Menawarkan bantuan secara proaktif untuk mengolah sebagian data mentahnya menggunakan format yang sudah disepakati",
+        "C": "Langsung menyerahkan bagian laporan Anda sendiri kepada atasan dan menegaskan bahwa keterlambatan tim bukan kesalahan Anda",
+        "D": "Mengambil alih seluruh pekerjaan rekan tersebut tanpa berdiskusi lalu mengganti namanya dengan nama Anda di laporan selama jam operasional kerja berlangsung",
+        "E": "Memberi semangat secara lisan kepada rekan tersebut sambil merapikan meja kerja untuk bersiap pulang"
       },
       "skor_opsi": {
-        "A": 5,
-        "B": 1,
-        "C": 3,
-        "D": 2,
-        "E": 2
+        "A": 2,
+        "B": 5,
+        "C": 1,
+        "D": 3,
+        "E": 4
       },
-      "kunci": "A",
+      "kunci": "B",
       "inti_soal": "Solidaritas dan kolaborasi tim ketika tugas individu sudah tuntas namun target kolektif terancam.",
-      "trik_cepat": "Keberhasilan tim adalah tanggung jawab bersama: jika tugas pribadi beres, proaktif bantu rekan yang kelebihan beban tanpa menyerobot kreditnya (A = 5).",
-      "pembahasan": "Rincian Skor:\n• A (Poin 5): Menunjukkan semangat kerja sama tim yang tinggi dan orientasi pada pencapaian target kolektif.\n• C (Poin 3): Empatik secara lisan tetapi tidak memberi kontribusi nyata.\n• D & E (Poin 2): Transaksional atau tidak etis terhadap kontribusi rekan.\n• B (Poin 1): Individualistis dan menjatuhkan rekan satu tim."
+      "trik_cepat": "Trik 5 Ciri Poin 5 TKP: Pilih tindakan yang tuntas, proaktif, ramah/etis, dikomunikasikan jelas, dan tidak menimbulkan masalah baru. Keberhasilan tim adalah tanggung jawab bersama: jika tugas pribadi beres, proaktif bantu rekan yang kelebihan beban tanpa menyerobot kreditnya (A = 5).",
+      "pembahasan": "📌 Inti Pengukuran (Jejaring Kerja - Membantu Rekan Tim & Kinerja Kolektif): Solidaritas dan kolaborasi tim ketika tugas individu sudah tuntas namun target kolektif terancam.\n✅ Analisis Kunci Terbaik — Opsi B (Skor 5): Rincian Skor:\n📊 Bedah Peringkat Skor Seluruh Opsi (5 → 1):\n• Opsi B (Skor 5): \"Menawarkan bantuan secara proaktif untuk mengolah sebagian data mentahny...\" — Paling tuntas, proaktif, solutif, dan menjaga integritas/etika ASN.\n• Opsi E (Skor 4): \"Memberi semangat secara lisan kepada rekan tersebut sambil merapikan mej...\" — Sudah berniat baik dan cukup kooperatif, namun langkah penyelesaiannya belum sekomprehensif opsi skor 5.\n• Opsi D (Skor 3): \"Mengambil alih seluruh pekerjaan rekan tersebut tanpa berdiskusi lalu me...\" — Cenderung pasif, normatif, atau menyelesaikan masalah secara setengah jalan.\n• Opsi A (Skor 2): \"Membantu rekan tersebut hanya jika atasan memberikan perintah resmi dan ...\" — Kurang empatik/kurang inisiatif sehingga berpotensi menghambat kualitas layanan atau kerja sama.\n• Opsi C (Skor 1): \"Langsung menyerahkan bagian laporan Anda sendiri kepada atasan dan meneg...\" — Menghindari tanggung jawab, emosional, atau bertentangan langsung dengan kode etik ASN."
     },
     {
       "no": 12,
@@ -272,23 +276,23 @@
       "topik": "Jejaring Kerja - Kemitraan Publik-Swasta & Komunitas",
       "soal": "Unit kerja Anda ditugaskan menyelenggarakan kampanye literasi keuangan digital bagi pedagang pasar tradisional, namun anggaran sosialisasi yang tersedia sangat terbatas. Strategi kemitraan (networking) paling efektif yang Anda ajukan adalah...",
       "opsi": {
-        "A": "Membatalkan kegiatan sosialisasi tatap muka dan hanya mengunggah satu poster di situs web resmi kantor",
-        "B": "Menggandeng paguyuban pedagang pasar, perbankan daerah, dan komunitas mahasiswa melalui skema kolaborasi program edukasi bersama yang bebas konflik kepentingan",
-        "C": "Meminta sumbangan uang tunai secara paksa kepada para pedagang pasar untuk membiayai sewa tenda dan konsumsi acara",
+        "A": "Meminta sumbangan uang tunai secara paksa kepada para pedagang pasar untuk membiayai sewa tenda dan konsumsi acara selama jam operasional kerja berlangsung di lingkungan unit kerja yang sedang berjalan",
+        "B": "Membatalkan kegiatan sosialisasi tatap muka dan hanya mengunggah satu poster di situs web resmi kantor",
+        "C": "Menjalankan sosialisasi seadanya sendirian menggunakan pengeras suara keliling tanpa koordinasi dengan pengelola pasar di lingkungan unit kerja yang sedang berjalan",
         "D": "Menggunakan dana pribadi seluruh staf unit untuk menyewa gedung hotel berbintang agar acara tetap mewah",
-        "E": "Menjalankan sosialisasi seadanya sendirian menggunakan pengeras suara keliling tanpa koordinasi dengan pengelola pasar"
+        "E": "Menggandeng paguyuban pedagang pasar, perbankan daerah, dan komunitas mahasiswa melalui skema kolaborasi program edukasi bersama yang bebas konflik kepentingan"
       },
       "skor_opsi": {
-        "A": 2,
-        "B": 5,
-        "C": 1,
+        "A": 1,
+        "B": 3,
+        "C": 4,
         "D": 2,
-        "E": 3
+        "E": 5
       },
-      "kunci": "B",
+      "kunci": "E",
       "inti_soal": "Mengoptimalkan jejaring kerja pentahelix (pemerintah, komunitas, perbankan, akademisi) saat sumber daya terbatas.",
-      "trik_cepat": "Keterbatasan anggaran diatasi dengan sinergi kemitraan multi-pemangku kepentingan yang sah dan saling menguntungkan bagi publik (B = 5).",
-      "pembahasan": "Rincian Skor:\n• B (Poin 5): Memanfaatkan kekuatan jejaring kerja lintas sektor secara kreatif, efisien, dan akuntabel.\n• E (Poin 3): Berusaha tetap jalan tetapi kurang efektif karena mengabaikan jejaring pengelola pasar.\n• A & D (Poin 2): Tidak berdampak optimal atau membebani pegawai secara tidak realistis.\n• C (Poin 1): Pungutan liar yang membebani masyarakat sasaran."
+      "trik_cepat": "Trik 5 Ciri Poin 5 TKP: Pilih tindakan yang tuntas, proaktif, ramah/etis, dikomunikasikan jelas, dan tidak menimbulkan masalah baru. Keterbatasan anggaran diatasi dengan sinergi kemitraan multi-pemangku kepentingan yang sah dan saling menguntungkan bagi publik (B = 5).",
+      "pembahasan": "📌 Inti Pengukuran (Jejaring Kerja - Kemitraan Publik-Swasta & Komunitas): Mengoptimalkan jejaring kerja pentahelix (pemerintah, komunitas, perbankan, akademisi) saat sumber daya terbatas.\n✅ Analisis Kunci Terbaik — Opsi E (Skor 5): Rincian Skor:\n📊 Bedah Peringkat Skor Seluruh Opsi (5 → 1):\n• Opsi E (Skor 5): \"Menggandeng paguyuban pedagang pasar, perbankan daerah, dan komunitas ma...\" — Paling tuntas, proaktif, solutif, dan menjaga integritas/etika ASN.\n• Opsi C (Skor 4): \"Menjalankan sosialisasi seadanya sendirian menggunakan pengeras suara ke...\" — Sudah berniat baik dan cukup kooperatif, namun langkah penyelesaiannya belum sekomprehensif opsi skor 5.\n• Opsi B (Skor 3): \"Membatalkan kegiatan sosialisasi tatap muka dan hanya mengunggah satu po...\" — Cenderung pasif, normatif, atau menyelesaikan masalah secara setengah jalan.\n• Opsi D (Skor 2): \"Menggunakan dana pribadi seluruh staf unit untuk menyewa gedung hotel be...\" — Kurang empatik/kurang inisiatif sehingga berpotensi menghambat kualitas layanan atau kerja sama.\n• Opsi A (Skor 1): \"Meminta sumbangan uang tunai secara paksa kepada para pedagang pasar unt...\" — Menghindari tanggung jawab, emosional, atau bertentangan langsung dengan kode etik ASN."
     },
     {
       "no": 13,
@@ -296,23 +300,23 @@
       "topik": "Jejaring Kerja - Resolusi Konflik Internal Tim",
       "soal": "Dua anggota tim terbaik di bawah koordinasi Anda terlibat perdebatan sengit mengenai metode survei lapangan hingga keduanya saling mendiamkan dan enggan bertukar dokumen kerja. Sebagai koordinator tim, langkah yang Anda tempuh adalah...",
       "opsi": {
-        "A": "Mempertemukan keduanya dalam diskusi tertutup yang objektif, membedah kelebihan tiap metode berdasarkan data kebutuhan lapangan, lalu mengombinasikan kedua pendekatan menjadi standar kerja tim",
-        "B": "Memihak anggota tim yang lebih senior agar perdebatan segera berakhir tanpa perlu diskusi panjang",
-        "C": "Membiarkan keduanya bekerja sendiri-sendiri dengan metode masing-masing meskipun hasil data survei nantinya tidak seragam",
-        "D": "Mengeluarkan kedua anggota tersebut dari tim proyek dan meminta staf pengganti kepada bagian kepegawaian",
-        "E": "Menegur keduanya di grup percakapan umum kantor agar mereka merasa malu dan segera berdamai"
+        "A": "Menegur keduanya di grup percakapan umum kantor agar mereka merasa malu dan segera berdamai",
+        "B": "Membiarkan keduanya bekerja sendiri-sendiri dengan metode masing-masing meskipun hasil data survei nantinya tidak seragam dalam situasi pelayanan kerja saat itu juga",
+        "C": "Mempertemukan keduanya dalam diskusi tertutup yang objektif, membedah kelebihan tiap metode berdasarkan data kebutuhan lapangan",
+        "D": "Memihak anggota tim yang lebih senior agar perdebatan segera berakhir tanpa perlu diskusi panjang",
+        "E": "Mengeluarkan kedua anggota tersebut dari tim proyek dan meminta staf pengganti kepada bagian kepegawaian sesuai pertimbangan pribadi pada kondisi tersebut"
       },
       "skor_opsi": {
-        "A": 5,
-        "B": 2,
-        "C": 2,
-        "D": 1,
-        "E": 1
+        "A": 1,
+        "B": 3,
+        "C": 5,
+        "D": 4,
+        "E": 2
       },
-      "kunci": "A",
+      "kunci": "C",
       "inti_soal": "Mediasi konflik gagasan di dalam tim menjadi sintesis kolaboratif.",
-      "trik_cepat": "Konflik metode kerja diselesaikan dengan mediasi objektif berbasis data dan menggabungkan keunggulan kedua ide (A = 5).",
-      "pembahasan": "Rincian Skor:\n• A (Poin 5): Menjadi mediator yang adil, mengarahkan konflik personal kembali ke substansi profesional, dan merangkul kedua pihak.\n• B & C (Poin 2): Bias senioritas atau membiarkan standar kerja terpecah.\n• D & E (Poin 1): Reaktif, merusak kohesi tim, dan mempermalukan anggota di ruang publik."
+      "trik_cepat": "Trik 5 Ciri Poin 5 TKP: Pilih tindakan yang tuntas, proaktif, ramah/etis, dikomunikasikan jelas, dan tidak menimbulkan masalah baru. Konflik metode kerja diselesaikan dengan mediasi objektif berbasis data dan menggabungkan keunggulan kedua ide (A = 5).",
+      "pembahasan": "📌 Inti Pengukuran (Jejaring Kerja - Resolusi Konflik Internal Tim): Mediasi konflik gagasan di dalam tim menjadi sintesis kolaboratif.\n✅ Analisis Kunci Terbaik — Opsi C (Skor 5): Rincian Skor:\n📊 Bedah Peringkat Skor Seluruh Opsi (5 → 1):\n• Opsi C (Skor 5): \"Mempertemukan keduanya dalam diskusi tertutup yang objektif, membedah ke...\" — Paling tuntas, proaktif, solutif, dan menjaga integritas/etika ASN.\n• Opsi D (Skor 4): \"Memihak anggota tim yang lebih senior agar perdebatan segera berakhir ta...\" — Sudah berniat baik dan cukup kooperatif, namun langkah penyelesaiannya belum sekomprehensif opsi skor 5.\n• Opsi B (Skor 3): \"Membiarkan keduanya bekerja sendiri-sendiri dengan metode masing-masing ...\" — Cenderung pasif, normatif, atau menyelesaikan masalah secara setengah jalan.\n• Opsi E (Skor 2): \"Mengeluarkan kedua anggota tersebut dari tim proyek dan meminta staf pen...\" — Kurang empatik/kurang inisiatif sehingga berpotensi menghambat kualitas layanan atau kerja sama.\n• Opsi A (Skor 1): \"Menegur keduanya di grup percakapan umum kantor agar mereka merasa malu ...\" — Menghindari tanggung jawab, emosional, atau bertentangan langsung dengan kode etik ASN."
     },
     {
       "no": 14,
@@ -320,23 +324,23 @@
       "topik": "Jejaring Kerja - Berbagi Pengetahuan (Knowledge Sharing)",
       "soal": "Anda baru saja terpilih mengikuti pelatihan intensif pengolahan data geospasial tingkat lanjut yang dibiayai oleh instansi, sementara empat rekan kerja lain di subbagian Anda belum berkesempatan mengikuti pelatihan serupa. Sekembalinya ke kantor, hal yang Anda lakukan adalah...",
       "opsi": {
-        "A": "Menyimpan modul dan teknik cepat tersebut untuk diri sendiri agar Anda menjadi satu-satunya staf yang diandalkan pimpinan",
-        "B": "Menyusun ringkasan panduan praktis dari hasil pelatihan dan menginisiasi sesi berbagi ilmu (sharing session) singkat bersama rekan-rekan subbagian agar kapasitas tim meningkat merata",
-        "C": "Menyerahkan sertifikat pelatihan ke bagian kepegawaian untuk syarat kenaikan pangkat tanpa membahas materinya dengan rekan kerja",
-        "D": "Bersedia mengajarkan materi tersebut hanya kepada rekan kerja yang sering membantu tugas pribadi Anda",
-        "E": "Menunggu sampai atasan mewajibkan Anda membuat presentasi hasil pelatihan"
+        "A": "Bersedia mengajarkan materi tersebut hanya kepada rekan kerja yang sering membantu tugas pribadi Anda",
+        "B": "Menyusun ringkasan panduan praktis dari hasil pelatihan dan menginisiasi sesi berbagi ilmu singkat bersama rekan-rekan subbagian",
+        "C": "Menunggu sampai atasan mewajibkan Anda membuat presentasi hasil pelatihan",
+        "D": "Menyimpan modul dan teknik cepat tersebut untuk diri sendiri agar Anda menjadi satu-satunya staf yang diandalkan pimpinan selama jam operasional kerja berlangsung",
+        "E": "Menyerahkan sertifikat pelatihan ke bagian kepegawaian untuk syarat kenaikan pangkat tanpa membahas materinya dengan rekan kerja sesuai pertimbangan pribadi pada kondisi tersebut"
       },
       "skor_opsi": {
-        "A": 1,
+        "A": 2,
         "B": 5,
-        "C": 3,
-        "D": 2,
-        "E": 4
+        "C": 4,
+        "D": 1,
+        "E": 3
       },
       "kunci": "B",
       "inti_soal": "Menularkan ilmu hasil pelatihan untuk memperkuat kapasitas kolektif organisasi.",
-      "trik_cepat": "ASN pembelajar wajib melakukan knowledge sharing secara proaktif ke tim tanpa pilih kasih (B = 5).",
-      "pembahasan": "Rincian Skor:\n• B (Poin 5): Proaktif membagikan ilmu dan modul praktis sehingga investasi pelatihan instansi berdampak ganda bagi seluruh tim.\n• E (Poin 4): Mau berbagi ilmu namun masih menunggu instruksi atasan.\n• C (Poin 3): Hanya memenuhi kewajiban administratif.\n• D (Poin 2): Pilih kasih dalam kolaborasi.\n• A (Poin 1): Monopoli informasi yang menghambat kemajuan organisasi."
+      "trik_cepat": "Trik 5 Ciri Poin 5 TKP: Pilih tindakan yang tuntas, proaktif, ramah/etis, dikomunikasikan jelas, dan tidak menimbulkan masalah baru. ASN pembelajar wajib melakukan knowledge sharing secara proaktif ke tim tanpa pilih kasih (B = 5).",
+      "pembahasan": "📌 Inti Pengukuran (Jejaring Kerja - Berbagi Pengetahuan (Knowledge Sharing)): Menularkan ilmu hasil pelatihan untuk memperkuat kapasitas kolektif organisasi.\n✅ Analisis Kunci Terbaik — Opsi B (Skor 5): Rincian Skor:\n📊 Bedah Peringkat Skor Seluruh Opsi (5 → 1):\n• Opsi B (Skor 5): \"Menyusun ringkasan panduan praktis dari hasil pelatihan dan menginisiasi...\" — Paling tuntas, proaktif, solutif, dan menjaga integritas/etika ASN.\n• Opsi C (Skor 4): \"Menunggu sampai atasan mewajibkan Anda membuat presentasi hasil pelatiha...\" — Sudah berniat baik dan cukup kooperatif, namun langkah penyelesaiannya belum sekomprehensif opsi skor 5.\n• Opsi E (Skor 3): \"Menyerahkan sertifikat pelatihan ke bagian kepegawaian untuk syarat kena...\" — Cenderung pasif, normatif, atau menyelesaikan masalah secara setengah jalan.\n• Opsi A (Skor 2): \"Bersedia mengajarkan materi tersebut hanya kepada rekan kerja yang serin...\" — Kurang empatik/kurang inisiatif sehingga berpotensi menghambat kualitas layanan atau kerja sama.\n• Opsi D (Skor 1): \"Menyimpan modul dan teknik cepat tersebut untuk diri sendiri agar Anda m...\" — Menghindari tanggung jawab, emosional, atau bertentangan langsung dengan kode etik ASN."
     },
     {
       "no": 15,
@@ -344,23 +348,23 @@
       "topik": "Jejaring Kerja - Menjaga Kepercayaan Mitra Eksternal",
       "soal": "Dalam sebuah proyek kerja sama riset kebijakan dengan perguruan tinggi mitra, terjadi perubahan jadwal penarikan data dari kementerian pusat yang berpotensi menggeser jadwal analisis tim akademisi mitra selama lima hari. Tindakan komunikasi terbaik yang Anda lakukan kepada pihak mitra adalah...",
       "opsi": {
-        "A": "Menghubungi koordinator tim mitra sesegera mungkin untuk menginformasikan perubahan jadwal secara transparan, sekaligus menawarkan data awal (preliminary data) yang sudah tersedia agar analisis pendahuluan tetap bisa berjalan",
-        "B": "Menutupi kabar keterlambatan tersebut sampai batas hari penyerahan data tiba dengan harapan data pusat turun tepat waktu",
-        "C": "Menyalahkan pihak kementerian pusat secara berlebihan di hadapan mitra agar unit Anda tidak dianggap lamban",
+        "A": "Menyalahkan pihak kementerian pusat secara berlebihan di hadapan mitra agar unit Anda tidak dianggap lamban",
+        "B": "Meminta pihak perguruan tinggi mitra memotong waktu analisis mereka menjadi separuhnya agar jadwal akhir tidak berubah",
+        "C": "Menghubungi koordinator tim mitra sesegera mungkin untuk menginformasikan perubahan jadwal secara transparan,",
         "D": "Mengirimkan data tahun lalu tanpa memberi penjelasan bahwa data terbaru belum keluar",
-        "E": "Meminta pihak perguruan tinggi mitra memotong waktu analisis mereka menjadi separuhnya agar jadwal akhir tidak berubah"
+        "E": "Menutupi kabar keterlambatan tersebut sampai batas hari penyerahan data tiba dengan harapan data pusat turun tepat waktu"
       },
       "skor_opsi": {
-        "A": 5,
-        "B": 2,
-        "C": 2,
+        "A": 2,
+        "B": 4,
+        "C": 5,
         "D": 1,
         "E": 3
       },
-      "kunci": "A",
+      "kunci": "C",
       "inti_soal": "Komunikasi proaktif dan solutif dalam menjaga kepercayaan mitra kerja eksternal.",
-      "trik_cepat": "Hadapi kendala jadwal dengan mitra melalui: Komunikasi dini yang jujur + Penyesuaian rencana kerja bersama (A = 5).",
-      "pembahasan": "Rincian Skor:\n• A (Poin 5): Transparan sejak dini, menjaga profesionalisme kemitraan, dan memberikan solusi mitigasi agar kerja mitra tidak terhenti total.\n• E (Poin 3): Mengkomunikasikan masalah tetapi membebankan risiko kualitas secara sepihak ke mitra.\n• B & C (Poin 2): Menutupi informasi penting atau lempar batu sembunyi tangan.\n• D (Poin 1): Manipulasi data riset."
+      "trik_cepat": "Trik 5 Ciri Poin 5 TKP: Pilih tindakan yang tuntas, proaktif, ramah/etis, dikomunikasikan jelas, dan tidak menimbulkan masalah baru. Hadapi kendala jadwal dengan mitra melalui: Komunikasi dini yang jujur + Penyesuaian rencana kerja bersama (A = 5).",
+      "pembahasan": "📌 Inti Pengukuran (Jejaring Kerja - Menjaga Kepercayaan Mitra Eksternal): Komunikasi proaktif dan solutif dalam menjaga kepercayaan mitra kerja eksternal.\n✅ Analisis Kunci Terbaik — Opsi C (Skor 5): Rincian Skor:\n📊 Bedah Peringkat Skor Seluruh Opsi (5 → 1):\n• Opsi C (Skor 5): \"Menghubungi koordinator tim mitra sesegera mungkin untuk menginformasika...\" — Paling tuntas, proaktif, solutif, dan menjaga integritas/etika ASN.\n• Opsi B (Skor 4): \"Meminta pihak perguruan tinggi mitra memotong waktu analisis mereka menj...\" — Sudah berniat baik dan cukup kooperatif, namun langkah penyelesaiannya belum sekomprehensif opsi skor 5.\n• Opsi E (Skor 3): \"Menutupi kabar keterlambatan tersebut sampai batas hari penyerahan data ...\" — Cenderung pasif, normatif, atau menyelesaikan masalah secara setengah jalan.\n• Opsi A (Skor 2): \"Menyalahkan pihak kementerian pusat secara berlebihan di hadapan mitra a...\" — Kurang empatik/kurang inisiatif sehingga berpotensi menghambat kualitas layanan atau kerja sama.\n• Opsi D (Skor 1): \"Mengirimkan data tahun lalu tanpa memberi penjelasan bahwa data terbaru ...\" — Menghindari tanggung jawab, emosional, atau bertentangan langsung dengan kode etik ASN."
     },
     {
       "no": 16,
@@ -368,23 +372,23 @@
       "topik": "Sosial Budaya - Adaptasi Penempatan di Daerah Baru",
       "soal": "Anda baru saja dimutasi ke kantor cabang di daerah pedalaman yang masyarakatnya memiliki tradisi adat musyawarah kampung sebelum memulai proyek pembangunan fisik apa pun. Menurut jadwal kantor pusat, proyek pemasangan jaringan air bersih harus segera dimulai minggu ini. Sikap Anda sebagai penanggung jawab lapangan adalah...",
       "opsi": {
-        "A": "Langsung menurunkan alat berat ke lokasi tanpa mengikuti musyawarah adat karena surat tugas dari pusat sudah sah secara hukum",
-        "B": "Menghormati kearifan lokal dengan menghadiri musyawarah adat bersama tokoh setempat untuk menjelaskan manfaat proyek secara santun, sehingga warga mendukung penuh dan pengerjaan lapangan berjalan lancar",
-        "C": "Menunda proyek tanpa batas waktu sampai warga setempat datang sendiri ke kantor memohon pemasangan air bersih",
+        "A": "Menghormati kearifan lokal dengan menghadiri musyawarah adat bersama tokoh setempat untuk menjelaskan manfaat proyek secara santun,",
+        "B": "Menunda proyek tanpa batas waktu sampai warga setempat datang sendiri ke kantor memohon pemasangan air bersih dalam situasi pelayanan kerja saat itu juga",
+        "C": "Mengajukan permohonan pindah kembali ke kota asal karena merasa tidak cocok dengan budaya masyarakat setempat",
         "D": "Meminta aparat keamanan mengawal alat berat agar warga tidak berani menanyakan prosedur adat",
-        "E": "Mengajukan permohonan pindah kembali ke kota asal karena merasa tidak cocok dengan budaya masyarakat setempat"
+        "E": "Langsung menurunkan alat berat ke lokasi tanpa mengikuti musyawarah adat karena surat tugas dari pusat sudah sah secara hukum sesuai pertimbangan pribadi pada kondisi tersebut"
       },
       "skor_opsi": {
-        "A": 2,
-        "B": 5,
-        "C": 2,
-        "D": 1,
-        "E": 1
+        "A": 5,
+        "B": 3,
+        "C": 1,
+        "D": 2,
+        "E": 4
       },
-      "kunci": "B",
+      "kunci": "A",
       "inti_soal": "Kepekaan sosial budaya dan kemampuan beradaptasi menghormati kearifan lokal demi kelancaran tugas negara.",
-      "trik_cepat": "Di mana bumi dipijak, di situ langit dijunjung: rangkul tokoh adat & hormati tradisi setempat sebagai jembatan menyukseskan program pemerintah (B = 5).",
-      "pembahasan": "Rincian Skor:\n• B (Poin 5): Menunjukkan empati budaya, menghormati kearifan lokal, dan membangun partisipasi masyarakat sehingga target program tercapai harmonis.\n• A & C (Poin 2): Kaku/arogan sehingga berisiko memicu penolakan sosial, atau justru pasif menelantarkan program.\n• D & E (Poin 1): Pendekatan represif atau menyerah beradaptasi."
+      "trik_cepat": "Trik 5 Ciri Poin 5 TKP: Pilih tindakan yang tuntas, proaktif, ramah/etis, dikomunikasikan jelas, dan tidak menimbulkan masalah baru. Di mana bumi dipijak, di situ langit dijunjung: rangkul tokoh adat & hormati tradisi setempat sebagai jembatan menyukseskan program pemerintah (B = 5).",
+      "pembahasan": "📌 Inti Pengukuran (Sosial Budaya - Adaptasi Penempatan di Daerah Baru): Kepekaan sosial budaya dan kemampuan beradaptasi menghormati kearifan lokal demi kelancaran tugas negara.\n✅ Analisis Kunci Terbaik — Opsi A (Skor 5): Rincian Skor:\n📊 Bedah Peringkat Skor Seluruh Opsi (5 → 1):\n• Opsi A (Skor 5): \"Menghormati kearifan lokal dengan menghadiri musyawarah adat bersama tok...\" — Paling tuntas, proaktif, solutif, dan menjaga integritas/etika ASN.\n• Opsi E (Skor 4): \"Langsung menurunkan alat berat ke lokasi tanpa mengikuti musyawarah adat...\" — Sudah berniat baik dan cukup kooperatif, namun langkah penyelesaiannya belum sekomprehensif opsi skor 5.\n• Opsi B (Skor 3): \"Menunda proyek tanpa batas waktu sampai warga setempat datang sendiri ke...\" — Cenderung pasif, normatif, atau menyelesaikan masalah secara setengah jalan.\n• Opsi D (Skor 2): \"Meminta aparat keamanan mengawal alat berat agar warga tidak berani mena...\" — Kurang empatik/kurang inisiatif sehingga berpotensi menghambat kualitas layanan atau kerja sama.\n• Opsi C (Skor 1): \"Mengajukan permohonan pindah kembali ke kota asal karena merasa tidak co...\" — Menghindari tanggung jawab, emosional, atau bertentangan langsung dengan kode etik ASN."
     },
     {
       "no": 17,
@@ -392,23 +396,23 @@
       "topik": "Sosial Budaya - Toleransi Keberagaman di Lingkungan Kerja",
       "soal": "Unit kerja Anda merencanakan acara makan bersama sekaligus rapat evaluasi akhir tahun pada hari Jumat sore hingga malam di sebuah restoran. Salah satu staf baru di tim Anda memiliki pantangan makanan tertentu terkait keyakinan agamanya serta jadwal ibadah rutin pada jam tersebut. Sebagai ketua panitia acara, sikap Anda adalah...",
       "opsi": {
-        "A": "Memilih tempat makan yang menyediakan menu yang aman dan halal/sesuai bagi semua keyakinan anggota serta mengatur jeda waktu acara agar seluruh staf dapat menjalankan ibadahnya dengan tenang",
-        "B": "Tetap menjalankan rencana awal karena suara mayoritas anggota tim sudah setuju dan meminta staf baru tersebut menyesuaikan diri sendiri",
-        "C": "Membebaskan staf baru tersebut untuk tidak ikut acara rapat evaluasi akhir tahun sama sekali",
-        "D": "Membatalkan seluruh acara rapat evaluasi akhir tahun karena malas mencari tempat makan pengganti",
+        "A": "Tetap menjalankan rencana awal karena suara mayoritas anggota tim sudah setuju dan meminta staf baru tersebut menyesuaikan diri sendiri",
+        "B": "Membebaskan staf baru tersebut untuk tidak ikut acara rapat evaluasi akhir tahun sama sekali",
+        "C": "Membatalkan seluruh acara rapat evaluasi akhir tahun karena malas mencari tempat makan pengganti dalam situasi pelayanan kerja saat itu juga",
+        "D": "Memilih tempat makan yang menyediakan menu yang aman dan halal/sesuai bagi semua keyakinan anggota serta mengatur jeda waktu acara",
         "E": "Meminta staf baru tersebut membawa bekal makanan sendiri dari rumah jika ingin tetap hadir"
       },
       "skor_opsi": {
-        "A": 5,
-        "B": 2,
-        "C": 3,
-        "D": 1,
+        "A": 2,
+        "B": 4,
+        "C": 1,
+        "D": 5,
         "E": 3
       },
-      "kunci": "A",
+      "kunci": "D",
       "inti_soal": "Mengakomodasi keberagaman keyakinan secara inklusif dalam kegiatan tim.",
-      "trik_cepat": "Kepemimpinan inklusif memastikan setiap anggota tim merasa dihargai hak ibadah dan keyakinannya tanpa dikucilkan dari forum kerja (A = 5).",
-      "pembahasan": "Rincian Skor:\n• A (Poin 5): Inklusif, toleran, dan solutif sehingga kebersamaan tim serta hak beribadah seluruh anggota terjaga.\n• C & E (Poin 3): Tidak memaksa, tetapi membuat anggota minoritas terpinggirkan dari kebersamaan tim.\n• B (Poin 2): Mengabaikan kepekaan terhadap keberagaman.\n• D (Poin 1): Reaktif dan mengorbankan agenda kerja organisasi."
+      "trik_cepat": "Trik 5 Ciri Poin 5 TKP: Pilih tindakan yang tuntas, proaktif, ramah/etis, dikomunikasikan jelas, dan tidak menimbulkan masalah baru. Kepemimpinan inklusif memastikan setiap anggota tim merasa dihargai hak ibadah dan keyakinannya tanpa dikucilkan dari forum kerja (A = 5).",
+      "pembahasan": "📌 Inti Pengukuran (Sosial Budaya - Toleransi Keberagaman di Lingkungan Kerja): Mengakomodasi keberagaman keyakinan secara inklusif dalam kegiatan tim.\n✅ Analisis Kunci Terbaik — Opsi D (Skor 5): Rincian Skor:\n📊 Bedah Peringkat Skor Seluruh Opsi (5 → 1):\n• Opsi D (Skor 5): \"Memilih tempat makan yang menyediakan menu yang aman dan halal/sesuai ba...\" — Paling tuntas, proaktif, solutif, dan menjaga integritas/etika ASN.\n• Opsi B (Skor 4): \"Membebaskan staf baru tersebut untuk tidak ikut acara rapat evaluasi akh...\" — Sudah berniat baik dan cukup kooperatif, namun langkah penyelesaiannya belum sekomprehensif opsi skor 5.\n• Opsi E (Skor 3): \"Meminta staf baru tersebut membawa bekal makanan sendiri dari rumah jika...\" — Cenderung pasif, normatif, atau menyelesaikan masalah secara setengah jalan.\n• Opsi A (Skor 2): \"Tetap menjalankan rencana awal karena suara mayoritas anggota tim sudah ...\" — Kurang empatik/kurang inisiatif sehingga berpotensi menghambat kualitas layanan atau kerja sama.\n• Opsi C (Skor 1): \"Membatalkan seluruh acara rapat evaluasi akhir tahun karena malas mencar...\" — Menghindari tanggung jawab, emosional, atau bertentangan langsung dengan kode etik ASN."
     },
     {
       "no": 18,
@@ -416,14 +420,14 @@
       "topik": "Sosial Budaya - Komunikasi Lintas Budaya & Gaya Bahasa",
       "soal": "Dalam sebuah tim kerja nasional, Anda dipasangkan dengan rekan dari daerah lain yang memiliki gaya bicara bernada tinggi, cepat, dan lugas. Beberapa rekan lain menganggapnya sedang marah dan sombong. Sikap Anda dalam menyikapi perbedaan gaya komunikasi tersebut adalah...",
       "opsi": {
-        "A": "Ikut menjauhi rekan tersebut agar suasana hati Anda tidak terganggu saat bekerja",
-        "B": "Memahami bahwa perbedaan intonasi dan gaya bicara merupakan kekhasan budaya daerah, fokus pada substansi profesional ucapannya, serta menjadi jembatan komunikasi yang menyejukkan bagi rekan tim lain",
-        "C": "Menegur rekan tersebut di depan umum agar mengubah logat dan nada bicaranya mengikuti gaya bicara daerah mayoritas di kantor",
+        "A": "Hanya mau berkomunikasi dengannya melalui pesan tertulis dan menolak diskusi tatap muka dalam situasi pelayanan kerja saat itu juga",
+        "B": "Memahami bahwa perbedaan intonasi dan gaya bicara merupakan kekhasan budaya daerah, fokus pada substansi profesional ucapannya",
+        "C": "Ikut menjauhi rekan tersebut agar suasana hati Anda tidak terganggu saat bekerja",
         "D": "Membalas berbicara dengan nada yang lebih tinggi setiap kali berdiskusi dengannya",
-        "E": "Hanya mau berkomunikasi dengannya melalui pesan tertulis dan menolak diskusi tatap muka"
+        "E": "Menegur rekan tersebut di depan umum agar mengubah logat dan nada bicaranya mengikuti gaya bicara daerah mayoritas di kantor di lingkungan unit kerja yang sedang berjalan"
       },
       "skor_opsi": {
-        "A": 1,
+        "A": 4,
         "B": 5,
         "C": 2,
         "D": 1,
@@ -431,8 +435,8 @@
       },
       "kunci": "B",
       "inti_soal": "Kedewasaan menyikapi perbedaan gaya komunikasi lintas budaya daerah di Indonesia.",
-      "trik_cepat": "Bedakan antara 'karakter intonasi budaya daerah' dengan 'kemarahan personal'. Pahami secara dewasa, fokus pada isi pesan, dan bantu cairkan salah paham di tim (B = 5).",
-      "pembahasan": "Rincian Skor:\n• B (Poin 5): Memiliki kecerdasan lintas budaya (cultural intelligence), tidak mudah menghakimi, dan berperan sebagai perekat tim.\n• E (Poin 3): Menghindari konflik terbuka namun membatasi efektivitas komunikasi kerja.\n• C (Poin 2): Memaksakan penyeragaman budaya yang tidak sensitif.\n• A & D (Poin 1): Memperuncing disharmoni di tempat kerja."
+      "trik_cepat": "Trik 5 Ciri Poin 5 TKP: Pilih tindakan yang tuntas, proaktif, ramah/etis, dikomunikasikan jelas, dan tidak menimbulkan masalah baru. Bedakan antara 'karakter intonasi budaya daerah' dengan 'kemarahan personal'. Pahami secara dewasa, fokus pada isi pesan, dan bantu cairkan salah paham di tim (B = 5).",
+      "pembahasan": "📌 Inti Pengukuran (Sosial Budaya - Komunikasi Lintas Budaya & Gaya Bahasa): Kedewasaan menyikapi perbedaan gaya komunikasi lintas budaya daerah di Indonesia.\n✅ Analisis Kunci Terbaik — Opsi B (Skor 5): Rincian Skor:\n📊 Bedah Peringkat Skor Seluruh Opsi (5 → 1):\n• Opsi B (Skor 5): \"Memahami bahwa perbedaan intonasi dan gaya bicara merupakan kekhasan bud...\" — Paling tuntas, proaktif, solutif, dan menjaga integritas/etika ASN.\n• Opsi A (Skor 4): \"Hanya mau berkomunikasi dengannya melalui pesan tertulis dan menolak dis...\" — Sudah berniat baik dan cukup kooperatif, namun langkah penyelesaiannya belum sekomprehensif opsi skor 5.\n• Opsi E (Skor 3): \"Menegur rekan tersebut di depan umum agar mengubah logat dan nada bicara...\" — Cenderung pasif, normatif, atau menyelesaikan masalah secara setengah jalan.\n• Opsi C (Skor 2): \"Ikut menjauhi rekan tersebut agar suasana hati Anda tidak terganggu saat...\" — Kurang empatik/kurang inisiatif sehingga berpotensi menghambat kualitas layanan atau kerja sama.\n• Opsi D (Skor 1): \"Membalas berbicara dengan nada yang lebih tinggi setiap kali berdiskusi ...\" — Menghindari tanggung jawab, emosional, atau bertentangan langsung dengan kode etik ASN."
     },
     {
       "no": 19,
@@ -440,23 +444,23 @@
       "topik": "Sosial Budaya - Kesetaraan Gender & Objektivitas",
       "soal": "Ketika pimpinan akan menunjuk ketua tim ekspedisi survei pemetaan wilayah pesisir, seorang pegawai perempuan yang paling kompeten dan berpengalaman di bidang kartografi mengajukan diri. Namun, salah seorang rekan kerja berpendapat bahwa tugas lapangan pesisir sebaiknya dipimpin oleh laki-laki saja. Ketika pimpinan meminta pandangan Anda, tanggapan Anda adalah...",
       "opsi": {
-        "A": "Mendukung penunjukan ketua tim berdasarkan rekam jejak kompetensi, kapabilitas teknis, dan kesiapan profesional tanpa membedakan gender, sembari memastikan standar keselamatan lapangan terpenuhi bagi seluruh anggota",
-        "B": "Menyetujui pendapat bahwa tugas lapangan hanya cocok bagi laki-laki demi alasan kepraktisan",
-        "C": "Mengusulkan agar survei lapangan pesisir dibatalkan saja dan diganti dengan pengamatan citra satelit dari kantor",
-        "D": "Memilih diam dan tidak memberikan pendapat apa pun karena takut menyinggung salah satu pihak",
-        "E": "Menyarankan agar pegawai perempuan tersebut tetap menjadi ketua tim di atas kertas namun tidak perlu ikut turun ke lapangan"
+        "A": "Menyetujui pendapat bahwa tugas lapangan hanya cocok bagi laki-laki demi alasan kepraktisan",
+        "B": "Mendukung penunjukan ketua tim berdasarkan rekam jejak kompetensi, kapabilitas teknis, dan kesiapan profesional tanpa membedakan gender, sembari memastikan standar keselamatan lapangan terpenuhi bagi seluruh anggota",
+        "C": "Memilih diam dan tidak memberikan pendapat apa pun karena takut menyinggung salah satu pihak",
+        "D": "Menyarankan agar pegawai perempuan tersebut tetap menjadi ketua tim di atas kertas namun tidak perlu ikut turun ke lapangan dalam situasi pelayanan kerja saat itu juga",
+        "E": "Mengusulkan agar survei lapangan pesisir dibatalkan saja dan diganti dengan pengamatan citra satelit dari kantor pada saat menghadapi situasi kerja tersebut"
       },
       "skor_opsi": {
-        "A": 5,
-        "B": 1,
-        "C": 2,
+        "A": 1,
+        "B": 5,
+        "C": 4,
         "D": 3,
-        "E": 3
+        "E": 2
       },
-      "kunci": "A",
+      "kunci": "B",
       "inti_soal": "Menjunjung prinsip kesetaraan gender dan meritokrasi dalam penugasan kerja.",
-      "trik_cepat": "Pilih opsi berbasis sistem merit (kompetensi & profesionalisme) yang menolak bias/stereotip gender sekaligus tetap memperhatikan K3 lapangan (A = 5).",
-      "pembahasan": "Rincian Skor:\n• A (Poin 5): Objektif, menjunjung kesetaraan kesempatan berbasis kompetensi (meritokrasi), dan profesional.\n• D & E (Poin 3): Netral pasif atau kompromi semu yang mengurangi peran kepemimpinan lapangan.\n• C (Poin 2): Mengorbankan validitas survei lapangan.\n• B (Poin 1): Melanggengkan bias dan diskriminasi gender."
+      "trik_cepat": "Trik 5 Ciri Poin 5 TKP: Pilih tindakan yang tuntas, proaktif, ramah/etis, dikomunikasikan jelas, dan tidak menimbulkan masalah baru. Pilih opsi berbasis sistem merit (kompetensi & profesionalisme) yang menolak bias/stereotip gender sekaligus tetap memperhatikan K3 lapangan (A = 5).",
+      "pembahasan": "📌 Inti Pengukuran (Sosial Budaya - Kesetaraan Gender & Objektivitas): Menjunjung prinsip kesetaraan gender dan meritokrasi dalam penugasan kerja.\n✅ Analisis Kunci Terbaik — Opsi B (Skor 5): Rincian Skor:\n📊 Bedah Peringkat Skor Seluruh Opsi (5 → 1):\n• Opsi B (Skor 5): \"Mendukung penunjukan ketua tim berdasarkan rekam jejak kompetensi, kapab...\" — Paling tuntas, proaktif, solutif, dan menjaga integritas/etika ASN.\n• Opsi C (Skor 4): \"Memilih diam dan tidak memberikan pendapat apa pun karena takut menyingg...\" — Sudah berniat baik dan cukup kooperatif, namun langkah penyelesaiannya belum sekomprehensif opsi skor 5.\n• Opsi D (Skor 3): \"Menyarankan agar pegawai perempuan tersebut tetap menjadi ketua tim di a...\" — Cenderung pasif, normatif, atau menyelesaikan masalah secara setengah jalan.\n• Opsi E (Skor 2): \"Mengusulkan agar survei lapangan pesisir dibatalkan saja dan diganti den...\" — Kurang empatik/kurang inisiatif sehingga berpotensi menghambat kualitas layanan atau kerja sama.\n• Opsi A (Skor 1): \"Menyetujui pendapat bahwa tugas lapangan hanya cocok bagi laki-laki demi...\" — Menghindari tanggung jawab, emosional, atau bertentangan langsung dengan kode etik ASN."
     },
     {
       "no": 20,
@@ -464,23 +468,23 @@
       "topik": "Sosial Budaya - Empati Sosial di Lingkungan Tempat Tinggal",
       "soal": "Di lingkungan perumahan tempat Anda baru pindah, warga rutin mengadakan kerja bakti pembersihan saluran air setiap Minggu pagi pertama awal bulan. Pada hari Minggu tersebut, Anda sebenarnya berencana beristirahat penuh setelah seminggu bekerja padat di kantor. Sikap Anda adalah...",
       "opsi": {
-        "A": "Meluangkan waktu hadir mengikuti kerja bakti bersama warga untuk bersosialisasi dan menjaga kebersihan lingkungan bersama, lalu beristirahat setelah kegiatan selesai",
-        "B": "Menutup pintu dan jendela rumah rapat-rapat agar warga mengira Anda sedang pergi ke luar kota",
-        "C": "Mengirimkan minuman ringan ke lokasi kerja bakti melalui kurir tanpa pernah keluar menyapa warga",
-        "D": "Keluar rumah hanya pada menit-menit terakhir saat warga sudah selesai bekerja dan sedang makan bersama",
-        "E": "Meminta ketua RT membebaskan Anda dari seluruh kegiatan warga karena Anda seorang ASN yang sibuk"
+        "A": "Mengirimkan minuman ringan ke lokasi kerja bakti melalui kurir tanpa pernah keluar menyapa warga dalam situasi pelayanan kerja saat itu juga",
+        "B": "Meminta ketua RT membebaskan Anda dari seluruh kegiatan warga karena Anda seorang ASN yang sibuk",
+        "C": "Keluar rumah hanya pada menit-menit terakhir saat warga sudah selesai bekerja dan sedang makan bersama pada saat menghadapi situasi kerja tersebut",
+        "D": "Meluangkan waktu hadir mengikuti kerja bakti bersama warga untuk bersosialisasi dan menjaga kebersihan lingkungan bersama",
+        "E": "Menutup pintu dan jendela rumah rapat-rapat agar warga mengira Anda sedang pergi ke luar kota"
       },
       "skor_opsi": {
-        "A": 5,
+        "A": 4,
         "B": 1,
-        "C": 4,
-        "D": 2,
-        "E": 1
+        "C": 3,
+        "D": 5,
+        "E": 2
       },
-      "kunci": "A",
+      "kunci": "D",
       "inti_soal": "Kepedulian sosial dan partisipasi aktif dalam masyarakat sekitar.",
-      "trik_cepat": "ASN adalah bagian dari masyarakat: tunjukkan partisipasi aktif, gotong royong, dan kerendahan hati berbaur dengan warga (A = 5).",
-      "pembahasan": "Rincian Skor:\n• A (Poin 5): Berpartisipasi langsung dalam gotong royong warga dan membangun kohesi sosial yang sehat.\n• C (Poin 4): Tetap berkontribusi positif namun kurang membangun interaksi sosial langsung.\n• D (Poin 2): Kurang etis karena hanya hadir saat acara selesai.\n• B & E (Poin 1): Antisosial atau menunjukkan sikap eksklusif/arogan."
+      "trik_cepat": "Trik 5 Ciri Poin 5 TKP: Pilih tindakan yang tuntas, proaktif, ramah/etis, dikomunikasikan jelas, dan tidak menimbulkan masalah baru. ASN adalah bagian dari masyarakat: tunjukkan partisipasi aktif, gotong royong, dan kerendahan hati berbaur dengan warga (A = 5).",
+      "pembahasan": "📌 Inti Pengukuran (Sosial Budaya - Empati Sosial di Lingkungan Tempat Tinggal): Kepedulian sosial dan partisipasi aktif dalam masyarakat sekitar.\n✅ Analisis Kunci Terbaik — Opsi D (Skor 5): Rincian Skor:\n📊 Bedah Peringkat Skor Seluruh Opsi (5 → 1):\n• Opsi D (Skor 5): \"Meluangkan waktu hadir mengikuti kerja bakti bersama warga untuk bersosi...\" — Paling tuntas, proaktif, solutif, dan menjaga integritas/etika ASN.\n• Opsi A (Skor 4): \"Mengirimkan minuman ringan ke lokasi kerja bakti melalui kurir tanpa per...\" — Sudah berniat baik dan cukup kooperatif, namun langkah penyelesaiannya belum sekomprehensif opsi skor 5.\n• Opsi C (Skor 3): \"Keluar rumah hanya pada menit-menit terakhir saat warga sudah selesai be...\" — Cenderung pasif, normatif, atau menyelesaikan masalah secara setengah jalan.\n• Opsi E (Skor 2): \"Menutup pintu dan jendela rumah rapat-rapat agar warga mengira Anda seda...\" — Kurang empatik/kurang inisiatif sehingga berpotensi menghambat kualitas layanan atau kerja sama.\n• Opsi B (Skor 1): \"Meminta ketua RT membebaskan Anda dari seluruh kegiatan warga karena And...\" — Menghindari tanggung jawab, emosional, atau bertentangan langsung dengan kode etik ASN."
     },
     {
       "no": 21,
@@ -488,23 +492,23 @@
       "topik": "Sosial Budaya - Netralitas & Sensitivitas Konflik Komunitas",
       "soal": "Sebagai penyuluh lapangan pemerintah, Anda bertugas mendampingi dua kelompok tani di desa perbatasan yang sedang berselisih mengenai jadwal pembagian air irigasi. Masing-masing kelompok berasal dari dusun yang berbeda dan mulai membawa sentimen asal-usul dusun. Langkah yang Anda ambil adalah...",
       "opsi": {
-        "A": "Mengundang pengurus kedua kelompok tani bersama perangkat desa dan petugas pengairan untuk menyusun jadwal giliran buka-tutup pintu air yang terukur dan adil berdasarkan luas lahan, tanpa memandang asal dusun",
-        "B": "Memberikan jatah air lebih banyak kepada kelompok tani yang paling sering mengundang Anda makan siang",
-        "C": "Menutup saluran irigasi untuk kedua kelompok sampai mereka berhenti berdebat sendiri",
-        "D": "Menyerahkan urusan tersebut sepenuhnya kepada aparat kepolisian karena bukan tugas penyuluh pertanian",
-        "E": "Menyusun jadwal pembagian air secara sepihak di kantor tanpa melibatkan perwakilan petani"
+        "A": "Memberikan jatah air lebih banyak kepada kelompok tani yang paling sering mengundang Anda makan siang pada saat menghadapi situasi kerja tersebut sesuai pertimbangan pribadi pada kondisi tersebut",
+        "B": "Menutup saluran irigasi untuk kedua kelompok sampai mereka berhenti berdebat sendiri",
+        "C": "Menyerahkan urusan tersebut sepenuhnya kepada aparat kepolisian karena bukan tugas penyuluh pertanian sesuai pertimbangan pribadi pada kondisi tersebut pada saat menghadapi situasi kerja tersebut",
+        "D": "Menyusun jadwal pembagian air secara sepihak di kantor tanpa melibatkan perwakilan petani",
+        "E": "Mengundang pengurus kedua kelompok tani bersama perangkat desa dan petugas pengairan untuk menyusun jadwal giliran buka-tutup pintu air yang terukur dan adil berdasarkan luas lahan, tanpa memandang asal dusun"
       },
       "skor_opsi": {
-        "A": 5,
-        "B": 1,
-        "C": 2,
+        "A": 1,
+        "B": 2,
+        "C": 4,
         "D": 3,
-        "E": 3
+        "E": 5
       },
-      "kunci": "A",
+      "kunci": "E",
       "inti_soal": "Menjadi penengah yang adil, objektif, dan meredam sentimen primordial masyarakat.",
-      "trik_cepat": "Redam konflik horizontal dengan musyawarah multipihak + parameter teknis yang objektif/adil (luas lahan & debit air) (A = 5).",
-      "pembahasan": "Rincian Skor:\n• A (Poin 5): Imparsial, memfasilitasi dialog partisipatif, dan menggeser isu sentimen dusun ke indikator teknis yang adil.\n• D & E (Poin 3): Lepas tangan atau memutuskan sepihak tanpa partisipasi warga.\n• C (Poin 2): Merugikan produktivitas pertanian kedua kelompok.\n• B (Poin 1): Tidak adil dan berbau konflik kepentingan."
+      "trik_cepat": "Trik 5 Ciri Poin 5 TKP: Pilih tindakan yang tuntas, proaktif, ramah/etis, dikomunikasikan jelas, dan tidak menimbulkan masalah baru. Redam konflik horizontal dengan musyawarah multipihak + parameter teknis yang objektif/adil (luas lahan & debit air) (A = 5).",
+      "pembahasan": "📌 Inti Pengukuran (Sosial Budaya - Netralitas & Sensitivitas Konflik Komunitas): Menjadi penengah yang adil, objektif, dan meredam sentimen primordial masyarakat.\n✅ Analisis Kunci Terbaik — Opsi E (Skor 5): Rincian Skor:\n📊 Bedah Peringkat Skor Seluruh Opsi (5 → 1):\n• Opsi E (Skor 5): \"Mengundang pengurus kedua kelompok tani bersama perangkat desa dan petug...\" — Paling tuntas, proaktif, solutif, dan menjaga integritas/etika ASN.\n• Opsi C (Skor 4): \"Menyerahkan urusan tersebut sepenuhnya kepada aparat kepolisian karena b...\" — Sudah berniat baik dan cukup kooperatif, namun langkah penyelesaiannya belum sekomprehensif opsi skor 5.\n• Opsi D (Skor 3): \"Menyusun jadwal pembagian air secara sepihak di kantor tanpa melibatkan ...\" — Cenderung pasif, normatif, atau menyelesaikan masalah secara setengah jalan.\n• Opsi B (Skor 2): \"Menutup saluran irigasi untuk kedua kelompok sampai mereka berhenti berd...\" — Kurang empatik/kurang inisiatif sehingga berpotensi menghambat kualitas layanan atau kerja sama.\n• Opsi A (Skor 1): \"Memberikan jatah air lebih banyak kepada kelompok tani yang paling serin...\" — Menghindari tanggung jawab, emosional, atau bertentangan langsung dengan kode etik ASN."
     },
     {
       "no": 22,
@@ -512,23 +516,23 @@
       "topik": "Sosial Budaya - Menghadapi Hoaks Kesehatan vs Tradisi Masyarakat",
       "soal": "Saat bertugas dalam program imunisasi anak di sebuah desa, beberapa orang tua menolak imunisasi karena beredar kabar dari mulut ke mulut bahwa imunisasi bertentangan dengan kebiasaan turun-temurun warga setempat. Pendekatan komunikasi sosial budaya yang paling efektif Anda lakukan adalah...",
       "opsi": {
-        "A": "Menggandeng tokoh adat, pemuka agama setempat, dan kader posyandu desa untuk berdialog secara kekeluargaan menggunakan bahasa lokal yang santun disertai bukti manfaat kesehatan anak",
-        "B": "Mengancam akan mencabut seluruh bantuan sosial warga yang menolak imunisasi saat itu juga",
-        "C": "Menertawakan kepercayaan warga tersebut di depan umum sebagai pemikiran kuno yang tidak ilmiah",
-        "D": "Langsung meninggalkan desa tersebut dan menuliskan di laporan bahwa warga desa tidak kooperatif",
-        "E": "Membagikan brosur istilah medis berbahasa asing tanpa memberikan penjelasan lisan"
+        "A": "Mengancam akan mencabut seluruh bantuan sosial warga yang menolak imunisasi saat itu juga",
+        "B": "Menertawakan kepercayaan warga tersebut di depan umum sebagai pemikiran kuno yang tidak ilmiah dalam situasi pelayanan kerja saat itu juga",
+        "C": "Langsung meninggalkan desa tersebut dan menuliskan di laporan bahwa warga desa tidak kooperatif sesuai pertimbangan pribadi pada kondisi tersebut",
+        "D": "Membagikan brosur istilah medis berbahasa asing tanpa memberikan penjelasan lisan",
+        "E": "Menggandeng tokoh adat, pemuka agama setempat, dan kader posyandu desa untuk berdialog secara kekeluargaan menggunakan bahasa lokal yang santun disertai bukti manfaat kesehatan anak"
       },
       "skor_opsi": {
-        "A": 5,
-        "B": 2,
-        "C": 1,
-        "D": 2,
-        "E": 3
+        "A": 3,
+        "B": 1,
+        "C": 2,
+        "D": 4,
+        "E": 5
       },
-      "kunci": "A",
+      "kunci": "E",
       "inti_soal": "Komunikasi persuasif berbasis budaya lokal melalui tokoh panutan masyarakat (opinion leader).",
-      "trik_cepat": "Menghadapi resistensi kultural tidak boleh merendahkan warga (C) atau mengancam (B). Libatkan tokoh agama/adat setempat dengan pendekatan bahasa yang membumi (A = 5).",
-      "pembahasan": "Rincian Skor:\n• A (Poin 5): Menggunakan pendekatan sosiokultural yang empatik dengan merangkul tokoh panutan lokal sehingga pesan kesehatan diterima tanpa gesekan.\n• E (Poin 3): Memberi informasi namun tidak sesuai dengan tingkat keterbacaan masyarakat sasaran.\n• B & D (Poin 2): Pendekatan koersif atau menyerah begitu saja.\n• C (Poin 1): Merendahkan martabat masyarakat dan memicu penolakan keras."
+      "trik_cepat": "Trik 5 Ciri Poin 5 TKP: Pilih tindakan yang tuntas, proaktif, ramah/etis, dikomunikasikan jelas, dan tidak menimbulkan masalah baru. Menghadapi resistensi kultural tidak boleh merendahkan warga (C) atau mengancam (B). Libatkan tokoh agama/adat setempat dengan pendekatan bahasa yang membumi (A = 5).",
+      "pembahasan": "📌 Inti Pengukuran (Sosial Budaya - Menghadapi Hoaks Kesehatan vs Tradisi Masyarakat): Komunikasi persuasif berbasis budaya lokal melalui tokoh panutan masyarakat (opinion leader).\n✅ Analisis Kunci Terbaik — Opsi E (Skor 5): Rincian Skor:\n📊 Bedah Peringkat Skor Seluruh Opsi (5 → 1):\n• Opsi E (Skor 5): \"Menggandeng tokoh adat, pemuka agama setempat, dan kader posyandu desa u...\" — Paling tuntas, proaktif, solutif, dan menjaga integritas/etika ASN.\n• Opsi D (Skor 4): \"Membagikan brosur istilah medis berbahasa asing tanpa memberikan penjela...\" — Sudah berniat baik dan cukup kooperatif, namun langkah penyelesaiannya belum sekomprehensif opsi skor 5.\n• Opsi A (Skor 3): \"Mengancam akan mencabut seluruh bantuan sosial warga yang menolak imunis...\" — Cenderung pasif, normatif, atau menyelesaikan masalah secara setengah jalan.\n• Opsi C (Skor 2): \"Langsung meninggalkan desa tersebut dan menuliskan di laporan bahwa warg...\" — Kurang empatik/kurang inisiatif sehingga berpotensi menghambat kualitas layanan atau kerja sama.\n• Opsi B (Skor 1): \"Menertawakan kepercayaan warga tersebut di depan umum sebagai pemikiran ...\" — Menghindari tanggung jawab, emosional, atau bertentangan langsung dengan kode etik ASN."
     },
     {
       "no": 23,
@@ -536,23 +540,23 @@
       "topik": "TIK - Adaptasi Sistem Pemerintahan Berbasis Elektronik (SPBE)",
       "soal": "Instansi Anda mulai bulan ini mewajibkan penggunaan aplikasi manajemen kinerja dan persuratan elektronik baru (SPBE) yang menggantikan tanda tangan manual. Sebagian rekan kerja senior mengeluh karena belum terbiasa dengan tampilan menu aplikasi tersebut. Sikap Anda adalah...",
       "opsi": {
-        "A": "Mempelajari panduan sistem baru tersebut dengan cepat, langsung menggunakannya secara tertib, dan berinisiatif mendampingi rekan-rekan senior melakukan simulasi langkah demi langkah",
-        "B": "Menggunakan sistem baru untuk pekerjaan pribadi saja dan membiarkan rekan senior tetap memakai surat kertas manual",
-        "C": "Ikut mengeluhkan kerumitan aplikasi baru tersebut di grup percakapan kantor agar kebijakan ditunda",
-        "D": "Meminta staf admin IT mengerjakan seluruh surat milik Anda dan rekan senior supaya tidak salah klik",
-        "E": "Menunggu sampai diadakan pelatihan tatap muka resmi bulan depan baru mulai mencoba membuka aplikasinya"
+        "A": "Menggunakan sistem baru untuk pekerjaan pribadi saja dan membiarkan rekan senior tetap memakai surat kertas manual dalam situasi pelayanan kerja saat itu juga",
+        "B": "Mempelajari panduan sistem baru tersebut dengan cepat, langsung menggunakannya secara tertib, dan berinisiatif mendampingi rekan-rekan senior melakukan simulasi langkah demi langkah",
+        "C": "Meminta staf admin IT mengerjakan seluruh surat milik Anda dan rekan senior supaya tidak salah klik",
+        "D": "Menunggu sampai diadakan pelatihan tatap muka resmi bulan depan baru mulai mencoba membuka aplikasinya selama jam operasional kerja berlangsung",
+        "E": "Ikut mengeluhkan kerumitan aplikasi baru tersebut di grup percakapan kantor agar kebijakan ditunda"
       },
       "skor_opsi": {
-        "A": 5,
-        "B": 4,
-        "C": 1,
-        "D": 2,
-        "E": 3
+        "A": 4,
+        "B": 5,
+        "C": 2,
+        "D": 3,
+        "E": 1
       },
-      "kunci": "A",
+      "kunci": "B",
       "inti_soal": "Adaptabilitas terhadap transformasi digital (SPBE) sekaligus menjadi penggerak literasi digital di unit kerja.",
-      "trik_cepat": "Rumus TKP TIK: Cepat belajar mandiri + Langsung terapkan + Bantu rekan kerja yang kesulitan beradaptasi (A = 5).",
-      "pembahasan": "Rincian Skor:\n• A (Poin 5): Adaptif terhadap teknologi baru sekaligus proaktif mempercepat adopsi digital satu unit kerja.\n• B (Poin 4): Sudah patuh menerapkan sendiri, namun kurang peduli pada kendala transisi tim.\n• E (Poin 3): Pasif menunggu pelatihan formal.\n• D (Poin 2): Membebankan pekerjaan ke bagian IT.\n• C (Poin 1): Resisten terhadap perubahan dan menyebarkan pesimisme."
+      "trik_cepat": "Trik 5 Ciri Poin 5 TKP: Pilih tindakan yang tuntas, proaktif, ramah/etis, dikomunikasikan jelas, dan tidak menimbulkan masalah baru. Rumus TKP TIK: Cepat belajar mandiri + Langsung terapkan + Bantu rekan kerja yang kesulitan beradaptasi (A = 5).",
+      "pembahasan": "📌 Inti Pengukuran (TIK - Adaptasi Sistem Pemerintahan Berbasis Elektronik (SPBE)): Adaptabilitas terhadap transformasi digital (SPBE) sekaligus menjadi penggerak literasi digital di unit kerja.\n✅ Analisis Kunci Terbaik — Opsi B (Skor 5): Rincian Skor:\n📊 Bedah Peringkat Skor Seluruh Opsi (5 → 1):\n• Opsi B (Skor 5): \"Mempelajari panduan sistem baru tersebut dengan cepat, langsung mengguna...\" — Paling tuntas, proaktif, solutif, dan menjaga integritas/etika ASN.\n• Opsi A (Skor 4): \"Menggunakan sistem baru untuk pekerjaan pribadi saja dan membiarkan reka...\" — Sudah berniat baik dan cukup kooperatif, namun langkah penyelesaiannya belum sekomprehensif opsi skor 5.\n• Opsi D (Skor 3): \"Menunggu sampai diadakan pelatihan tatap muka resmi bulan depan baru mul...\" — Cenderung pasif, normatif, atau menyelesaikan masalah secara setengah jalan.\n• Opsi C (Skor 2): \"Meminta staf admin IT mengerjakan seluruh surat milik Anda dan rekan sen...\" — Kurang empatik/kurang inisiatif sehingga berpotensi menghambat kualitas layanan atau kerja sama.\n• Opsi E (Skor 1): \"Ikut mengeluhkan kerumitan aplikasi baru tersebut di grup percakapan kan...\" — Menghindari tanggung jawab, emosional, atau bertentangan langsung dengan kode etik ASN."
     },
     {
       "no": 24,
@@ -560,23 +564,23 @@
       "topik": "TIK - Keamanan Siber & Pencegahan Phishing",
       "soal": "Anda menerima surat elektronik (email) yang tampak seperti berasal dari bagian kepegawaian pusat dengan subjek 'Pembaruan Data Tunjangan Segera', berisi tautan ke situs web beralamat asing yang meminta Anda memasukkan NIP dan kata sandi akun SSO kantor. Tindakan Anda yang paling tepat adalah...",
       "opsi": {
-        "A": "Tidak mengklik tautan tersebut, memeriksa keaslian alamat pengirim, melaporkan email mencurigakan itu ke tim keamanan siber/IT kantor (CSIRT), dan mengingatkan rekan satu ruangan agar waspada",
+        "A": "Mengabaikan dan menghapus email tersebut dari kotak masuk tanpa memberi tahu siapa pun di kantor sesuai pertimbangan pribadi pada kondisi tersebut",
         "B": "Langsung mengisi NIP dan kata sandi karena khawatir pencairan tunjangan bulan ini tertunda",
-        "C": "Mengabaikan dan menghapus email tersebut dari kotak masuk tanpa memberi tahu siapa pun di kantor",
-        "D": "Meneruskan (forward) email beserta tautannya ke grup WhatsApp kantor dan meminta teman-teman mencoba membukanya lebih dulu",
-        "E": "Membalas email tersebut dengan menanyakan apakah pengirim benar-benar staf kepegawaian pusat"
+        "C": "Membalas email tersebut dengan menanyakan apakah pengirim benar-benar staf kepegawaian pusat",
+        "D": "Meneruskan (forward) email beserta tautannya ke grup WhatsApp kantor dan meminta teman-teman mencoba membukanya lebih dulu selama jam operasional kerja berlangsung",
+        "E": "Tidak mengklik tautan tersebut, memeriksa keaslian alamat pengirim, melaporkan email mencurigakan itu ke tim keamanan siber/IT kantor (CSIRT), dan mengingatkan rekan satu ruangan"
       },
       "skor_opsi": {
-        "A": 5,
-        "B": 1,
-        "C": 4,
+        "A": 4,
+        "B": 2,
+        "C": 3,
         "D": 1,
-        "E": 2
+        "E": 5
       },
-      "kunci": "A",
+      "kunci": "E",
       "inti_soal": "Kewaspadaan terhadap serangan rekayasa sosial (phishing) dan tanggung jawab kolektif keamanan siber.",
-      "trik_cepat": "Ciri phishing: minta password/kredensial lewat link mencurigakan. Tindakan poin 5: Jangan klik + Lapor ke tim IT/CSIRT + Peringatkan rekan agar tidak ada yang jadi korban (A = 5).",
-      "pembahasan": "Rincian Skor:\n• A (Poin 5): Memiliki kesadaran keamanan siber tinggi, melapor ke kanal resmi (CSIRT/IT), dan mencegah insiden kebocoran di tingkat unit.\n• C (Poin 4): Aman bagi diri sendiri, namun belum melindungi organisasi/rekan lain dari serangan serupa.\n• E (Poin 2): Berinteraksi dengan pelaku phishing.\n• B & D (Poin 1): Membocorkan kredensial negara atau menyebarkan tautan berbahaya ke rekan kerja."
+      "trik_cepat": "Trik 5 Ciri Poin 5 TKP: Pilih tindakan yang tuntas, proaktif, ramah/etis, dikomunikasikan jelas, dan tidak menimbulkan masalah baru. Ciri phishing: minta password/kredensial lewat link mencurigakan. Tindakan poin 5: Jangan klik + Lapor ke tim IT/CSIRT + Peringatkan rekan agar tidak ada yang jadi korban (A = 5).",
+      "pembahasan": "📌 Inti Pengukuran (TIK - Keamanan Siber & Pencegahan Phishing): Kewaspadaan terhadap serangan rekayasa sosial (phishing) dan tanggung jawab kolektif keamanan siber.\n✅ Analisis Kunci Terbaik — Opsi E (Skor 5): Rincian Skor:\n📊 Bedah Peringkat Skor Seluruh Opsi (5 → 1):\n• Opsi E (Skor 5): \"Tidak mengklik tautan tersebut, memeriksa keaslian alamat pengirim, mela...\" — Paling tuntas, proaktif, solutif, dan menjaga integritas/etika ASN.\n• Opsi A (Skor 4): \"Mengabaikan dan menghapus email tersebut dari kotak masuk tanpa memberi ...\" — Sudah berniat baik dan cukup kooperatif, namun langkah penyelesaiannya belum sekomprehensif opsi skor 5.\n• Opsi C (Skor 3): \"Membalas email tersebut dengan menanyakan apakah pengirim benar-benar st...\" — Cenderung pasif, normatif, atau menyelesaikan masalah secara setengah jalan.\n• Opsi B (Skor 2): \"Langsung mengisi NIP dan kata sandi karena khawatir pencairan tunjangan ...\" — Kurang empatik/kurang inisiatif sehingga berpotensi menghambat kualitas layanan atau kerja sama.\n• Opsi D (Skor 1): \"Meneruskan (forward) email beserta tautannya ke grup WhatsApp kantor dan...\" — Menghindari tanggung jawab, emosional, atau bertentangan langsung dengan kode etik ASN."
     },
     {
       "no": 25,
@@ -584,23 +588,23 @@
       "topik": "TIK - Otomatisasi & Efisiensi Kerja dengan Teknologi",
       "soal": "Setiap akhir bulan, subbagian Anda menghabiskan waktu tiga hari penuh hanya untuk menyalin dan merekapitulasi ratusan baris data laporan dari lima belas kantor cabang secara manual satu per satu ke dalam tabel induk, sehingga sering terjadi salah ketik. Langkah inovatif berbasis TIK yang Anda lakukan adalah...",
       "opsi": {
-        "A": "Merancang templat spreadsheet terstandar di penyimpanan awan (cloud) lengkap dengan rumus rekapitulasi otomatis dan validasi input untuk diusulkan kepada atasan, sehingga waktu rekap terpangkas menjadi hitungan menit",
-        "B": "Tetap merekap secara manual seperti biasa karena cara tersebut sudah dilakukan sejak sepuluh tahun lalu",
-        "C": "Meminta tambahan lima pegawai kontrak baru khusus untuk membantu mengetik ulang angka laporan setiap akhir bulan",
+        "A": "Tetap merekap secara manual seperti biasa karena cara tersebut sudah dilakukan sejak sepuluh tahun lalu sesuai pertimbangan pribadi pada kondisi tersebut",
+        "B": "Meminta tambahan lima pegawai kontrak baru khusus untuk membantu mengetik ulang angka laporan setiap akhir bulan pada saat menghadapi situasi kerja tersebut",
+        "C": "Merancang templat spreadsheet terstandar di penyimpanan awan (cloud) lengkap dengan rumus rekapitulasi otomatis dan validasi input untuk diusulkan kepada atasan,",
         "D": "Mengurangi jumlah data yang direkap secara sepihak agar pekerjaan selesai dalam satu hari",
         "E": "Mengeluhkan beban kerja manual tersebut setiap rapat tanpa pernah mengajukan usulan perbaikan"
       },
       "skor_opsi": {
-        "A": 5,
+        "A": 4,
         "B": 3,
-        "C": 2,
-        "D": 1,
+        "C": 5,
+        "D": 2,
         "E": 1
       },
-      "kunci": "A",
+      "kunci": "C",
       "inti_soal": "Memanfaatkan teknologi informasi untuk memangkas proses kerja manual yang berulang dan rawan human error.",
-      "trik_cepat": "Inti TIK di birokrasi adalah efisiensi, akurasi, dan otomatisasi proses kerja berulang (A = 5).",
-      "pembahasan": "Rincian Skor:\n• A (Poin 5): Inovatif, meningkatkan efisiensi waktu kerja dan akurasi data secara drastis melalui pemanfaatan fitur teknologi yang tepat guna.\n• B (Poin 3): Patuh bekerja namun terpaku pada cara lama yang tidak efisien.\n• C (Poin 2): Pemborosan anggaran SDM untuk pekerjaan yang bisa diotomatisasi.\n• D & E (Poin 1): Merusak integritas data atau bersikap pasif-negatif."
+      "trik_cepat": "Trik 5 Ciri Poin 5 TKP: Pilih tindakan yang tuntas, proaktif, ramah/etis, dikomunikasikan jelas, dan tidak menimbulkan masalah baru. Inti TIK di birokrasi adalah efisiensi, akurasi, dan otomatisasi proses kerja berulang (A = 5).",
+      "pembahasan": "📌 Inti Pengukuran (TIK - Otomatisasi & Efisiensi Kerja dengan Teknologi): Memanfaatkan teknologi informasi untuk memangkas proses kerja manual yang berulang dan rawan human error.\n✅ Analisis Kunci Terbaik — Opsi C (Skor 5): Rincian Skor:\n📊 Bedah Peringkat Skor Seluruh Opsi (5 → 1):\n• Opsi C (Skor 5): \"Merancang templat spreadsheet terstandar di penyimpanan awan (cloud) len...\" — Paling tuntas, proaktif, solutif, dan menjaga integritas/etika ASN.\n• Opsi A (Skor 4): \"Tetap merekap secara manual seperti biasa karena cara tersebut sudah dil...\" — Sudah berniat baik dan cukup kooperatif, namun langkah penyelesaiannya belum sekomprehensif opsi skor 5.\n• Opsi B (Skor 3): \"Meminta tambahan lima pegawai kontrak baru khusus untuk membantu mengeti...\" — Cenderung pasif, normatif, atau menyelesaikan masalah secara setengah jalan.\n• Opsi D (Skor 2): \"Mengurangi jumlah data yang direkap secara sepihak agar pekerjaan selesa...\" — Kurang empatik/kurang inisiatif sehingga berpotensi menghambat kualitas layanan atau kerja sama.\n• Opsi E (Skor 1): \"Mengeluhkan beban kerja manual tersebut setiap rapat tanpa pernah mengaj...\" — Menghindari tanggung jawab, emosional, atau bertentangan langsung dengan kode etik ASN."
     },
     {
       "no": 26,
@@ -608,23 +612,23 @@
       "topik": "TIK - Etika Penggunaan Kecerdasan Buatan (Generative AI) & Pelindungan Data",
       "soal": "Untuk mempercepat penyusunan draf ringkasan laporan evaluasi tahunan, Anda ingin memanfaatkan perangkat kecerdasan buatan (Generative AI). Namun, di dalam lampiran laporan tersebut terdapat tabel berisi NIK, nomor telepon, dan data medis ratusan warga penerima bantuan. Tindakan paling tepat dan bertanggung jawab adalah...",
       "opsi": {
-        "A": "Melakukan anonimisasi/penghapusan seluruh data identitas pribadi (NIK, nama, kontak) terlebih dahulu dan hanya mengolah tren statistik agregatnya sesuai kebijakan keamanan data instansi, lalu memverifikasi ulang akurasi hasilnya",
-        "B": "Mengunggah seluruh file dokumen asli lengkap dengan NIK dan nomor telepon warga ke platform AI publik gratis agar prosesnya instan",
-        "C": "Menolak menggunakan bantuan teknologi apa pun termasuk perangkat pengolah angka di komputer karena takut teknologi",
-        "D": "Menyalin hasil teks dari AI mentah-mentah ke dalam surat keputusan resmi tanpa membaca atau memeriksa ulang kebenarannya",
-        "E": "Meminta pihak luar yang bukan pegawai kantor untuk mengolah data rahasia tersebut di akun pribadi mereka"
+        "A": "Meminta pihak luar yang bukan pegawai kantor untuk mengolah data rahasia tersebut di akun pribadi mereka",
+        "B": "Menyalin hasil teks dari AI mentah-mentah ke dalam surat keputusan resmi tanpa membaca atau memeriksa ulang kebenarannya sesuai pertimbangan pribadi pada kondisi tersebut",
+        "C": "Melakukan anonimisasi/penghapusan seluruh data identitas pribadi terlebih dahulu dan hanya mengolah tren statistik agregatnya sesuai kebijakan keamanan data instansi",
+        "D": "Menolak menggunakan bantuan teknologi apa pun termasuk perangkat pengolah angka di komputer karena takut teknologi",
+        "E": "Mengunggah seluruh file dokumen asli lengkap dengan NIK dan nomor telepon warga ke platform AI publik gratis agar prosesnya instan pada saat menghadapi situasi kerja tersebut"
       },
       "skor_opsi": {
-        "A": 5,
-        "B": 1,
-        "C": 2,
-        "D": 2,
-        "E": 1
+        "A": 1,
+        "B": 3,
+        "C": 5,
+        "D": 4,
+        "E": 2
       },
-      "kunci": "A",
+      "kunci": "C",
       "inti_soal": "Pemanfaatan teknologi AI secara cerdas dengan tetap mematuhi UU Pelindungan Data Pribadi (UU PDP) dan verifikasi manusia.",
-      "trik_cepat": "Aturan emas AI bagi ASN: (1) Jangan pernah unggah data pribadi/rahasia negara (PII) ke AI publik (anonimkan dulu!), (2) Selalu lakukan human verification atas output AI (A = 5).",
-      "pembahasan": "Rincian Skor:\n• A (Poin 5): Memadukan produktivitas teknologi modern dengan kepatuhan ketat terhadap UU Pelindungan Data Pribadi (UU No. 27 Tahun 2022) dan kontrol kualitas.\n• C (Poin 2): Menghindari teknologi secara ekstrem sehingga kehilangan potensi efisiensi.\n• D (Poin 2): Lalai melakukan verifikasi akurasi (risiko halusinasi data).\n• B & E (Poin 1): Membocorkan data pribadi warga negara ke pihak eksternal/publik."
+      "trik_cepat": "Trik 5 Ciri Poin 5 TKP: Pilih tindakan yang tuntas, proaktif, ramah/etis, dikomunikasikan jelas, dan tidak menimbulkan masalah baru. Aturan emas AI bagi ASN: (1) Jangan pernah unggah data pribadi/rahasia negara (PII) ke AI publik (anonimkan dulu!), (2) Selalu lakukan human verification atas output AI (A = 5).",
+      "pembahasan": "📌 Inti Pengukuran (TIK - Etika Penggunaan Kecerdasan Buatan (Generative AI) & Pelindungan Data): Pemanfaatan teknologi AI secara cerdas dengan tetap mematuhi UU Pelindungan Data Pribadi (UU PDP) dan verifikasi manusia.\n✅ Analisis Kunci Terbaik — Opsi C (Skor 5): Rincian Skor:\n📊 Bedah Peringkat Skor Seluruh Opsi (5 → 1):\n• Opsi C (Skor 5): \"Melakukan anonimisasi/penghapusan seluruh data identitas pribadi terlebi...\" — Paling tuntas, proaktif, solutif, dan menjaga integritas/etika ASN.\n• Opsi D (Skor 4): \"Menolak menggunakan bantuan teknologi apa pun termasuk perangkat pengola...\" — Sudah berniat baik dan cukup kooperatif, namun langkah penyelesaiannya belum sekomprehensif opsi skor 5.\n• Opsi B (Skor 3): \"Menyalin hasil teks dari AI mentah-mentah ke dalam surat keputusan resmi...\" — Cenderung pasif, normatif, atau menyelesaikan masalah secara setengah jalan.\n• Opsi E (Skor 2): \"Mengunggah seluruh file dokumen asli lengkap dengan NIK dan nomor telepo...\" — Kurang empatik/kurang inisiatif sehingga berpotensi menghambat kualitas layanan atau kerja sama.\n• Opsi A (Skor 1): \"Meminta pihak luar yang bukan pegawai kantor untuk mengolah data rahasia...\" — Menghindari tanggung jawab, emosional, atau bertentangan langsung dengan kode etik ASN."
     },
     {
       "no": 27,
@@ -632,23 +636,23 @@
       "topik": "TIK - Mitigasi Kehilangan Data & Pencadangan (Backup)",
       "soal": "Anda sedang menyusun dokumen perencanaan anggaran strategis yang tenggat waktunya dua hari lagi. Agar pekerjaan penting tersebut aman dari risiko kerusakan perangkat keras komputer atau gangguan listrik mendadak, kebiasaan kerja berbasis TIK yang Anda terapkan adalah...",
       "opsi": {
-        "A": "Mengaktifkan fitur penyimpanan otomatis (auto-save) pada penyimpanan awan resmi instansi (cloud drive terenkripsi) sekaligus mencadangkan versi berkala secara teratur",
-        "B": "Menyimpan file hanya di satu folder desktop komputer kantor tanpa pernah membuat salinan cadangan",
+        "A": "Mencetak draf dokumen ke kertas setiap sepuluh menit sekali sebagai satu-satunya cadangan",
+        "B": "Mengaktifkan fitur penyimpanan otomatis (auto-save) pada penyimpanan awan resmi instansi",
         "C": "Mengunggah dokumen anggaran rahasia tersebut ke akun media sosial publik agar bisa diunduh dari mana saja",
-        "D": "Mencetak draf dokumen ke kertas setiap sepuluh menit sekali sebagai satu-satunya cadangan",
-        "E": "Menyimpan file di flashdisk pribadi yang sering dipinjamkan ke warnet dan komputer umum"
+        "D": "Menyimpan file di flashdisk pribadi yang sering dipinjamkan ke warnet dan komputer umum",
+        "E": "Menyimpan file hanya di satu folder desktop komputer kantor tanpa pernah membuat salinan cadangan"
       },
       "skor_opsi": {
-        "A": 5,
-        "B": 2,
-        "C": 1,
-        "D": 2,
-        "E": 1
+        "A": 3,
+        "B": 5,
+        "C": 2,
+        "D": 1,
+        "E": 4
       },
-      "kunci": "A",
+      "kunci": "B",
       "inti_soal": "Manajemen risiko data kerja melalui pencadangan (backup) terenkripsi yang aman.",
-      "trik_cepat": "Gunakan cloud resmi instansi + fitur auto-save/versioning agar aman dari kerusakan hardware maupun kebocoran data (A = 5).",
-      "pembahasan": "Rincian Skor:\n• A (Poin 5): Menjamin ketersediaan data (availability) sekaligus kerahasiaan data (confidentiality) secara efisien.\n• B & D (Poin 2): Rawan hilang total saat perangkat rusak atau boros kertas secara tidak efektif.\n• C & E (Poin 1): Sangat berisiko membocorkan dokumen negara dan menularkan malware."
+      "trik_cepat": "Trik 5 Ciri Poin 5 TKP: Pilih tindakan yang tuntas, proaktif, ramah/etis, dikomunikasikan jelas, dan tidak menimbulkan masalah baru. Gunakan cloud resmi instansi + fitur auto-save/versioning agar aman dari kerusakan hardware maupun kebocoran data (A = 5).",
+      "pembahasan": "📌 Inti Pengukuran (TIK - Mitigasi Kehilangan Data & Pencadangan (Backup)): Manajemen risiko data kerja melalui pencadangan (backup) terenkripsi yang aman.\n✅ Analisis Kunci Terbaik — Opsi B (Skor 5): Rincian Skor:\n📊 Bedah Peringkat Skor Seluruh Opsi (5 → 1):\n• Opsi B (Skor 5): \"Mengaktifkan fitur penyimpanan otomatis (auto-save) pada penyimpanan awa...\" — Paling tuntas, proaktif, solutif, dan menjaga integritas/etika ASN.\n• Opsi E (Skor 4): \"Menyimpan file hanya di satu folder desktop komputer kantor tanpa pernah...\" — Sudah berniat baik dan cukup kooperatif, namun langkah penyelesaiannya belum sekomprehensif opsi skor 5.\n• Opsi A (Skor 3): \"Mencetak draf dokumen ke kertas setiap sepuluh menit sekali sebagai satu...\" — Cenderung pasif, normatif, atau menyelesaikan masalah secara setengah jalan.\n• Opsi C (Skor 2): \"Mengunggah dokumen anggaran rahasia tersebut ke akun media sosial publik...\" — Kurang empatik/kurang inisiatif sehingga berpotensi menghambat kualitas layanan atau kerja sama.\n• Opsi D (Skor 1): \"Menyimpan file di flashdisk pribadi yang sering dipinjamkan ke warnet da...\" — Menghindari tanggung jawab, emosional, atau bertentangan langsung dengan kode etik ASN."
     },
     {
       "no": 28,
@@ -656,23 +660,23 @@
       "topik": "TIK - Solusi Rapat Daring saat Gangguan Teknis",
       "soal": "Anda ditugaskan menjadi moderator sekaligus operator tayangan materi dalam rapat koordinasi nasional secara daring. Lima menit sebelum pimpinan memulai paparan, koneksi internet utama di ruang rapat gedung tiba-tiba terputus. Langkah paling sigap yang Anda lakukan adalah...",
       "opsi": {
-        "A": "Segera mengalihkan koneksi perangkat ke jaringan cadangan (tethering seluler/jalur internet kedua) serta mengirimkan file salinan presentasi kepada rekan co-host di lokasi lain sebagai cadangan penayang materi",
-        "B": "Membatalkan rapat koordinasi nasional tersebut secara sepihak dan menutup ruang pertemuan daring",
-        "C": "Marah-marah kepada teknisi jaringan gedung sambil membiarkan ratusan peserta rapat daring menunggu tanpa kabar",
-        "D": "Menunggu koneksi internet gedung pulih sendiri tanpa melakukan upaya pengalihan jaringan apa pun",
-        "E": "Meminta pimpinan membacakan materi dari ingatan saja tanpa menampilkan data grafik yang dibutuhkan peserta"
+        "A": "Marah-marah kepada teknisi jaringan gedung sambil membiarkan ratusan peserta rapat daring menunggu tanpa kabar selama jam operasional kerja berlangsung sesuai pertimbangan pribadi pada kondisi tersebut",
+        "B": "Segera mengalihkan koneksi perangkat ke jaringan cadangan serta mengirimkan file salinan presentasi kepada rekan co-host di lokasi lain sebagai cadangan penayang materi",
+        "C": "Membatalkan rapat koordinasi nasional tersebut secara sepihak dan menutup ruang pertemuan daring",
+        "D": "Meminta pimpinan membacakan materi dari ingatan saja tanpa menampilkan data grafik yang dibutuhkan peserta sesuai pertimbangan pribadi pada kondisi tersebut selama jam operasional kerja berlangsung",
+        "E": "Menunggu koneksi internet gedung pulih sendiri tanpa melakukan upaya pengalihan jaringan apa pun"
       },
       "skor_opsi": {
-        "A": 5,
-        "B": 1,
-        "C": 1,
-        "D": 2,
+        "A": 1,
+        "B": 5,
+        "C": 2,
+        "D": 4,
         "E": 3
       },
-      "kunci": "A",
+      "kunci": "B",
       "inti_soal": "Kesigapan teknis (troubleshooting & redundansi) dalam penyelenggaraan agenda virtual.",
-      "trik_cepat": "Siapkan rencana cadangan teknis (koneksi backup + kirim file ke co-host) agar rapat tetap berjalan mulus (A = 5).",
-      "pembahasan": "Rincian Skor:\n• A (Poin 5): Tanggap darurat teknis, memanfaatkan redundansi koneksi dan kolaborasi co-host sehingga agenda berjalan tepat waktu.\n• E (Poin 3): Rapat tetap jalan namun kualitas penyampaian informasi berkurang.\n• D (Poin 2): Pasif menunggu.\n• B & C (Poin 1): Reaktif, emosional, dan menggagalkan agenda nasional."
+      "trik_cepat": "Trik 5 Ciri Poin 5 TKP: Pilih tindakan yang tuntas, proaktif, ramah/etis, dikomunikasikan jelas, dan tidak menimbulkan masalah baru. Siapkan rencana cadangan teknis (koneksi backup + kirim file ke co-host) agar rapat tetap berjalan mulus (A = 5).",
+      "pembahasan": "📌 Inti Pengukuran (TIK - Solusi Rapat Daring saat Gangguan Teknis): Kesigapan teknis (troubleshooting & redundansi) dalam penyelenggaraan agenda virtual.\n✅ Analisis Kunci Terbaik — Opsi B (Skor 5): Rincian Skor:\n📊 Bedah Peringkat Skor Seluruh Opsi (5 → 1):\n• Opsi B (Skor 5): \"Segera mengalihkan koneksi perangkat ke jaringan cadangan serta mengirim...\" — Paling tuntas, proaktif, solutif, dan menjaga integritas/etika ASN.\n• Opsi D (Skor 4): \"Meminta pimpinan membacakan materi dari ingatan saja tanpa menampilkan d...\" — Sudah berniat baik dan cukup kooperatif, namun langkah penyelesaiannya belum sekomprehensif opsi skor 5.\n• Opsi E (Skor 3): \"Menunggu koneksi internet gedung pulih sendiri tanpa melakukan upaya pen...\" — Cenderung pasif, normatif, atau menyelesaikan masalah secara setengah jalan.\n• Opsi C (Skor 2): \"Membatalkan rapat koordinasi nasional tersebut secara sepihak dan menutu...\" — Kurang empatik/kurang inisiatif sehingga berpotensi menghambat kualitas layanan atau kerja sama.\n• Opsi A (Skor 1): \"Marah-marah kepada teknisi jaringan gedung sambil membiarkan ratusan pes...\" — Menghindari tanggung jawab, emosional, atau bertentangan langsung dengan kode etik ASN."
     },
     {
       "no": 29,
@@ -680,7 +684,7 @@
       "topik": "TIK - Etika Bermedia Sosial bagi ASN",
       "soal": "Sebagai seorang ASN yang aktif membuat konten edukasi di media sosial pribadi di luar jam kerja, suatu hari Anda mengetahui adanya rencana kebijakan baru di kantor yang masih berupa draf rahasia dan belum disahkan pimpinan. Banyak warganet di kolom komentar menanyakan bocoran kebijakan tersebut. Sikap Anda adalah...",
       "opsi": {
-        "A": "Menjaga kerahasiaan informasi internal negara dengan tidak membocorkan draf tersebut di media sosial, serta mengarahkan warganet untuk memantau pengumuman resmi pada kanal instansi setelah kebijakan disahkan",
+        "A": "Menjaga kerahasiaan informasi internal negara dengan tidak membocorkan draf tersebut di media sosial",
         "B": "Membocorkan isi draf kebijakan tersebut secara eksklusif di akun pribadi Anda demi mendapatkan jumlah tayangan (views) dan pengikut yang banyak",
         "C": "Mengunggah foto halaman sampul draf rahasia tersebut sebagai teka-teki pemicu rasa penasaran pengikut",
         "D": "Memberikan bocoran isi draf hanya melalui pesan langsung (DM) kepada pengikut yang berjanji tidak menyebarkannya",
@@ -688,15 +692,15 @@
       },
       "skor_opsi": {
         "A": 5,
-        "B": 1,
-        "C": 2,
-        "D": 1,
+        "B": 3,
+        "C": 4,
+        "D": 2,
         "E": 1
       },
       "kunci": "A",
       "inti_soal": "Etika digital ASN dalam memisahkan konten edukasi publik dengan informasi rahasia jabatan.",
-      "trik_cepat": "ASN wajib menjaga rahasia jabatan/dokumen yang belum dipublikasikan resmi: tolak godaan viralitas (B/C/D) dan rujuk publik ke kanal resmi (A = 5).",
-      "pembahasan": "Rincian Skor:\n• A (Poin 5): Mematuhi kode etik ASN dan UU Keterbukaan Informasi Publik (menjaga informasi yang dikecualikan/masih draf) sekaligus tetap mengedukasi warganet secara santun.\n• C (Poin 2): Tetap tidak etis dan memicu spekulasi liar.\n• B, D, E (Poin 1): Pelanggaran disiplin berat membocorkan dokumen negara yang belum sah."
+      "trik_cepat": "Trik 5 Ciri Poin 5 TKP: Pilih tindakan yang tuntas, proaktif, ramah/etis, dikomunikasikan jelas, dan tidak menimbulkan masalah baru. ASN wajib menjaga rahasia jabatan/dokumen yang belum dipublikasikan resmi: tolak godaan viralitas (B/C/D) dan rujuk publik ke kanal resmi (A = 5).",
+      "pembahasan": "📌 Inti Pengukuran (TIK - Etika Bermedia Sosial bagi ASN): Etika digital ASN dalam memisahkan konten edukasi publik dengan informasi rahasia jabatan.\n✅ Analisis Kunci Terbaik — Opsi A (Skor 5): Rincian Skor:\n📊 Bedah Peringkat Skor Seluruh Opsi (5 → 1):\n• Opsi A (Skor 5): \"Menjaga kerahasiaan informasi internal negara dengan tidak membocorkan d...\" — Paling tuntas, proaktif, solutif, dan menjaga integritas/etika ASN.\n• Opsi C (Skor 4): \"Mengunggah foto halaman sampul draf rahasia tersebut sebagai teka-teki p...\" — Sudah berniat baik dan cukup kooperatif, namun langkah penyelesaiannya belum sekomprehensif opsi skor 5.\n• Opsi B (Skor 3): \"Membocorkan isi draf kebijakan tersebut secara eksklusif di akun pribadi...\" — Cenderung pasif, normatif, atau menyelesaikan masalah secara setengah jalan.\n• Opsi D (Skor 2): \"Memberikan bocoran isi draf hanya melalui pesan langsung (DM) kepada pen...\" — Kurang empatik/kurang inisiatif sehingga berpotensi menghambat kualitas layanan atau kerja sama.\n• Opsi E (Skor 1): \"Membuat konten spekulasi yang mengkritik draf internal kantor sebelum ke...\" — Menghindari tanggung jawab, emosional, atau bertentangan langsung dengan kode etik ASN."
     },
     {
       "no": 30,
@@ -704,23 +708,23 @@
       "topik": "TIK - Kolaborasi Dokumen Digital Real-Time",
       "soal": "Tim Anda yang tersebar di tiga kota sedang menyusun satu naskah kajian kebijakan yang sama. Sebelumnya, setiap anggota mengirimkan file dokumen lewat lampiran email masing-masing sehingga muncul belasan versi file (seperti `Revisi_Final_Banget_v4.docx`) yang membuat paragraf terbaru sering tertimpa versi lama. Solusi TIK yang Anda terapkan adalah...",
       "opsi": {
-        "A": "Memindahkan draf ke platform dokumen kolaboratif daring (cloud workspace) dengan fitur pelacakan perubahan (track changes/suggesting) dan riwayat versi terpusat sehingga seluruh tim mengedit pada satu tautan yang sama",
-        "B": "Meminta seluruh anggota tim mengirimkan revisi melalui pesan suara WhatsApp untuk Anda ketik ulang sendiri",
-        "C": "Melarang anggota di kota lain memberikan masukan agar file di komputer Anda tidak berubah-ubah",
-        "D": "Mencetak dokumen tersebut lalu mengirimkannya secara bergiliran antarkota melalui jasa ekspedisi",
-        "E": "Tetap menggunakan cara kirim lampiran email namun memarahi anggota yang salah memberi nama file"
+        "A": "Tetap menggunakan cara kirim lampiran email namun memarahi anggota yang salah memberi nama file",
+        "B": "Memindahkan draf ke platform dokumen kolaboratif daring dengan fitur pelacakan perubahan dan riwayat versi terpusat",
+        "C": "Mencetak dokumen tersebut lalu mengirimkannya secara bergiliran antarkota melalui jasa ekspedisi pada saat menghadapi situasi kerja tersebut",
+        "D": "Melarang anggota di kota lain memberikan masukan agar file di komputer Anda tidak berubah-ubah",
+        "E": "Meminta seluruh anggota tim mengirimkan revisi melalui pesan suara WhatsApp untuk Anda ketik ulang sendiri selama jam operasional kerja berlangsung"
       },
       "skor_opsi": {
-        "A": 5,
-        "B": 3,
+        "A": 3,
+        "B": 5,
         "C": 1,
-        "D": 1,
-        "E": 2
+        "D": 2,
+        "E": 4
       },
-      "kunci": "A",
+      "kunci": "B",
       "inti_soal": "Mengatasi masalah duplikasi versi dokumen dengan kolaborasi cloud real-time (single source of truth).",
-      "trik_cepat": "Masalah banyak versi file diselesaikan dengan kolaborasi satu dokumen terpusat di cloud + fitur suggesting/version history (A = 5).",
-      "pembahasan": "Rincian Skor:\n• A (Poin 5): Memanfaatkan teknologi kolaborasi cloud secara efektif untuk menciptakan satu sumber data tunggal (single source of truth) yang rapi dan terdokumentasi.\n• B (Poin 3): Mencegah duplikasi file namun membebani satu orang secara tidak efisien.\n• E (Poin 2): Tidak menyelesaikan akar masalah teknis.\n• C & D (Poin 1): Menghambat kolaborasi atau membuang waktu dan biaya."
+      "trik_cepat": "Trik 5 Ciri Poin 5 TKP: Pilih tindakan yang tuntas, proaktif, ramah/etis, dikomunikasikan jelas, dan tidak menimbulkan masalah baru. Masalah banyak versi file diselesaikan dengan kolaborasi satu dokumen terpusat di cloud + fitur suggesting/version history (A = 5).",
+      "pembahasan": "📌 Inti Pengukuran (TIK - Kolaborasi Dokumen Digital Real-Time): Mengatasi masalah duplikasi versi dokumen dengan kolaborasi cloud real-time (single source of truth).\n✅ Analisis Kunci Terbaik — Opsi B (Skor 5): Rincian Skor:\n📊 Bedah Peringkat Skor Seluruh Opsi (5 → 1):\n• Opsi B (Skor 5): \"Memindahkan draf ke platform dokumen kolaboratif daring dengan fitur pel...\" — Paling tuntas, proaktif, solutif, dan menjaga integritas/etika ASN.\n• Opsi E (Skor 4): \"Meminta seluruh anggota tim mengirimkan revisi melalui pesan suara Whats...\" — Sudah berniat baik dan cukup kooperatif, namun langkah penyelesaiannya belum sekomprehensif opsi skor 5.\n• Opsi A (Skor 3): \"Tetap menggunakan cara kirim lampiran email namun memarahi anggota yang ...\" — Cenderung pasif, normatif, atau menyelesaikan masalah secara setengah jalan.\n• Opsi D (Skor 2): \"Melarang anggota di kota lain memberikan masukan agar file di komputer A...\" — Kurang empatik/kurang inisiatif sehingga berpotensi menghambat kualitas layanan atau kerja sama.\n• Opsi C (Skor 1): \"Mencetak dokumen tersebut lalu mengirimkannya secara bergiliran antarkot...\" — Menghindari tanggung jawab, emosional, atau bertentangan langsung dengan kode etik ASN."
     },
     {
       "no": 31,
@@ -728,23 +732,23 @@
       "topik": "Profesionalisme - Manajemen Prioritas di Bawah Tekanan",
       "soal": "Pada pukul 14.00, Anda sedang menyelesaikan analisis laporan keuangan yang wajib diserahkan kepada Direktur pukul 16.00 hari ini. Tiba-tiba, Kepala Subbagian meminta Anda membuatkan paparan singkat untuk rapat besok pagi pukul 09.00, sementara di saat bersamaan seorang staf baru bertanya mengenai cara mengisi formulir cuti. Urutan tindakan paling profesional yang Anda lakukan adalah...",
       "opsi": {
-        "A": "Menuntaskan analisis laporan keuangan untuk Direktur (tenggat 16.00) sebagai prioritas utama, mengarahkan staf baru ke panduan/bagian SDM dalam 1 menit, lalu langsung menyusun paparan untuk rapat besok pagi setelah laporan Direktur terkirim",
-        "B": "Meninggalkan laporan Direktur untuk mengerjakan paparan Kepala Subbagian terlebih dahulu karena beliau atasan langsung di ruangan",
-        "C": "Menghabiskan waktu satu jam penuh untuk mengajari staf baru mengisi formulir cuti agar terlihat ramah",
-        "D": "Menolak tugas dari Kepala Subbagian dengan nada kesal karena merasa sedang sangat sibuk",
-        "E": "Panik dan mengerjakan ketiga hal tersebut secara bersamaan tanpa ada satu pun yang selesai dengan benar"
+        "A": "Menuntaskan analisis laporan keuangan untuk Direktur sebagai prioritas utama, mengarahkan staf baru ke panduan/bagian SDM dalam 1 menit",
+        "B": "Menghabiskan waktu satu jam penuh untuk mengajari staf baru mengisi formulir cuti agar terlihat ramah",
+        "C": "Meninggalkan laporan Direktur untuk mengerjakan paparan Kepala Subbagian terlebih dahulu karena beliau atasan langsung di ruangan sesuai pertimbangan pribadi pada kondisi tersebut",
+        "D": "Panik dan mengerjakan ketiga hal tersebut secara bersamaan tanpa ada satu pun yang selesai dengan benar di lingkungan unit kerja yang sedang berjalan",
+        "E": "Menolak tugas dari Kepala Subbagian dengan nada kesal karena merasa sedang sangat sibuk"
       },
       "skor_opsi": {
         "A": 5,
-        "B": 2,
-        "C": 1,
+        "B": 3,
+        "C": 4,
         "D": 1,
-        "E": 1
+        "E": 2
       },
       "kunci": "A",
       "inti_soal": "Menyusun skala prioritas kerja berdasarkan matriks Urgensi vs Kepentingan (Eisenhower Matrix).",
-      "trik_cepat": "Urutkan dari yang paling MENDESAK & PENTING (Deadline 16.00 hari ini) -> Delegasikan/arahkan cepat hal administratif (1 menit) -> Kerjakan tugas deadline besok pagi (A = 5).",
-      "pembahasan": "Rincian Skor:\n• A (Poin 5): Mengelola prioritas secara terukur berdasarkan tenggat waktu dan dampak strategis, tetap komunikatif kepada atasan dan rekan tanpa mengorbankan target kritis pukul 16.00.\n• B (Poin 2): Salah menentukan prioritas waktu sehingga laporan sore hari terancam gagal.\n• C, D, E (Poin 1): Manajemen waktu buruk, emosional, atau tidak fokus."
+      "trik_cepat": "Trik 5 Ciri Poin 5 TKP: Pilih tindakan yang tuntas, proaktif, ramah/etis, dikomunikasikan jelas, dan tidak menimbulkan masalah baru. Urutkan dari yang paling MENDESAK & PENTING (Deadline 16.00 hari ini) -> Delegasikan/arahkan cepat hal administratif (1 menit) -> Kerjakan tugas deadline besok pagi (A = 5).",
+      "pembahasan": "📌 Inti Pengukuran (Profesionalisme - Manajemen Prioritas di Bawah Tekanan): Menyusun skala prioritas kerja berdasarkan matriks Urgensi vs Kepentingan (Eisenhower Matrix).\n✅ Analisis Kunci Terbaik — Opsi A (Skor 5): Rincian Skor:\n📊 Bedah Peringkat Skor Seluruh Opsi (5 → 1):\n• Opsi A (Skor 5): \"Menuntaskan analisis laporan keuangan untuk Direktur sebagai prioritas u...\" — Paling tuntas, proaktif, solutif, dan menjaga integritas/etika ASN.\n• Opsi C (Skor 4): \"Meninggalkan laporan Direktur untuk mengerjakan paparan Kepala Subbagian...\" — Sudah berniat baik dan cukup kooperatif, namun langkah penyelesaiannya belum sekomprehensif opsi skor 5.\n• Opsi B (Skor 3): \"Menghabiskan waktu satu jam penuh untuk mengajari staf baru mengisi form...\" — Cenderung pasif, normatif, atau menyelesaikan masalah secara setengah jalan.\n• Opsi E (Skor 2): \"Menolak tugas dari Kepala Subbagian dengan nada kesal karena merasa seda...\" — Kurang empatik/kurang inisiatif sehingga berpotensi menghambat kualitas layanan atau kerja sama.\n• Opsi D (Skor 1): \"Panik dan mengerjakan ketiga hal tersebut secara bersamaan tanpa ada sat...\" — Menghindari tanggung jawab, emosional, atau bertentangan langsung dengan kode etik ASN."
     },
     {
       "no": 32,
@@ -752,23 +756,23 @@
       "topik": "Profesionalisme - Objektivitas & Pemisahan Masalah Pribadi",
       "soal": "Anda ditugaskan melakukan penilaian kinerja triwulanan terhadap tiga staf di tim Anda. Salah satu staf tersebut kemarin baru saja berselisih paham secara pribadi dengan Anda mengenai urusan iuran komite sekolah anak, namun di kantor ia memiliki capaian kinerja tertinggi dan selalu melampaui target. Sikap Anda saat memberikan nilai kinerja adalah...",
       "opsi": {
-        "A": "Memberikan penilaian kinerja secara murni, objektif, dan adil sesuai indikator capaian nyata di kantor tanpa mencampuradukkan urusan pribadi di luar kedinasan",
-        "B": "Mengurangi nilai kinerjanya sedikit sebagai pelajaran agar ia lebih menghormati Anda di luar kantor",
-        "C": "Menunda penyerahan nilai kinerja khusus staf tersebut sampai ia meminta maaf terlebih dahulu terkait urusan sekolah anak",
-        "D": "Memberikan nilai rata-rata yang sama persis kepada ketiga staf agar tidak perlu memeriksa data capaian mereka",
+        "A": "Mengurangi nilai kinerjanya sedikit sebagai pelajaran agar ia lebih menghormati Anda di luar kantor",
+        "B": "Memberikan penilaian kinerja secara murni, objektif, dan adil sesuai indikator capaian nyata di kantor tanpa mencampuradukkan urusan pribadi di luar kedinasan",
+        "C": "Menunda penyerahan nilai kinerja khusus staf tersebut sampai ia meminta maaf terlebih dahulu terkait urusan sekolah anak selama jam operasional kerja berlangsung",
+        "D": "Memberikan nilai rata-rata yang sama persis kepada ketiga staf agar tidak perlu memeriksa data capaian mereka dalam situasi pelayanan kerja saat itu juga selama jam operasional kerja berlangsung",
         "E": "Meminta staf tersebut pindah ke divisi lain meskipun kinerjanya sangat dibutuhkan oleh tim Anda"
       },
       "skor_opsi": {
-        "A": 5,
-        "B": 1,
+        "A": 2,
+        "B": 5,
         "C": 1,
-        "D": 2,
-        "E": 2
+        "D": 4,
+        "E": 3
       },
-      "kunci": "A",
+      "kunci": "B",
       "inti_soal": "Memisahkan urusan personal dengan penilaian kinerja profesional (objektivitas).",
-      "trik_cepat": "Profesionalisme = pisahkan 100% sentimen pribadi dari penilaian kerja berbasis data/indikator objektif (A = 5).",
-      "pembahasan": "Rincian Skor:\n• A (Poin 5): Sangat profesional, menjunjung objektivitas penilaian berbasis kinerja nyata (sistem merit).\n• D & E (Poin 2): Tidak adil bagi pegawai berprestasi atau merugikan performa tim.\n• B & C (Poin 1): Menyalahgunakan wewenang jabatan untuk balas dendam masalah pribadi."
+      "trik_cepat": "Trik 5 Ciri Poin 5 TKP: Pilih tindakan yang tuntas, proaktif, ramah/etis, dikomunikasikan jelas, dan tidak menimbulkan masalah baru. Profesionalisme = pisahkan 100% sentimen pribadi dari penilaian kerja berbasis data/indikator objektif (A = 5).",
+      "pembahasan": "📌 Inti Pengukuran (Profesionalisme - Objektivitas & Pemisahan Masalah Pribadi): Memisahkan urusan personal dengan penilaian kinerja profesional (objektivitas).\n✅ Analisis Kunci Terbaik — Opsi B (Skor 5): Rincian Skor:\n📊 Bedah Peringkat Skor Seluruh Opsi (5 → 1):\n• Opsi B (Skor 5): \"Memberikan penilaian kinerja secara murni, objektif, dan adil sesuai ind...\" — Paling tuntas, proaktif, solutif, dan menjaga integritas/etika ASN.\n• Opsi D (Skor 4): \"Memberikan nilai rata-rata yang sama persis kepada ketiga staf agar tida...\" — Sudah berniat baik dan cukup kooperatif, namun langkah penyelesaiannya belum sekomprehensif opsi skor 5.\n• Opsi E (Skor 3): \"Meminta staf tersebut pindah ke divisi lain meskipun kinerjanya sangat d...\" — Cenderung pasif, normatif, atau menyelesaikan masalah secara setengah jalan.\n• Opsi A (Skor 2): \"Mengurangi nilai kinerjanya sedikit sebagai pelajaran agar ia lebih meng...\" — Kurang empatik/kurang inisiatif sehingga berpotensi menghambat kualitas layanan atau kerja sama.\n• Opsi C (Skor 1): \"Menunda penyerahan nilai kinerja khusus staf tersebut sampai ia meminta ...\" — Menghindari tanggung jawab, emosional, atau bertentangan langsung dengan kode etik ASN."
     },
     {
       "no": 33,
@@ -776,23 +780,23 @@
       "topik": "Profesionalisme - Sikap Menghadapi Kritik & Evaluasi Kinerja",
       "soal": "Dalam rapat evaluasi draf naskah akademik yang Anda susun selama dua minggu, pimpinan dan tim pakar memberikan cukup banyak catatan koreksi terkait ketajaman data di bab analisis. Respons profesional yang Anda tunjukkan adalah...",
       "opsi": {
-        "A": "Menerima seluruh masukan secara terbuka, mencatat poin-poin perbaikan secara sistematis, dan segera memperkaya data analisis agar naskah akademik menjadi jauh lebih berkualitas",
-        "B": "Membela diri secara emosional bahwa waktu dua minggu terlalu singkat sehingga wajar jika data kurang tajam",
-        "C": "Merasa patah semangat dan meminta pimpinan menunjuk orang lain saja untuk melanjutkan revisi naskah tersebut",
-        "D": "Menerima masukan di dalam rapat namun saat kembali ke meja kerja hanya mengubah sampulnya saja tanpa memperbaiki isi bab analisis",
+        "A": "Membela diri secara emosional bahwa waktu dua minggu terlalu singkat sehingga wajar jika data kurang tajam",
+        "B": "Merasa patah semangat dan meminta pimpinan menunjuk orang lain saja untuk melanjutkan revisi naskah tersebut selama jam operasional kerja berlangsung",
+        "C": "Menerima masukan di dalam rapat namun saat kembali ke meja kerja hanya mengubah sampulnya saja tanpa memperbaiki isi bab analisis",
+        "D": "Menerima seluruh masukan secara terbuka, mencatat poin-poin perbaikan secara sistematis, dan segera memperkaya data analisis",
         "E": "Menyalahkan staf pengumpul data di depan forum rapat agar Anda tidak terlihat kurang teliti"
       },
       "skor_opsi": {
-        "A": 5,
-        "B": 2,
-        "C": 1,
-        "D": 1,
+        "A": 4,
+        "B": 3,
+        "C": 2,
+        "D": 5,
         "E": 1
       },
-      "kunci": "A",
+      "kunci": "D",
       "inti_soal": "Berpikir bertumbuh (growth mindset) dan kematangan profesional saat menerima kritik konstruktif.",
-      "trik_cepat": "Kritik atas hasil kerja bukan serangan pribadi: terima dengan lapang dada, catat poin evaluasi, dan segera perbaiki kualitas kerja (A = 5).",
-      "pembahasan": "Rincian Skor:\n• A (Poin 5): Menunjukkan kedewasaan profesional, orientasi pada kualitas hasil kerja, dan kemauan terus belajar.\n• B (Poin 2): Defensif dan mencari pembenaran.\n• C, D, E (Poin 1): Mudah menyerah, manipulatif, atau lempar tanggung jawab ke bawahan."
+      "trik_cepat": "Trik 5 Ciri Poin 5 TKP: Pilih tindakan yang tuntas, proaktif, ramah/etis, dikomunikasikan jelas, dan tidak menimbulkan masalah baru. Kritik atas hasil kerja bukan serangan pribadi: terima dengan lapang dada, catat poin evaluasi, dan segera perbaiki kualitas kerja (A = 5).",
+      "pembahasan": "📌 Inti Pengukuran (Profesionalisme - Sikap Menghadapi Kritik & Evaluasi Kinerja): Berpikir bertumbuh (growth mindset) dan kematangan profesional saat menerima kritik konstruktif.\n✅ Analisis Kunci Terbaik — Opsi D (Skor 5): Rincian Skor:\n📊 Bedah Peringkat Skor Seluruh Opsi (5 → 1):\n• Opsi D (Skor 5): \"Menerima seluruh masukan secara terbuka, mencatat poin-poin perbaikan se...\" — Paling tuntas, proaktif, solutif, dan menjaga integritas/etika ASN.\n• Opsi A (Skor 4): \"Membela diri secara emosional bahwa waktu dua minggu terlalu singkat seh...\" — Sudah berniat baik dan cukup kooperatif, namun langkah penyelesaiannya belum sekomprehensif opsi skor 5.\n• Opsi B (Skor 3): \"Merasa patah semangat dan meminta pimpinan menunjuk orang lain saja untu...\" — Cenderung pasif, normatif, atau menyelesaikan masalah secara setengah jalan.\n• Opsi C (Skor 2): \"Menerima masukan di dalam rapat namun saat kembali ke meja kerja hanya m...\" — Kurang empatik/kurang inisiatif sehingga berpotensi menghambat kualitas layanan atau kerja sama.\n• Opsi E (Skor 1): \"Menyalahkan staf pengumpul data di depan forum rapat agar Anda tidak ter...\" — Menghindari tanggung jawab, emosional, atau bertentangan langsung dengan kode etik ASN."
     },
     {
       "no": 34,
@@ -800,23 +804,23 @@
       "topik": "Profesionalisme - Komitmen Tugas vs Kepentingan Pribadi Non-Darurat",
       "soal": "Anda sudah membeli tiket nonton pertandingan olahraga bersama teman-teman untuk hari Sabtu sore. Namun pada Jumat siang, pimpinan menugaskan Anda mewakili unit kerja dalam rapat koordinasi darurat lintas kementerian pada Sabtu sore tersebut karena terjadi perubahan jadwal nasional mendadak, dan hanya Anda yang memegang data teknis program tersebut. Keputusan Anda adalah...",
       "opsi": {
-        "A": "Mengutamakan pelaksanaan tugas kedinasan dengan menghadiri rapat koordinasi darurat tersebut secara optimal, serta memberi pengertian kepada teman-teman mengenai tugas mendadak ini",
-        "B": "Mengaku sedang sakit mendadak pada Sabtu pagi agar tetap bisa pergi menonton pertandingan olahraga",
-        "C": "Hadir di rapat koordinasi hanya lima belas menit pertama lalu pergi meninggalkan rapat tanpa menyerahkan penjelasan data",
-        "D": "Menyerahkan file data mentah kepada petugas kebersihan kantor untuk mewakili Anda di rapat lintas kementerian",
+        "A": "Mengaku sedang sakit mendadak pada Sabtu pagi agar tetap bisa pergi menonton pertandingan olahraga",
+        "B": "Hadir di rapat koordinasi hanya lima belas menit pertama lalu pergi meninggalkan rapat tanpa menyerahkan penjelasan data",
+        "C": "Menyerahkan file data mentah kepada petugas kebersihan kantor untuk mewakili Anda di rapat lintas kementerian di lingkungan unit kerja yang sedang berjalan",
+        "D": "Mengutamakan pelaksanaan tugas kedinasan dengan menghadiri rapat koordinasi darurat tersebut secara optimal",
         "E": "Mematikan telepon genggam sejak Jumat sore agar pimpinan tidak bisa mengirimkan surat tugas resmi"
       },
       "skor_opsi": {
-        "A": 5,
-        "B": 1,
+        "A": 3,
+        "B": 4,
         "C": 2,
-        "D": 1,
+        "D": 5,
         "E": 1
       },
-      "kunci": "A",
+      "kunci": "D",
       "inti_soal": "Mendahulukan tugas negara yang bersifat krusial/mendesak di atas agenda hiburan pribadi.",
-      "trik_cepat": "Jika berbenturan antara 'tugas kedinasan darurat yang krusial' vs 'agenda hiburan/rekreasi pribadi', ASN profesional selalu memprioritaskan tugas kedinasan (A = 5).",
-      "pembahasan": "Rincian Skor:\n• A (Poin 5): Menunjukkan dedikasi, tanggung jawab jabatan, dan komitmen profesional yang tinggi pada tugas strategis organisasi.\n• C (Poin 2): Hadir formalitas namun menelantarkan substansi tugas.\n• B, D, E (Poin 1): Berbohong, tidak bertanggung jawab, dan menghindar dari kewajiban dinas."
+      "trik_cepat": "Trik 5 Ciri Poin 5 TKP: Pilih tindakan yang tuntas, proaktif, ramah/etis, dikomunikasikan jelas, dan tidak menimbulkan masalah baru. Jika berbenturan antara 'tugas kedinasan darurat yang krusial' vs 'agenda hiburan/rekreasi pribadi', ASN profesional selalu memprioritaskan tugas kedinasan (A = 5).",
+      "pembahasan": "📌 Inti Pengukuran (Profesionalisme - Komitmen Tugas vs Kepentingan Pribadi Non-Darurat): Mendahulukan tugas negara yang bersifat krusial/mendesak di atas agenda hiburan pribadi.\n✅ Analisis Kunci Terbaik — Opsi D (Skor 5): Rincian Skor:\n📊 Bedah Peringkat Skor Seluruh Opsi (5 → 1):\n• Opsi D (Skor 5): \"Mengutamakan pelaksanaan tugas kedinasan dengan menghadiri rapat koordin...\" — Paling tuntas, proaktif, solutif, dan menjaga integritas/etika ASN.\n• Opsi B (Skor 4): \"Hadir di rapat koordinasi hanya lima belas menit pertama lalu pergi meni...\" — Sudah berniat baik dan cukup kooperatif, namun langkah penyelesaiannya belum sekomprehensif opsi skor 5.\n• Opsi A (Skor 3): \"Mengaku sedang sakit mendadak pada Sabtu pagi agar tetap bisa pergi meno...\" — Cenderung pasif, normatif, atau menyelesaikan masalah secara setengah jalan.\n• Opsi C (Skor 2): \"Menyerahkan file data mentah kepada petugas kebersihan kantor untuk mewa...\" — Kurang empatik/kurang inisiatif sehingga berpotensi menghambat kualitas layanan atau kerja sama.\n• Opsi E (Skor 1): \"Mematikan telepon genggam sejak Jumat sore agar pimpinan tidak bisa meng...\" — Menghindari tanggung jawab, emosional, atau bertentangan langsung dengan kode etik ASN."
     },
     {
       "no": 35,
@@ -824,23 +828,23 @@
       "topik": "Profesionalisme - Pengembangan Kompetensi Berkelanjutan",
       "soal": "Kementerian tempat Anda bekerja baru saja memperluas fungsi direktorat Anda untuk menangani regulasi perdagangan karbon yang merupakan topik baru dan belum pernah Anda pelajari saat kuliah dulu. Sikap Anda menghadapi perubahan ruang lingkup tugas tersebut adalah...",
       "opsi": {
-        "A": "Secara proaktif mempelajari regulasi terkait, mengikuti webinar/kursus daring lembaga pelatihan resmi, serta berdiskusi dengan pakar di kantor agar segera menguasai bidang baru tersebut",
-        "B": "Meminta dipindahkan ke bagian arsip surat-menyurat biasa karena enggan mempelajari materi teknis yang baru",
+        "A": "Menyalin bulat-bulat artikel dari blog tidak resmi di internet untuk dijadikan bahan kebijakan kantor",
+        "B": "Menyerahkan seluruh tugas terkait perdagangan karbon kepada rekan kerja lain yang kebetulan lulusan teknik lingkungan",
         "C": "Menunggu sampai kantor mengirimkan Anda ke pelatihan luar negeri baru bersedia membaca dokumen regulasinya",
-        "D": "Menyerahkan seluruh tugas terkait perdagangan karbon kepada rekan kerja lain yang kebetulan lulusan teknik lingkungan",
-        "E": "Menyalin bulat-bulat artikel dari blog tidak resmi di internet untuk dijadikan bahan kebijakan kantor"
+        "D": "Meminta dipindahkan ke bagian arsip surat-menyurat biasa karena enggan mempelajari materi teknis yang baru",
+        "E": "Secara proaktif mempelajari regulasi terkait, mengikuti webinar/kursus daring lembaga pelatihan resmi"
       },
       "skor_opsi": {
-        "A": 5,
-        "B": 1,
-        "C": 2,
-        "D": 3,
-        "E": 1
+        "A": 1,
+        "B": 4,
+        "C": 3,
+        "D": 2,
+        "E": 5
       },
-      "kunci": "A",
+      "kunci": "E",
       "inti_soal": "Inisiatif belajar mandiri (continuous learning) saat menghadapi tuntutan kompetensi baru di jabatan.",
-      "trik_cepat": "ASN profesional tidak menolak tantangan baru: segera belajar mandiri (regulasi, pelatihan daring, diskusi pakar) untuk meningkatkan kompetensi (A = 5).",
-      "pembahasan": "Rincian Skor:\n• A (Poin 5): Memiliki semangat belajar berkelanjutan (agile learner) dan proaktif menutup gap kompetensi.\n• D (Poin 3): Mengandalkan rekan lain tanpa meningkatkan kapasitas diri.\n• C (Poin 2): Pasif dan menuntut syarat berlebihan untuk belajar.\n• B & E (Poin 1): Menghindari perkembangan tugas atau bekerja secara serampangan."
+      "trik_cepat": "Trik 5 Ciri Poin 5 TKP: Pilih tindakan yang tuntas, proaktif, ramah/etis, dikomunikasikan jelas, dan tidak menimbulkan masalah baru. ASN profesional tidak menolak tantangan baru: segera belajar mandiri (regulasi, pelatihan daring, diskusi pakar) untuk meningkatkan kompetensi (A = 5).",
+      "pembahasan": "📌 Inti Pengukuran (Profesionalisme - Pengembangan Kompetensi Berkelanjutan): Inisiatif belajar mandiri (continuous learning) saat menghadapi tuntutan kompetensi baru di jabatan.\n✅ Analisis Kunci Terbaik — Opsi E (Skor 5): Rincian Skor:\n📊 Bedah Peringkat Skor Seluruh Opsi (5 → 1):\n• Opsi E (Skor 5): \"Secara proaktif mempelajari regulasi terkait, mengikuti webinar/kursus d...\" — Paling tuntas, proaktif, solutif, dan menjaga integritas/etika ASN.\n• Opsi B (Skor 4): \"Menyerahkan seluruh tugas terkait perdagangan karbon kepada rekan kerja ...\" — Sudah berniat baik dan cukup kooperatif, namun langkah penyelesaiannya belum sekomprehensif opsi skor 5.\n• Opsi C (Skor 3): \"Menunggu sampai kantor mengirimkan Anda ke pelatihan luar negeri baru be...\" — Cenderung pasif, normatif, atau menyelesaikan masalah secara setengah jalan.\n• Opsi D (Skor 2): \"Meminta dipindahkan ke bagian arsip surat-menyurat biasa karena enggan m...\" — Kurang empatik/kurang inisiatif sehingga berpotensi menghambat kualitas layanan atau kerja sama.\n• Opsi A (Skor 1): \"Menyalin bulat-bulat artikel dari blog tidak resmi di internet untuk dij...\" — Menghindari tanggung jawab, emosional, atau bertentangan langsung dengan kode etik ASN."
     },
     {
       "no": 36,
@@ -848,23 +852,23 @@
       "topik": "Profesionalisme - Ketelitian & Kepatuhan SOP di Bawah Tekanan",
       "soal": "Sebagai verifikator pencairan dana bantuan pendidikan, Anda diminta oleh salah satu koordinator lapangan untuk segera meloloskan 50 berkas penerima dalam waktu 10 menit tanpa memeriksa kelengkapan lampiran satu per satu karena acara simbolis penyerahan akan segera dimulai. Sikap profesional Anda adalah...",
       "opsi": {
-        "A": "Tetap menjalankan prosedur verifikasi sesuai SOP secara cepat dan cermat (dibantu rekan verifikator lain jika perlu) serta menegaskan bahwa hanya berkas yang valid yang dapat dicairkan demi akuntabilitas hukum",
-        "B": "Langsung menandatangani persetujuan seluruh 50 berkas tanpa dibuka sama sekali agar acara simbolis berjalan meriah",
-        "C": "Menolak memeriksa satu pun berkas hari itu dan meninggalkan ruangan karena merasa ditekan",
-        "D": "Meloloskan semua berkas terlebih dahulu dengan syarat koordinator lapangan berjanji secara lisan akan melengkapi syaratnya bulan depan",
-        "E": "Memilih 5 berkas secara acak untuk diperiksa dan menganggap 45 berkas lainnya sudah pasti benar"
+        "A": "Memilih 5 berkas secara acak untuk diperiksa dan menganggap 45 berkas lainnya sudah pasti benar",
+        "B": "Meloloskan semua berkas terlebih dahulu dengan syarat koordinator lapangan berjanji secara lisan akan melengkapi syaratnya bulan depan selama jam operasional kerja berlangsung",
+        "C": "Tetap menjalankan prosedur verifikasi sesuai SOP secara cepat dan cermat serta menegaskan bahwa hanya berkas yang valid yang dapat dicairkan demi akuntabilitas hukum",
+        "D": "Menolak memeriksa satu pun berkas hari itu dan meninggalkan ruangan karena merasa ditekan",
+        "E": "Langsung menandatangani persetujuan seluruh 50 berkas tanpa dibuka sama sekali agar acara simbolis berjalan meriah di lingkungan unit kerja yang sedang berjalan selama jam operasional kerja berlangsung"
       },
       "skor_opsi": {
-        "A": 5,
+        "A": 3,
         "B": 1,
-        "C": 2,
-        "D": 1,
+        "C": 5,
+        "D": 4,
         "E": 2
       },
-      "kunci": "A",
+      "kunci": "C",
       "inti_soal": "Mempertahankan standar akuntabilitas dan kepatuhan SOP meskipun didesak untuk mengambil jalan pintas.",
-      "trik_cepat": "Jangan pernah mengorbankan SOP verifikasi keuangan negara demi acara seremonial: tetap verifikasi cepat & akurat sesuai aturan (A = 5).",
-      "pembahasan": "Rincian Skor:\n• A (Poin 5): Tegas menjaga akuntabilitas keuangan negara dan SOP, namun tetap solutif mempercepat proses dengan pengerahan tim verifikator.\n• C & E (Poin 2): Menghentikan layanan total atau memeriksa secara serampangan.\n• B & D (Poin 1): Meloloskan pencairan dana tanpa verifikasi sah yang berpotensi menjadi temuan kerugian negara."
+      "trik_cepat": "Trik 5 Ciri Poin 5 TKP: Pilih tindakan yang tuntas, proaktif, ramah/etis, dikomunikasikan jelas, dan tidak menimbulkan masalah baru. Jangan pernah mengorbankan SOP verifikasi keuangan negara demi acara seremonial: tetap verifikasi cepat & akurat sesuai aturan (A = 5).",
+      "pembahasan": "📌 Inti Pengukuran (Profesionalisme - Ketelitian & Kepatuhan SOP di Bawah Tekanan): Mempertahankan standar akuntabilitas dan kepatuhan SOP meskipun didesak untuk mengambil jalan pintas.\n✅ Analisis Kunci Terbaik — Opsi C (Skor 5): Rincian Skor:\n📊 Bedah Peringkat Skor Seluruh Opsi (5 → 1):\n• Opsi C (Skor 5): \"Tetap menjalankan prosedur verifikasi sesuai SOP secara cepat dan cermat...\" — Paling tuntas, proaktif, solutif, dan menjaga integritas/etika ASN.\n• Opsi D (Skor 4): \"Menolak memeriksa satu pun berkas hari itu dan meninggalkan ruangan kare...\" — Sudah berniat baik dan cukup kooperatif, namun langkah penyelesaiannya belum sekomprehensif opsi skor 5.\n• Opsi A (Skor 3): \"Memilih 5 berkas secara acak untuk diperiksa dan menganggap 45 berkas la...\" — Cenderung pasif, normatif, atau menyelesaikan masalah secara setengah jalan.\n• Opsi E (Skor 2): \"Langsung menandatangani persetujuan seluruh 50 berkas tanpa dibuka sama ...\" — Kurang empatik/kurang inisiatif sehingga berpotensi menghambat kualitas layanan atau kerja sama.\n• Opsi B (Skor 1): \"Meloloskan semua berkas terlebih dahulu dengan syarat koordinator lapang...\" — Menghindari tanggung jawab, emosional, atau bertentangan langsung dengan kode etik ASN."
     },
     {
       "no": 37,
@@ -872,23 +876,23 @@
       "topik": "Profesionalisme - Produktivitas Saat Bekerja Jarak Jauh (WFA/WFH)",
       "soal": "Instansi Anda menerapkan kebijakan kerja fleksibel (1 hari Work From Anywhere / WFH dalam seminggu) bagi pegawai yang tugasnya berbasis dokumen digital. Ketika menjalani jadwal kerja dari rumah, sikap yang mencerminkan profesionalisme tinggi adalah...",
       "opsi": {
-        "A": "Tetap siaga pada jam kerja resmi, merespons koordinasi tim dengan cepat, serta menyelesaikan seluruh target output harian tepat waktu sesuai rencana kerja",
-        "B": "Menganggap jadwal WFH sebagai hari libur tambahan untuk bepergian seharian tanpa membuka laptop kantor",
-        "C": "Hanya melakukan presensi pagi dan sore di aplikasi lalu tidur sepanjang jam kerja berlangsung",
-        "D": "Mengerjakan tugas kantor seadanya di tengah malam setelah seharian mengurus pekerjaan sampingan",
-        "E": "Meminta rekan kerja yang sedang masuk di kantor (WFO) untuk mengerjakan seluruh tugas harian Anda"
+        "A": "Menganggap jadwal WFH sebagai hari libur tambahan untuk bepergian seharian tanpa membuka laptop kantor",
+        "B": "Hanya melakukan presensi pagi dan sore di aplikasi lalu tidur sepanjang jam kerja berlangsung",
+        "C": "Mengerjakan tugas kantor seadanya di tengah malam setelah seharian mengurus pekerjaan sampingan",
+        "D": "Meminta rekan kerja yang sedang masuk di kantor (WFO) untuk mengerjakan seluruh tugas harian Anda",
+        "E": "Tetap siaga pada jam kerja resmi, merespons koordinasi tim dengan cepat"
       },
       "skor_opsi": {
-        "A": 5,
-        "B": 1,
-        "C": 1,
-        "D": 2,
-        "E": 1
+        "A": 3,
+        "B": 2,
+        "C": 4,
+        "D": 1,
+        "E": 5
       },
-      "kunci": "A",
+      "kunci": "E",
       "inti_soal": "Menjaga kedisiplinan, responsivitas komunikasi, dan capaian kinerja saat bekerja tanpa pengawasan tatap muka langsung.",
-      "trik_cepat": "Profesionalisme saat WFH/WFA = tetap responsif di jam kerja + tuntaskan target output harian dengan kualitas setara WFO (A = 5).",
-      "pembahasan": "Rincian Skor:\n• A (Poin 5): Menjaga integritas dan produktivitas kerja secara mandiri meskipun bekerja dari jarak jauh.\n• D (Poin 2): Mengabaikan jam koordinasi kerja resmi.\n• B, C, E (Poin 1): Menyalahgunakan kebijakan fleksibilitas kerja dan melanggar disiplin ASN."
+      "trik_cepat": "Trik 5 Ciri Poin 5 TKP: Pilih tindakan yang tuntas, proaktif, ramah/etis, dikomunikasikan jelas, dan tidak menimbulkan masalah baru. Profesionalisme saat WFH/WFA = tetap responsif di jam kerja + tuntaskan target output harian dengan kualitas setara WFO (A = 5).",
+      "pembahasan": "📌 Inti Pengukuran (Profesionalisme - Produktivitas Saat Bekerja Jarak Jauh (WFA/WFH)): Menjaga kedisiplinan, responsivitas komunikasi, dan capaian kinerja saat bekerja tanpa pengawasan tatap muka langsung.\n✅ Analisis Kunci Terbaik — Opsi E (Skor 5): Rincian Skor:\n📊 Bedah Peringkat Skor Seluruh Opsi (5 → 1):\n• Opsi E (Skor 5): \"Tetap siaga pada jam kerja resmi, merespons koordinasi tim dengan cepat\" — Paling tuntas, proaktif, solutif, dan menjaga integritas/etika ASN.\n• Opsi C (Skor 4): \"Mengerjakan tugas kantor seadanya di tengah malam setelah seharian mengu...\" — Sudah berniat baik dan cukup kooperatif, namun langkah penyelesaiannya belum sekomprehensif opsi skor 5.\n• Opsi A (Skor 3): \"Menganggap jadwal WFH sebagai hari libur tambahan untuk bepergian sehari...\" — Cenderung pasif, normatif, atau menyelesaikan masalah secara setengah jalan.\n• Opsi B (Skor 2): \"Hanya melakukan presensi pagi dan sore di aplikasi lalu tidur sepanjang ...\" — Kurang empatik/kurang inisiatif sehingga berpotensi menghambat kualitas layanan atau kerja sama.\n• Opsi D (Skor 1): \"Meminta rekan kerja yang sedang masuk di kantor (WFO) untuk mengerjakan ...\" — Menghindari tanggung jawab, emosional, atau bertentangan langsung dengan kode etik ASN."
     },
     {
       "no": 38,
@@ -896,23 +900,23 @@
       "topik": "Profesionalisme - Keberanian Mengakui Kesalahan & Solusi Mitigasi",
       "soal": "Dalam penyusunan draf paparan kebijakan yang akan dipresentasikan pimpinan satu jam lagi, Anda baru menyadari bahwa Anda keliru memasukkan tabel data triwulan I padahal seharusnya data triwulan III. Langkah profesional yang segera Anda ambil adalah...",
       "opsi": {
-        "A": "Segera memperbarui tabel pada salinan presentasi dengan data triwulan III yang valid, lalu melapor secara jujur kepada pimpinan sebelum rapat dimulai sambil menyerahkan file yang sudah diperbaiki",
-        "B": "Diam saja dan berharap pimpinan maupun peserta rapat tidak memperhatikan judul periode pada tabel tersebut",
+        "A": "Segera memperbarui tabel pada salinan presentasi dengan data triwulan III yang valid",
+        "B": "Menghapus halaman tabel tersebut secara diam-diam sehingga pimpinan kehilangan data pendukung saat presentasi",
         "C": "Mengubah judul tabel menjadi 'Triwulan III' tanpa mengubah angka-angka di dalamnya agar terlihat sesuai",
-        "D": "Menyalahkan staf magang yang kemarin membantu memformat warna tabel di hadapan pimpinan",
-        "E": "Menghapus halaman tabel tersebut secara diam-diam sehingga pimpinan kehilangan data pendukung saat presentasi"
+        "D": "Diam saja dan berharap pimpinan maupun peserta rapat tidak memperhatikan judul periode pada tabel tersebut",
+        "E": "Menyalahkan staf magang yang kemarin membantu memformat warna tabel di hadapan pimpinan"
       },
       "skor_opsi": {
         "A": 5,
-        "B": 2,
-        "C": 1,
-        "D": 1,
-        "E": 2
+        "B": 3,
+        "C": 2,
+        "D": 4,
+        "E": 1
       },
       "kunci": "A",
       "inti_soal": "Kombinasi integritas dan profesionalisme: akui kekeliruan sejak dini sambil langsung membawa solusi perbaikan.",
-      "trik_cepat": "Saat sadar ada kesalahan teknis sebelum rapat: (1) Langsung siapkan file perbaikannya, (2) Lapor jujur ke pimpinan sebelum presentasi dimulai (A = 5).",
-      "pembahasan": "Rincian Skor:\n• A (Poin 5): Jujur, sigap memperbaiki kesalahan sebelum berdampak pada keputusan rapat, dan bertanggung jawab penuh.\n• B & E (Poin 2): Pasif menyembunyikan masalah atau menghilangkan data penting tanpa izin.\n• C & D (Poin 1): Memanipulasi data (bohong publik) atau mengambinghitamkan orang lain."
+      "trik_cepat": "Trik 5 Ciri Poin 5 TKP: Pilih tindakan yang tuntas, proaktif, ramah/etis, dikomunikasikan jelas, dan tidak menimbulkan masalah baru. Saat sadar ada kesalahan teknis sebelum rapat: (1) Langsung siapkan file perbaikannya, (2) Lapor jujur ke pimpinan sebelum presentasi dimulai (A = 5).",
+      "pembahasan": "📌 Inti Pengukuran (Profesionalisme - Keberanian Mengakui Kesalahan & Solusi Mitigasi): Kombinasi integritas dan profesionalisme: akui kekeliruan sejak dini sambil langsung membawa solusi perbaikan.\n✅ Analisis Kunci Terbaik — Opsi A (Skor 5): Rincian Skor:\n📊 Bedah Peringkat Skor Seluruh Opsi (5 → 1):\n• Opsi A (Skor 5): \"Segera memperbarui tabel pada salinan presentasi dengan data triwulan II...\" — Paling tuntas, proaktif, solutif, dan menjaga integritas/etika ASN.\n• Opsi D (Skor 4): \"Diam saja dan berharap pimpinan maupun peserta rapat tidak memperhatikan...\" — Sudah berniat baik dan cukup kooperatif, namun langkah penyelesaiannya belum sekomprehensif opsi skor 5.\n• Opsi B (Skor 3): \"Menghapus halaman tabel tersebut secara diam-diam sehingga pimpinan kehi...\" — Cenderung pasif, normatif, atau menyelesaikan masalah secara setengah jalan.\n• Opsi C (Skor 2): \"Mengubah judul tabel menjadi 'Triwulan III' tanpa mengubah angka-angka d...\" — Kurang empatik/kurang inisiatif sehingga berpotensi menghambat kualitas layanan atau kerja sama.\n• Opsi E (Skor 1): \"Menyalahkan staf magang yang kemarin membantu memformat warna tabel di h...\" — Menghindari tanggung jawab, emosional, atau bertentangan langsung dengan kode etik ASN."
     },
     {
       "no": 39,
@@ -920,23 +924,23 @@
       "topik": "Anti Radikalisme - Penanganan Konten Ekstremisme di Grup Kantor",
       "soal": "Di dalam grup percakapan lintas pegawai di kantor Anda, seorang rekan kerja mengunggah tautan artikel dan video dari situs tidak resmi yang memprovokasi kebencian terhadap kelompok agama tertentu serta menyerukan penggantian ideologi Pancasila karena dianggap buatan manusia. Sikap Anda yang paling tepat adalah...",
       "opsi": {
-        "A": "Menegur secara persuasif melalui pesan pribadi bahwa konten tersebut bertentangan dengan kode etik dan sumpah setia ASN pada Pancasila, meminta unggahan dihapus, serta melaporkan kepada atasan/tim pembinaan kepegawaian jika yang bersangkutan tetap menyebarkannya",
-        "B": "Ikut membagikan ulang video tersebut ke grup keluarga di rumah karena merasa isinya sedang ramai dibicarakan",
-        "C": "Langsung memaki rekan tersebut dengan kata-kata kasar di dalam grup kantor hingga memicu pertengkaran terbuka",
-        "D": "Mendiamkan saja unggahan tersebut karena merasa urusan keyakinan ideologi adalah hak bebas masing-masing pegawai",
-        "E": "Keluar dari grup percakapan kantor secara diam-diam agar tidak perlu membaca pesan-pesan di grup lagi"
+        "A": "Mendiamkan saja unggahan tersebut karena merasa urusan keyakinan ideologi adalah hak bebas masing-masing pegawai sesuai pertimbangan pribadi pada kondisi tersebut",
+        "B": "Keluar dari grup percakapan kantor secara diam-diam agar tidak perlu membaca pesan-pesan di grup lagi",
+        "C": "Ikut membagikan ulang video tersebut ke grup keluarga di rumah karena merasa isinya sedang ramai dibicarakan",
+        "D": "Langsung memaki rekan tersebut dengan kata-kata kasar di dalam grup kantor hingga memicu pertengkaran terbuka di lingkungan unit kerja yang sedang berjalan",
+        "E": "Menegur secara persuasif melalui pesan pribadi bahwa konten tersebut bertentangan dengan kode etik dan sumpah setia ASN pada Pancasila, meminta unggahan dihapus"
       },
       "skor_opsi": {
-        "A": 5,
-        "B": 1,
-        "C": 2,
-        "D": 2,
-        "E": 3
+        "A": 2,
+        "B": 4,
+        "C": 1,
+        "D": 3,
+        "E": 5
       },
-      "kunci": "A",
+      "kunci": "E",
       "inti_soal": "Prosedur ASN dalam merespons indikasi penyebaran paham radikal/anti-Pancasila oleh rekan kerja.",
-      "trik_cepat": "Rumus TKP Anti Radikalisme di kantor: Ingatkan secara santun/persuasif + Minta hentikan penyebaran + Eskalasi ke atasan/kanal resmi pembinaan ASN jika berlanjut (A = 5). Jangan diam/permisif (D) dan jangan main hakim sendiri dengan kasar (C).",
-      "pembahasan": "Rincian Skor:\n• A (Poin 5): Tegas membela ideologi Pancasila dan kode etik ASN melalui langkah bertahap yang terukur (persuasif lalu struktural/prosedural).\n• E (Poin 3): Menghindari paparan konten namun membiarkan ruang kantor disusupi paham radikal.\n• C & D (Poin 2): Reaktif secara tidak beradab atau permisif membiarkan pelanggaran sumpah ASN.\n• B (Poin 1): Turut menyebarkan paham radikal."
+      "trik_cepat": "Trik 5 Ciri Poin 5 TKP: Pilih tindakan yang tuntas, proaktif, ramah/etis, dikomunikasikan jelas, dan tidak menimbulkan masalah baru. Rumus TKP Anti Radikalisme di kantor: Ingatkan secara santun/persuasif + Minta hentikan penyebaran + Eskalasi ke atasan/kanal resmi pembinaan ASN jika berlanjut (A = 5). Jangan diam/permisif (D) dan jangan main hakim sendiri dengan kasar (C).",
+      "pembahasan": "📌 Inti Pengukuran (Anti Radikalisme - Penanganan Konten Ekstremisme di Grup Kantor): Prosedur ASN dalam merespons indikasi penyebaran paham radikal/anti-Pancasila oleh rekan kerja.\n✅ Analisis Kunci Terbaik — Opsi E (Skor 5): Rincian Skor:\n📊 Bedah Peringkat Skor Seluruh Opsi (5 → 1):\n• Opsi E (Skor 5): \"Menegur secara persuasif melalui pesan pribadi bahwa konten tersebut ber...\" — Paling tuntas, proaktif, solutif, dan menjaga integritas/etika ASN.\n• Opsi B (Skor 4): \"Keluar dari grup percakapan kantor secara diam-diam agar tidak perlu mem...\" — Sudah berniat baik dan cukup kooperatif, namun langkah penyelesaiannya belum sekomprehensif opsi skor 5.\n• Opsi D (Skor 3): \"Langsung memaki rekan tersebut dengan kata-kata kasar di dalam grup kant...\" — Cenderung pasif, normatif, atau menyelesaikan masalah secara setengah jalan.\n• Opsi A (Skor 2): \"Mendiamkan saja unggahan tersebut karena merasa urusan keyakinan ideolog...\" — Kurang empatik/kurang inisiatif sehingga berpotensi menghambat kualitas layanan atau kerja sama.\n• Opsi C (Skor 1): \"Ikut membagikan ulang video tersebut ke grup keluarga di rumah karena me...\" — Menghindari tanggung jawab, emosional, atau bertentangan langsung dengan kode etik ASN."
     },
     {
       "no": 40,
@@ -944,23 +948,23 @@
       "topik": "Anti Radikalisme - Seleksi Narasumber Kegiatan Instansi",
       "soal": "Anda ditunjuk sebagai ketua panitia acara pembinaan rohani dan mental pegawai di kantor. Salah satu anggota panitia mengusulkan nama seorang penceramah populer di media sosial, namun setelah Anda telusuri rekam jejak digitalnya, penceramah tersebut beberapa kali kedapatan melontarkan ceramah yang mengafirkan kelompok lain dan menolak hormat pada bendera Merah Putih. Keputusan Anda adalah...",
       "opsi": {
-        "A": "Menolak usulan nama tersebut dengan memaparkan bukti rekam jejak digitalnya kepada panitia dan pimpinan, lalu menggantinya dengan narasumber kompeten yang moderat serta berwawasan kebangsaan",
-        "B": "Tetap mengundang penceramah tersebut karena jumlah pengikutnya banyak sehingga acara kantor akan ramai dihadiri pegawai",
-        "C": "Mengundang penceramah tersebut secara diam-diam tanpa memberi tahu pimpinan kantor",
-        "D": "Membatalkan seluruh program pembinaan mental pegawai sepanjang tahun agar tidak repot memilih narasumber",
+        "A": "Tetap mengundang penceramah tersebut karena jumlah pengikutnya banyak sehingga acara kantor akan ramai dihadiri pegawai",
+        "B": "Mengundang penceramah tersebut secara diam-diam tanpa memberi tahu pimpinan kantor",
+        "C": "Membatalkan seluruh program pembinaan mental pegawai sepanjang tahun agar tidak repot memilih narasumber dalam situasi pelayanan kerja saat itu juga",
+        "D": "Menolak usulan nama tersebut dengan memaparkan bukti rekam jejak digitalnya kepada panitia dan pimpinan",
         "E": "Menyerahkan keputusan sepenuhnya kepada anggota panitia tersebut tanpa melakukan verifikasi lebih lanjut"
       },
       "skor_opsi": {
-        "A": 5,
+        "A": 2,
         "B": 1,
-        "C": 1,
-        "D": 2,
-        "E": 2
+        "C": 4,
+        "D": 5,
+        "E": 3
       },
-      "kunci": "A",
+      "kunci": "D",
       "inti_soal": "Pencegahan masuknya paham intoleran dan anti-NKRI melalui penyaringan (screening) narasumber di lingkungan instansi pemerintah.",
-      "trik_cepat": "Wajib lakukan screening rekam jejak kebangsaan: tolak narasumber yang intoleran/anti-simbol negara, koordinasikan ke pimpinan, dan pilih tokoh yang moderat/sejuk (A = 5).",
-      "pembahasan": "Rincian Skor:\n• A (Poin 5): Menerapkan pencegahan dini (early warning) terhadap infiltrasi paham radikal di instansi pemerintah secara objektif dan solutif.\n• D & E (Poin 2): Mengorbankan kegiatan positif atau lalai melakukan pengawasan.\n• B & C (Poin 1): Memberi panggung bagi penyebaran intoleransi dan sikap anti-NKRI di gedung negara."
+      "trik_cepat": "Trik 5 Ciri Poin 5 TKP: Pilih tindakan yang tuntas, proaktif, ramah/etis, dikomunikasikan jelas, dan tidak menimbulkan masalah baru. Wajib lakukan screening rekam jejak kebangsaan: tolak narasumber yang intoleran/anti-simbol negara, koordinasikan ke pimpinan, dan pilih tokoh yang moderat/sejuk (A = 5).",
+      "pembahasan": "📌 Inti Pengukuran (Anti Radikalisme - Seleksi Narasumber Kegiatan Instansi): Pencegahan masuknya paham intoleran dan anti-NKRI melalui penyaringan (screening) narasumber di lingkungan instansi pemerintah.\n✅ Analisis Kunci Terbaik — Opsi D (Skor 5): Rincian Skor:\n📊 Bedah Peringkat Skor Seluruh Opsi (5 → 1):\n• Opsi D (Skor 5): \"Menolak usulan nama tersebut dengan memaparkan bukti rekam jejak digital...\" — Paling tuntas, proaktif, solutif, dan menjaga integritas/etika ASN.\n• Opsi C (Skor 4): \"Membatalkan seluruh program pembinaan mental pegawai sepanjang tahun aga...\" — Sudah berniat baik dan cukup kooperatif, namun langkah penyelesaiannya belum sekomprehensif opsi skor 5.\n• Opsi E (Skor 3): \"Menyerahkan keputusan sepenuhnya kepada anggota panitia tersebut tanpa m...\" — Cenderung pasif, normatif, atau menyelesaikan masalah secara setengah jalan.\n• Opsi A (Skor 2): \"Tetap mengundang penceramah tersebut karena jumlah pengikutnya banyak se...\" — Kurang empatik/kurang inisiatif sehingga berpotensi menghambat kualitas layanan atau kerja sama.\n• Opsi B (Skor 1): \"Mengundang penceramah tersebut secara diam-diam tanpa memberi tahu pimpi...\" — Menghindari tanggung jawab, emosional, atau bertentangan langsung dengan kode etik ASN."
     },
     {
       "no": 41,
@@ -968,23 +972,23 @@
       "topik": "Anti Radikalisme - Empati & Pendekatan Humanis pada Eks-Simpatisan",
       "soal": "Pemerintah daerah bekerja sama dengan BNPT menjalankan program deradikalisasi dan reintegrasi sosial bagi seorang warga di desa binaan Anda yang baru selesai menjalani masa pembinaan dan telah berikrar setia kembali kepada NKRI. Sebagian warga desa masih mencurigai dan berencana mengucilkan keluarga warga tersebut dari seluruh kegiatan ekonomi desa. Sebagai aparatur pembina masyarakat di wilayah tersebut, langkah Anda adalah...",
       "opsi": {
-        "A": "Berkoordinasi dengan aparat desa, babinsa, bhabinkamtibmas, dan tokoh masyarakat untuk memberikan edukasi warga agar tidak mengucilkan keluarganya, sembari melibatkan yang bersangkutan dalam kegiatan pemberdayaan ekonomi dengan pendampingan terukur",
-        "B": "Ikut mendukung pengusiran keluarga tersebut dari desa agar Anda tidak perlu repot melakukan pemantauan",
-        "C": "Membiarkan warga desa melakukan tindakan main hakim sendiri terhadap rumah keluarga tersebut",
-        "D": "Menyuruh warga binaan tersebut hidup menyendiri di pinggir hutan tanpa boleh berinteraksi dengan siapa pun",
-        "E": "Memberikan seluruh dana desa kepada warga binaan tersebut tanpa pengawasan"
+        "A": "Membiarkan warga desa melakukan tindakan main hakim sendiri terhadap rumah keluarga tersebut",
+        "B": "Ikut mendukung pengusiran keluarga tersebut dari desa agar Anda tidak perlu repot melakukan pemantauan di lingkungan unit kerja yang sedang berjalan",
+        "C": "Memberikan seluruh dana desa kepada warga binaan tersebut tanpa pengawasan",
+        "D": "Menyuruh warga binaan tersebut hidup menyendiri di pinggir hutan tanpa boleh berinteraksi dengan siapa pun selama jam operasional kerja berlangsung",
+        "E": "Berkoordinasi dengan aparat desa, babinsa, bhabinkamtibmas, dan tokoh masyarakat untuk memberikan edukasi warga"
       },
       "skor_opsi": {
-        "A": 5,
-        "B": 1,
-        "C": 1,
-        "D": 2,
-        "E": 2
+        "A": 1,
+        "B": 2,
+        "C": 3,
+        "D": 4,
+        "E": 5
       },
-      "kunci": "A",
+      "kunci": "E",
       "inti_soal": "Mendukung keberhasilan program deradikalisasi dan reintegrasi sosial agar eks-binaan tidak kembali ke jaringan lama akibat pengucilan sosial.",
-      "trik_cepat": "Pengucilan ekstrem justru mendorong eks-binaan kembali ke jaringan radikal. Solusi tepat: Rangkul secara humanis + Edukasi warga bersama aparat kewilayahan + Tetap lakukan pendampingan terukur (A = 5).",
-      "pembahasan": "Rincian Skor:\n• A (Poin 5): Mendukung program reintegrasi sosial negara secara kolaboratif, humanis, dan tetap waspada terukur.\n• D & E (Poin 2): Mengisolasi secara tidak manusiawi atau bertindak gegabah tanpa pengawasan.\n• B & C (Poin 1): Melanggar HAM dan menggagalkan program deradikalisasi pemerintah."
+      "trik_cepat": "Trik 5 Ciri Poin 5 TKP: Pilih tindakan yang tuntas, proaktif, ramah/etis, dikomunikasikan jelas, dan tidak menimbulkan masalah baru. Pengucilan ekstrem justru mendorong eks-binaan kembali ke jaringan radikal. Solusi tepat: Rangkul secara humanis + Edukasi warga bersama aparat kewilayahan + Tetap lakukan pendampingan terukur (A = 5).",
+      "pembahasan": "📌 Inti Pengukuran (Anti Radikalisme - Empati & Pendekatan Humanis pada Eks-Simpatisan): Mendukung keberhasilan program deradikalisasi dan reintegrasi sosial agar eks-binaan tidak kembali ke jaringan lama akibat pengucilan sosial.\n✅ Analisis Kunci Terbaik — Opsi E (Skor 5): Rincian Skor:\n📊 Bedah Peringkat Skor Seluruh Opsi (5 → 1):\n• Opsi E (Skor 5): \"Berkoordinasi dengan aparat desa, babinsa, bhabinkamtibmas, dan tokoh ma...\" — Paling tuntas, proaktif, solutif, dan menjaga integritas/etika ASN.\n• Opsi D (Skor 4): \"Menyuruh warga binaan tersebut hidup menyendiri di pinggir hutan tanpa b...\" — Sudah berniat baik dan cukup kooperatif, namun langkah penyelesaiannya belum sekomprehensif opsi skor 5.\n• Opsi C (Skor 3): \"Memberikan seluruh dana desa kepada warga binaan tersebut tanpa pengawas...\" — Cenderung pasif, normatif, atau menyelesaikan masalah secara setengah jalan.\n• Opsi B (Skor 2): \"Ikut mendukung pengusiran keluarga tersebut dari desa agar Anda tidak pe...\" — Kurang empatik/kurang inisiatif sehingga berpotensi menghambat kualitas layanan atau kerja sama.\n• Opsi A (Skor 1): \"Membiarkan warga desa melakukan tindakan main hakim sendiri terhadap rum...\" — Menghindari tanggung jawab, emosional, atau bertentangan langsung dengan kode etik ASN."
     },
     {
       "no": 42,
@@ -993,22 +997,22 @@
       "soal": "Sebagai pengurus lingkungan RT di tempat tinggal Anda, Anda memperhatikan adanya sekelompok penghuni kontrakan baru yang sangat tertutup, tidak pernah menyerahkan identitas kependudukan, sering mengadakan pertemuan tengah malam dengan peserta dari luar daerah, dan menolak berinteraksi dengan warga sekitar. Tindakan paling bijaksana dan sesuai hukum adalah...",
       "opsi": {
         "A": "Melakukan pendekatan pendataan kependudukan secara sopan bersama pengurus RT/RW, dan apabila ditemukan indikasi mencurigakan atau penolakan prosedur, segera berkoordinasi secara tertutup dengan Bhabinkamtibmas/Babinsa setempat",
-        "B": "Mengajak puluhan pemuda kampung mendobrak pintu kontrakan tersebut secara paksa pada malam hari",
-        "C": "Mengabaikan hal tersebut sama sekali karena merasa urusan penghuni kontrakan bukan tanggung jawab pengurus lingkungan",
-        "D": "Menyebarkan foto rumah kontrakan tersebut di media sosial dengan tuduhan bahwa mereka pasti jaringan teroris sebelum ada bukti",
+        "B": "Menyebarkan foto rumah kontrakan tersebut di media sosial dengan tuduhan bahwa mereka pasti jaringan teroris sebelum ada bukti dalam situasi pelayanan kerja saat itu juga",
+        "C": "Mengajak puluhan pemuda kampung mendobrak pintu kontrakan tersebut secara paksa pada malam hari",
+        "D": "Mengabaikan hal tersebut sama sekali karena merasa urusan penghuni kontrakan bukan tanggung jawab pengurus lingkungan selama jam operasional kerja berlangsung",
         "E": "Meminta pemilik kontrakan menaikkan harga sewa dua kali lipat agar mereka pindah ke kelurahan lain"
       },
       "skor_opsi": {
         "A": 5,
         "B": 1,
         "C": 2,
-        "D": 1,
-        "E": 2
+        "D": 4,
+        "E": 3
       },
       "kunci": "A",
       "inti_soal": "Deteksi dini (early detection) potensi gangguan keamanan di lingkungan masyarakat secara prosedural tanpa main hakim sendiri.",
-      "trik_cepat": "Jangan main hakim sendiri/geruduk massa (B = 1) dan jangan sebar fitnah tanpa bukti di medsos (D = 1). Gunakan mekanisme ketertiban administrasi RT/RW dan koordinasi aparat resmi Bhabinkamtibmas/Babinsa (A = 5).",
-      "pembahasan": "Rincian Skor:\n• A (Poin 5): Menjalankan fungsi deteksi dini masyarakat secara tertib administrasi, santun, dan menyerahkan penanganan lanjutan kepada aparat berwenang.\n• C & E (Poin 2): Apatis terhadap keamanan lingkungan atau sekadar memindahkan potensi masalah.\n• B & D (Poin 1): Tindakan anarkis/main hakim sendiri atau pencemaran nama baik tanpa bukti hukum."
+      "trik_cepat": "Trik 5 Ciri Poin 5 TKP: Pilih tindakan yang tuntas, proaktif, ramah/etis, dikomunikasikan jelas, dan tidak menimbulkan masalah baru. Jangan main hakim sendiri/geruduk massa (B = 1) dan jangan sebar fitnah tanpa bukti di medsos (D = 1). Gunakan mekanisme ketertiban administrasi RT/RW dan koordinasi aparat resmi Bhabinkamtibmas/Babinsa (A = 5).",
+      "pembahasan": "📌 Inti Pengukuran (Anti Radikalisme - Kewaspadaan Keamanan Lingkungan (Deteksi Dini)): Deteksi dini (early detection) potensi gangguan keamanan di lingkungan masyarakat secara prosedural tanpa main hakim sendiri.\n✅ Analisis Kunci Terbaik — Opsi A (Skor 5): Rincian Skor:\n📊 Bedah Peringkat Skor Seluruh Opsi (5 → 1):\n• Opsi A (Skor 5): \"Melakukan pendekatan pendataan kependudukan secara sopan bersama penguru...\" — Paling tuntas, proaktif, solutif, dan menjaga integritas/etika ASN.\n• Opsi D (Skor 4): \"Mengabaikan hal tersebut sama sekali karena merasa urusan penghuni kontr...\" — Sudah berniat baik dan cukup kooperatif, namun langkah penyelesaiannya belum sekomprehensif opsi skor 5.\n• Opsi E (Skor 3): \"Meminta pemilik kontrakan menaikkan harga sewa dua kali lipat agar merek...\" — Cenderung pasif, normatif, atau menyelesaikan masalah secara setengah jalan.\n• Opsi C (Skor 2): \"Mengajak puluhan pemuda kampung mendobrak pintu kontrakan tersebut secar...\" — Kurang empatik/kurang inisiatif sehingga berpotensi menghambat kualitas layanan atau kerja sama.\n• Opsi B (Skor 1): \"Menyebarkan foto rumah kontrakan tersebut di media sosial dengan tuduhan...\" — Menghindari tanggung jawab, emosional, atau bertentangan langsung dengan kode etik ASN."
     },
     {
       "no": 43,
@@ -1016,23 +1020,23 @@
       "topik": "Anti Radikalisme - Pencegahan Intoleransi pada Fasilitas Publik",
       "soal": "Anda bertugas di dinas pendidikan daerah dan menerima laporan bahwa di salah satu sekolah negeri terdapat oknum pembina ekstrakurikuler yang mengajarkan siswa untuk tidak mau berteman dengan siswa yang berbeda agama serta melarang siswa mengikuti upacara bendera hari Senin. Langkah tegas dan tepat yang Anda lakukan adalah...",
       "opsi": {
-        "A": "Segera menurunkan tim pengawas bersama kepala sekolah untuk memverifikasi laporan, menghentikan aktivitas pembina yang menyimpang tersebut, serta menyelenggarakan penguatan moderasi beragama dan wawasan kebangsaan bagi para siswa",
-        "B": "Membiarkan kegiatan ekstrakurikuler tersebut tetap berjalan karena khawatir mendapat protes dari oknum pembina",
+        "A": "Memindahkan siswa yang berbeda agama ke sekolah swasta agar tidak terjadi gesekan di sekolah tersebut sesuai pertimbangan pribadi pada kondisi tersebut",
+        "B": "Menunggu sampai kasus tersebut viral di televisi nasional baru mulai memanggil kepala sekolah",
         "C": "Menutup sekolah negeri tersebut secara permanen dan memulangkan seluruh siswa ke rumah",
-        "D": "Menunggu sampai kasus tersebut viral di televisi nasional baru mulai memanggil kepala sekolah",
-        "E": "Memindahkan siswa yang berbeda agama ke sekolah swasta agar tidak terjadi gesekan di sekolah tersebut"
+        "D": "Membiarkan kegiatan ekstrakurikuler tersebut tetap berjalan karena khawatir mendapat protes dari oknum pembina pada saat menghadapi situasi kerja tersebut",
+        "E": "Segera menurunkan tim pengawas bersama kepala sekolah untuk memverifikasi laporan, menghentikan aktivitas pembina yang menyimpang tersebut"
       },
       "skor_opsi": {
-        "A": 5,
-        "B": 1,
-        "C": 1,
-        "D": 2,
-        "E": 1
+        "A": 1,
+        "B": 4,
+        "C": 2,
+        "D": 3,
+        "E": 5
       },
-      "kunci": "A",
+      "kunci": "E",
       "inti_soal": "Melindungi ruang pendidikan publik dari doktrin intoleransi dan anti-kebangsaan.",
-      "trik_cepat": "Verifikasi cepat + Tindak tegas oknum pembina yang menyimpang + Pulihkan pemahaman siswa dengan edukasi moderasi beragama & cinta tanah air (A = 5).",
-      "pembahasan": "Rincian Skor:\n• A (Poin 5): Responsif, tegas menghentikan penyebaran doktrin intoleran di sekolah, dan melakukan pemulihan edukatif bagi siswa.\n• D (Poin 2): Lamban dan reaktif menunggu viral.\n• B, C, E (Poin 1): Permisif terhadap radikalisme, merugikan hak belajar siswa, atau melakukan diskriminasi terhadap korban."
+      "trik_cepat": "Trik 5 Ciri Poin 5 TKP: Pilih tindakan yang tuntas, proaktif, ramah/etis, dikomunikasikan jelas, dan tidak menimbulkan masalah baru. Verifikasi cepat + Tindak tegas oknum pembina yang menyimpang + Pulihkan pemahaman siswa dengan edukasi moderasi beragama & cinta tanah air (A = 5).",
+      "pembahasan": "📌 Inti Pengukuran (Anti Radikalisme - Pencegahan Intoleransi pada Fasilitas Publik): Melindungi ruang pendidikan publik dari doktrin intoleransi dan anti-kebangsaan.\n✅ Analisis Kunci Terbaik — Opsi E (Skor 5): Rincian Skor:\n📊 Bedah Peringkat Skor Seluruh Opsi (5 → 1):\n• Opsi E (Skor 5): \"Segera menurunkan tim pengawas bersama kepala sekolah untuk memverifikas...\" — Paling tuntas, proaktif, solutif, dan menjaga integritas/etika ASN.\n• Opsi B (Skor 4): \"Menunggu sampai kasus tersebut viral di televisi nasional baru mulai mem...\" — Sudah berniat baik dan cukup kooperatif, namun langkah penyelesaiannya belum sekomprehensif opsi skor 5.\n• Opsi D (Skor 3): \"Membiarkan kegiatan ekstrakurikuler tersebut tetap berjalan karena khawa...\" — Cenderung pasif, normatif, atau menyelesaikan masalah secara setengah jalan.\n• Opsi C (Skor 2): \"Menutup sekolah negeri tersebut secara permanen dan memulangkan seluruh ...\" — Kurang empatik/kurang inisiatif sehingga berpotensi menghambat kualitas layanan atau kerja sama.\n• Opsi A (Skor 1): \"Memindahkan siswa yang berbeda agama ke sekolah swasta agar tidak terjad...\" — Menghindari tanggung jawab, emosional, atau bertentangan langsung dengan kode etik ASN."
     },
     {
       "no": 44,
@@ -1041,22 +1045,22 @@
       "soal": "Menjelang hari besar keagamaan, seorang kenalan baru mengajak Anda dan rekan-rekan kantor menyumbangkan dana dalam jumlah besar melalui rekening pribadi sebuah yayasan yang belum terdaftar resmi, dengan dalih untuk membantu perjuangan kelompok tertentu di luar negeri. Ketika ditanya rincian laporan dan izin resminya, ia menjawab secara tertutup dan mendesak agar transfer dilakukan hari ini juga. Sikap Anda adalah...",
       "opsi": {
         "A": "Menolak menyumbang melalui jalur yang tidak transparan tersebut, mengecek legalitas lembaga di kementerian terkait, dan mengajak rekan-rekan menyalurkan donasi kemanusiaan hanya melalui lembaga filantropi resmi yang terverifikasi dan diaudit",
-        "B": "Langsung mentransfer uang dan mengajak seluruh pegawai kantor ikut menyumbang tanpa memeriksa legalitas yayasan",
-        "C": "Memberikan uang kas operasional kantor kepada kenalan tersebut agar jumlah sumbangan terlihat besar",
-        "D": "Menyumbang sedikit saja agar kenalan tersebut tidak tersinggung meskipun Anda curiga",
+        "B": "Menyumbang sedikit saja agar kenalan tersebut tidak tersinggung meskipun Anda curiga",
+        "C": "Langsung mentransfer uang dan mengajak seluruh pegawai kantor ikut menyumbang tanpa memeriksa legalitas yayasan selama jam operasional kerja berlangsung",
+        "D": "Memberikan uang kas operasional kantor kepada kenalan tersebut agar jumlah sumbangan terlihat besar di lingkungan unit kerja yang sedang berjalan",
         "E": "Meminjamkan nomor rekening pribadi Anda untuk menampung dana penggalangan ilegal tersebut"
       },
       "skor_opsi": {
         "A": 5,
-        "B": 1,
-        "C": 1,
+        "B": 4,
+        "C": 3,
         "D": 2,
         "E": 1
       },
       "kunci": "A",
       "inti_soal": "Kewaspadaan terhadap modus penggalangan dana ilegal yang berpotensi terkait pendanaan ekstremisme/terorisme (TPPT).",
-      "trik_cepat": "Ciri penggalangan dana mencurigakan: pakai rekening pribadi, tidak berizin resmi, tertutup, dan mendesak. Solusi: Tolak tegas + Edukasi rekan agar berdonasi lewat lembaga resmi teraudit (A = 5).",
-      "pembahasan": "Rincian Skor:\n• A (Poin 5): Cermat mencegah potensi Tindak Pidana Pendanaan Terorisme (TPPT) sekaligus mengarahkan niat baik donasi ke lembaga resmi yang akuntabel.\n• D (Poin 2): Tetap mengambil risiko menyumbang ke saluran mencurigakan.\n• B, C, E (Poin 1): Sangat ceroboh dan berpotensi melanggar hukum pendanaan ilegal."
+      "trik_cepat": "Trik 5 Ciri Poin 5 TKP: Pilih tindakan yang tuntas, proaktif, ramah/etis, dikomunikasikan jelas, dan tidak menimbulkan masalah baru. Ciri penggalangan dana mencurigakan: pakai rekening pribadi, tidak berizin resmi, tertutup, dan mendesak. Solusi: Tolak tegas + Edukasi rekan agar berdonasi lewat lembaga resmi teraudit (A = 5).",
+      "pembahasan": "📌 Inti Pengukuran (Anti Radikalisme - Verifikasi Donasi & Pencegahan Pendanaan Terorisme): Kewaspadaan terhadap modus penggalangan dana ilegal yang berpotensi terkait pendanaan ekstremisme/terorisme (TPPT).\n✅ Analisis Kunci Terbaik — Opsi A (Skor 5): Rincian Skor:\n📊 Bedah Peringkat Skor Seluruh Opsi (5 → 1):\n• Opsi A (Skor 5): \"Menolak menyumbang melalui jalur yang tidak transparan tersebut, mengece...\" — Paling tuntas, proaktif, solutif, dan menjaga integritas/etika ASN.\n• Opsi B (Skor 4): \"Menyumbang sedikit saja agar kenalan tersebut tidak tersinggung meskipun...\" — Sudah berniat baik dan cukup kooperatif, namun langkah penyelesaiannya belum sekomprehensif opsi skor 5.\n• Opsi C (Skor 3): \"Langsung mentransfer uang dan mengajak seluruh pegawai kantor ikut menyu...\" — Cenderung pasif, normatif, atau menyelesaikan masalah secara setengah jalan.\n• Opsi D (Skor 2): \"Memberikan uang kas operasional kantor kepada kenalan tersebut agar juml...\" — Kurang empatik/kurang inisiatif sehingga berpotensi menghambat kualitas layanan atau kerja sama.\n• Opsi E (Skor 1): \"Meminjamkan nomor rekening pribadi Anda untuk menampung dana penggalanga...\" — Menghindari tanggung jawab, emosional, atau bertentangan langsung dengan kode etik ASN."
     },
     {
       "no": 45,
@@ -1064,23 +1068,23 @@
       "topik": "Anti Radikalisme - Ketahanan Keluarga & Literasi Digital Remaja",
       "soal": "Anda mendapati adik kandung Anda yang masih duduk di bangku SMA mulai sering mengurung diri, membagikan unggahan dari grup telegram tertutup yang membenarkan aksi kekerasan atas nama ideologi, dan menyebut aparat negara sebagai musuh. Sebagai kakak sekaligus ASN, langkah penanganan yang paling tepat adalah...",
       "opsi": {
-        "A": "Mengajak adik berdiskusi dari hati ke hati tanpa menghakimi untuk memahami kegelisahannya, meluruskan pemahamannya bersama tokoh agama/konselor yang moderat dan kompeten, serta mendampinginya keluar dari grup ekstrem tersebut",
-        "B": "Mengusir adik dari rumah saat itu juga agar nama baik dan karier Anda sebagai ASN tidak tercoreng",
-        "C": "Membiarkan saja karena menganggap hal tersebut hanya fase pencarian jati diri remaja biasa yang akan hilang sendiri",
-        "D": "Merampas ponselnya dengan kasar dan memukulnya di depan anggota keluarga tanpa memberikan penjelasan dialogis",
-        "E": "Ikut bergabung dan mendukung argumen kekerasan di grup tersebut demi menyenangkan hati adik"
+        "A": "Mengusir adik dari rumah saat itu juga agar nama baik dan karier Anda sebagai ASN tidak tercoreng",
+        "B": "Ikut bergabung dan mendukung argumen kekerasan di grup tersebut demi menyenangkan hati adik",
+        "C": "Mengajak adik berdiskusi dari hati ke hati tanpa menghakimi untuk memahami kegelisahannya, meluruskan pemahamannya bersama tokoh agama/konselor yang moderat dan kompeten",
+        "D": "Membiarkan saja karena menganggap hal tersebut hanya fase pencarian jati diri remaja biasa yang akan hilang sendiri selama jam operasional kerja berlangsung sesuai pertimbangan pribadi pada kondisi tersebut",
+        "E": "Merampas ponselnya dengan kasar dan memukulnya di depan anggota keluarga tanpa memberikan penjelasan dialogis sesuai pertimbangan pribadi pada kondisi tersebut selama jam operasional kerja berlangsung"
       },
       "skor_opsi": {
-        "A": 5,
+        "A": 2,
         "B": 1,
-        "C": 2,
-        "D": 2,
-        "E": 1
+        "C": 5,
+        "D": 4,
+        "E": 3
       },
-      "kunci": "A",
+      "kunci": "C",
       "inti_soal": "Peran keluarga dalam kontra-radikalisasi dini pada remaja yang terpapar propaganda ekstrem di internet.",
-      "trik_cepat": "Menghadapi anggota keluarga yang mulai terpapar di medsos: Gunakan komunikasi empatik + Libatkan tokoh agama/konselor moderat untuk meluruskan narasi + Putus akses dari jaringan grup ekstrem (A = 5).",
-      "pembahasan": "Rincian Skor:\n• A (Poin 5): Mengambil langkah penyelamatan dini berbasis keluarga (family resilience) secara dialogis, melibatkan rujukan ahli moderat, dan memutus rantai paparan grup ekstrem.\n• C & D (Poin 2): Abai terhadap bahaya radikalisasi atau menggunakan kekerasan fisik yang justru membuat remaja makin membangkang.\n• B & E (Poin 1): Menelantarkan anggota keluarga ke tangan jaringan ekstrem atau ikut terjerumus."
+      "trik_cepat": "Trik 5 Ciri Poin 5 TKP: Pilih tindakan yang tuntas, proaktif, ramah/etis, dikomunikasikan jelas, dan tidak menimbulkan masalah baru. Menghadapi anggota keluarga yang mulai terpapar di medsos: Gunakan komunikasi empatik + Libatkan tokoh agama/konselor moderat untuk meluruskan narasi + Putus akses dari jaringan grup ekstrem (A = 5).",
+      "pembahasan": "📌 Inti Pengukuran (Anti Radikalisme - Ketahanan Keluarga & Literasi Digital Remaja): Peran keluarga dalam kontra-radikalisasi dini pada remaja yang terpapar propaganda ekstrem di internet.\n✅ Analisis Kunci Terbaik — Opsi C (Skor 5): Rincian Skor:\n📊 Bedah Peringkat Skor Seluruh Opsi (5 → 1):\n• Opsi C (Skor 5): \"Mengajak adik berdiskusi dari hati ke hati tanpa menghakimi untuk memaha...\" — Paling tuntas, proaktif, solutif, dan menjaga integritas/etika ASN.\n• Opsi D (Skor 4): \"Membiarkan saja karena menganggap hal tersebut hanya fase pencarian jati...\" — Sudah berniat baik dan cukup kooperatif, namun langkah penyelesaiannya belum sekomprehensif opsi skor 5.\n• Opsi E (Skor 3): \"Merampas ponselnya dengan kasar dan memukulnya di depan anggota keluarga...\" — Cenderung pasif, normatif, atau menyelesaikan masalah secara setengah jalan.\n• Opsi A (Skor 2): \"Mengusir adik dari rumah saat itu juga agar nama baik dan karier Anda se...\" — Kurang empatik/kurang inisiatif sehingga berpotensi menghambat kualitas layanan atau kerja sama.\n• Opsi B (Skor 1): \"Ikut bergabung dan mendukung argumen kekerasan di grup tersebut demi men...\" — Menghindari tanggung jawab, emosional, atau bertentangan langsung dengan kode etik ASN."
     }
   ]
 }

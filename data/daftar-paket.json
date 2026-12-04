@@ -14,8 +14,8 @@
       "TKP": 166,
       "total_maks": 550
     },
-    "rincian": "30 TWK • 35 TIU • 45 TKP",
-    "deskripsi": "Paket Try Out Trial berpola FR & HOTS terbaru lengkap dengan kunci jawaban, rincian skor 1–5 TKP, trik cepat, dan pembahasan mendalam.",
+    "rincian": "30 TWK • 35 TIU (Induktif & Matriks) • 45 TKP",
+    "deskripsi": "Paket Try Out Trial edisi HOTS Kisi-Kisi Terbaru KepmenPANRB No. 674/2026 (Penalaran Induktif, Kecukupan Data, Deret Tabel, Kuantitatif 3 Data, & Matriks Figural 3×3) lengkap dengan bedah opsi A–E dan trik mentor.",
     "file_json": "data/paket-trial-full.json"
   },
   {
@@ -57,6 +57,44 @@
     "file_json": "data/paket-tryout-2.json"
   },
   {
+    "id": "tryout-skd-3",
+    "judul": "Paket 3 Try Out SKD (110 Soal)",
+    "kategori": "tryout_utuh",
+    "subtes_label": "Simulasi Try Out • Kisi-Kisi 2026",
+    "minggu_rilis": "BARU • 2026",
+    "status": "ready",
+    "durasi_menit": 100,
+    "jumlah_soal": 110,
+    "ambang_batas": {
+      "TWK": 65,
+      "TIU": 80,
+      "TKP": 166,
+      "total_maks": 550
+    },
+    "rincian": "30 TWK • 35 TIU (Induktif & Matriks) • 45 TKP",
+    "deskripsi": "Simulasi CAT SKD terbaru mengacu KepmenPANRB No. 674/2026: Empat Konsensus Kebangsaan, Penalaran Induktif, Deret Tabel, Kuantitatif 3 Data, Kecukupan Data, Matriks Figural 3×3, & Adaptasi TIK.",
+    "file_json": "data/paket-tryout-3.json"
+  },
+  {
+    "id": "tryout-skd-4",
+    "judul": "Paket 4 Try Out SKD (110 Soal)",
+    "kategori": "tryout_utuh",
+    "subtes_label": "Simulasi Try Out • Kisi-Kisi 2026",
+    "minggu_rilis": "BARU • 2026",
+    "status": "ready",
+    "durasi_menit": 100,
+    "jumlah_soal": 110,
+    "ambang_batas": {
+      "TWK": 65,
+      "TIU": 80,
+      "TKP": 166,
+      "total_maks": 550
+    },
+    "rincian": "30 TWK • 35 TIU (Induktif & Matriks) • 45 TKP",
+    "deskripsi": "Simulasi CAT SKD edisi ke-4 pola FR & HOTS KepmenPANRB No. 674/2026 lengkap dengan kunci jawaban, skor 1–5 TKP, dan trik cepat mentor.",
+    "file_json": "data/paket-tryout-4.json"
+  },
+  {
     "id": "latihan-twk-1",
     "judul": "Latihan Bab TWK - Paket 1 (30 Soal)",
     "kategori": "latihan_bab",
@@ -74,6 +112,32 @@
     "rincian": "30 Soal TWK Penalaran & Bahasa Indonesia",
     "deskripsi": "Fokus pendalaman Nasionalisme, Integritas, Bela Negara, Pilar Negara, dan Bahasa Indonesia berbasis penalaran studi kasus.",
     "file_json": "data/latihan-twk-1.json"
+  },
+  {
+    "id": "latihan-twk-2",
+    "judul": "Latihan Bab TWK - Paket 2 (30 Soal)",
+    "kategori": "latihan_bab",
+    "subtes_label": "TWK (Wawasan Kebangsaan)",
+    "minggu_rilis": "BARU • Tersedia",
+    "status": "ready",
+    "durasi_menit": 30,
+    "jumlah_soal": 30,
+    "rincian": "30 Soal TWK Kisi-Kisi 2026",
+    "deskripsi": "Latihan fokus 30 soal TWK terbaru (Nasionalisme, Integritas, Bela Negara, Empat Konsensus Kebangsaan, & Bahasa Indonesia).",
+    "file_json": "data/latihan-twk-2.json"
+  },
+  {
+    "id": "latihan-twk-3",
+    "judul": "Latihan Bab TWK - Paket 3 (30 Soal)",
+    "kategori": "latihan_bab",
+    "subtes_label": "TWK (Wawasan Kebangsaan)",
+    "minggu_rilis": "BARU • Tersedia",
+    "status": "ready",
+    "durasi_menit": 30,
+    "jumlah_soal": 30,
+    "rincian": "30 Soal TWK Kisi-Kisi 2026",
+    "deskripsi": "Latihan fokus 30 soal TWK penalaran HOTS edisi ke-3 mengacu KepmenPANRB No. 674/2026 lengkap dengan pembahasan cepat.",
+    "file_json": "data/latihan-twk-3.json"
   },
   {
     "id": "latihan-tiu-1",
@@ -95,6 +159,32 @@
     "file_json": "data/latihan-tiu-1.json"
   },
   {
+    "id": "latihan-tiu-2",
+    "judul": "Latihan Bab TIU - Paket 2 (35 Soal)",
+    "kategori": "latihan_bab",
+    "subtes_label": "TIU (Intelegensia Umum)",
+    "minggu_rilis": "BARU • Tersedia",
+    "status": "ready",
+    "durasi_menit": 35,
+    "jumlah_soal": 35,
+    "rincian": "35 Soal TIU Kisi-Kisi 2026",
+    "deskripsi": "Latihan fokus 35 soal TIU terbaru: Penalaran Induktif, Deret Tabel, Kuantitatif 3 Data, Kecukupan Data, & Matriks Figural 3×3.",
+    "file_json": "data/latihan-tiu-2.json"
+  },
+  {
+    "id": "latihan-tiu-3",
+    "judul": "Latihan Bab TIU - Paket 3 (35 Soal)",
+    "kategori": "latihan_bab",
+    "subtes_label": "TIU (Intelegensia Umum)",
+    "minggu_rilis": "BARU • Tersedia",
+    "status": "ready",
+    "durasi_menit": 35,
+    "jumlah_soal": 35,
+    "rincian": "35 Soal TIU Kisi-Kisi 2026",
+    "deskripsi": "Latihan fokus 35 soal TIU edisi ke-3 lengkap dengan trik cepat berhitung, silogisme, kecukupan data, dan figural SVG.",
+    "file_json": "data/latihan-tiu-3.json"
+  },
+  {
     "id": "latihan-tkp-1",
     "judul": "Latihan Bab TKP - Paket 1 (45 Soal)",
     "kategori": "latihan_bab",
@@ -114,117 +204,107 @@
     "file_json": "data/latihan-tkp-1.json"
   },
   {
-    "id": "latihan-twk-2",
-    "judul": "Latihan Bab TWK - Paket 2 (30 Soal)",
-    "kategori": "latihan_bab",
-    "subtes_label": "TWK (Paket 2 dari 3)",
-    "minggu_rilis": "Segera Hadir",
-    "status": "upcoming",
-    "durasi_menit": 30,
-    "jumlah_soal": 30,
-    "ambang_batas": {
-      "TWK": 65,
-      "TIU": 0,
-      "TKP": 0,
-      "total_maks": 150
-    },
-    "rincian": "30 Soal TWK Penalaran & Studi Kasus",
-    "deskripsi": "Soal dapat dilihat dan dikerjakan secara berkala sesuai jadwal rilis mingguan. Fokus penguatan penalaran konstitusi, integritas, dan wacana.",
-    "file_json": "data/latihan-twk-2.json"
-  },
-  {
-    "id": "latihan-twk-3",
-    "judul": "Latihan Bab TWK - Paket 3 (30 Soal)",
-    "kategori": "latihan_bab",
-    "subtes_label": "TWK (Paket 3 dari 3)",
-    "minggu_rilis": "Segera Hadir",
-    "status": "upcoming",
-    "durasi_menit": 30,
-    "jumlah_soal": 30,
-    "ambang_batas": {
-      "TWK": 65,
-      "TIU": 0,
-      "TKP": 0,
-      "total_maks": 150
-    },
-    "rincian": "30 Soal TWK Penalaran & Studi Kasus",
-    "deskripsi": "Soal dapat dilihat dan dikerjakan secara berkala sesuai jadwal rilis mingguan. Fokus pemantapan bela negara, pilar kebangsaan, dan EYD V.",
-    "file_json": "data/latihan-twk-3.json"
-  },
-  {
-    "id": "latihan-tiu-2",
-    "judul": "Latihan Bab TIU - Paket 2 (35 Soal)",
-    "kategori": "latihan_bab",
-    "subtes_label": "TIU (Paket 2 dari 3)",
-    "minggu_rilis": "Segera Hadir",
-    "status": "upcoming",
-    "durasi_menit": 35,
-    "jumlah_soal": 35,
-    "ambang_batas": {
-      "TWK": 0,
-      "TIU": 80,
-      "TKP": 0,
-      "total_maks": 175
-    },
-    "rincian": "35 Soal Verbal, Numerik, & Figural",
-    "deskripsi": "Soal dapat dilihat dan dikerjakan secara berkala sesuai jadwal rilis mingguan. Fokus kecepatan hitung kuantitatif dan penalaran analitis.",
-    "file_json": "data/latihan-tiu-2.json"
-  },
-  {
-    "id": "latihan-tiu-3",
-    "judul": "Latihan Bab TIU - Paket 3 (35 Soal)",
-    "kategori": "latihan_bab",
-    "subtes_label": "TIU (Paket 3 dari 3)",
-    "minggu_rilis": "Segera Hadir",
-    "status": "upcoming",
-    "durasi_menit": 35,
-    "jumlah_soal": 35,
-    "ambang_batas": {
-      "TWK": 0,
-      "TIU": 80,
-      "TKP": 0,
-      "total_maks": 175
-    },
-    "rincian": "35 Soal Verbal, Numerik, & Figural",
-    "deskripsi": "Soal dapat dilihat dan dikerjakan secara berkala sesuai jadwal rilis mingguan. Fokus variasi deret, tabel perbandingan P-Q, dan rotasi figural.",
-    "file_json": "data/latihan-tiu-3.json"
-  },
-  {
     "id": "latihan-tkp-2",
     "judul": "Latihan Bab TKP - Paket 2 (45 Soal)",
     "kategori": "latihan_bab",
-    "subtes_label": "TKP (Paket 2 dari 3)",
-    "minggu_rilis": "Segera Hadir",
-    "status": "upcoming",
+    "subtes_label": "TKP (Karakteristik Pribadi)",
+    "minggu_rilis": "BARU • Tersedia",
+    "status": "ready",
     "durasi_menit": 40,
     "jumlah_soal": 45,
-    "ambang_batas": {
-      "TWK": 0,
-      "TIU": 0,
-      "TKP": 166,
-      "total_maks": 225
-    },
-    "rincian": "45 Soal Studi Kasus 6 Aspek TKP",
-    "deskripsi": "Soal dapat dilihat dan dikerjakan secara berkala sesuai jadwal rilis mingguan. Fokus ketajaman memilih opsi poin 5 pada kasus dilematis.",
+    "rincian": "45 Soal TKP Kisi-Kisi 2026",
+    "deskripsi": "Latihan fokus 45 soal TKP 6 aspek terbaru termasuk Adaptasi terhadap Perkembangan TIK, lengkap dengan skor 1–5 setiap opsi.",
     "file_json": "data/latihan-tkp-2.json"
   },
   {
     "id": "latihan-tkp-3",
     "judul": "Latihan Bab TKP - Paket 3 (45 Soal)",
     "kategori": "latihan_bab",
-    "subtes_label": "TKP (Paket 3 dari 3)",
-    "minggu_rilis": "Segera Hadir",
+    "subtes_label": "TKP (Karakteristik Pribadi)",
+    "minggu_rilis": "BARU • Tersedia",
+    "status": "ready",
+    "durasi_menit": 40,
+    "jumlah_soal": 45,
+    "rincian": "45 Soal TKP Kisi-Kisi 2026",
+    "deskripsi": "Latihan fokus 45 soal TKP edisi ke-3 berpola kasus ASN modern & anti-radikalisme lengkap dengan pembobotan skor 1–5.",
+    "file_json": "data/latihan-tkp-3.json"
+  },
+  {
+    "id": "latihan-twk-4",
+    "judul": "Latihan Bab TWK - Paket 4 (30 Soal)",
+    "kategori": "latihan_bab",
+    "subtes_label": "TWK (Wawasan Kebangsaan)",
+    "minggu_rilis": "🔒 Akan Update Minggu Selanjutnya",
+    "status": "upcoming",
+    "durasi_menit": 30,
+    "jumlah_soal": 30,
+    "rincian": "30 Soal TWK (Segera Rilis)",
+    "deskripsi": "Slot latihan TWK Paket 4 edisi lanjutan. Akan dibuka otomatis pada jadwal update mingguan berikutnya.",
+    "file_json": "data/latihan-twk-4.json"
+  },
+  {
+    "id": "latihan-twk-5",
+    "judul": "Latihan Bab TWK - Paket 5 (30 Soal)",
+    "kategori": "latihan_bab",
+    "subtes_label": "TWK (Wawasan Kebangsaan)",
+    "minggu_rilis": "🔒 Akan Update Minggu Selanjutnya",
+    "status": "upcoming",
+    "durasi_menit": 30,
+    "jumlah_soal": 30,
+    "rincian": "30 Soal TWK (Segera Rilis)",
+    "deskripsi": "Slot latihan TWK Paket 5 edisi pemantapan. Akan dibuka otomatis pada jadwal update mingguan berikutnya.",
+    "file_json": "data/latihan-twk-5.json"
+  },
+  {
+    "id": "latihan-tiu-4",
+    "judul": "Latihan Bab TIU - Paket 4 (35 Soal)",
+    "kategori": "latihan_bab",
+    "subtes_label": "TIU (Intelegensia Umum)",
+    "minggu_rilis": "🔒 Akan Update Minggu Selanjutnya",
+    "status": "upcoming",
+    "durasi_menit": 35,
+    "jumlah_soal": 35,
+    "rincian": "35 Soal TIU (Segera Rilis)",
+    "deskripsi": "Slot latihan TIU Paket 4 edisi lanjutan. Akan dibuka otomatis pada jadwal update mingguan berikutnya.",
+    "file_json": "data/latihan-tiu-4.json"
+  },
+  {
+    "id": "latihan-tiu-5",
+    "judul": "Latihan Bab TIU - Paket 5 (35 Soal)",
+    "kategori": "latihan_bab",
+    "subtes_label": "TIU (Intelegensia Umum)",
+    "minggu_rilis": "🔒 Akan Update Minggu Selanjutnya",
+    "status": "upcoming",
+    "durasi_menit": 35,
+    "jumlah_soal": 35,
+    "rincian": "35 Soal TIU (Segera Rilis)",
+    "deskripsi": "Slot latihan TIU Paket 5 edisi pemantapan. Akan dibuka otomatis pada jadwal update mingguan berikutnya.",
+    "file_json": "data/latihan-tiu-5.json"
+  },
+  {
+    "id": "latihan-tkp-4",
+    "judul": "Latihan Bab TKP - Paket 4 (45 Soal)",
+    "kategori": "latihan_bab",
+    "subtes_label": "TKP (Karakteristik Pribadi)",
+    "minggu_rilis": "🔒 Akan Update Minggu Selanjutnya",
     "status": "upcoming",
     "durasi_menit": 40,
     "jumlah_soal": 45,
-    "ambang_batas": {
-      "TWK": 0,
-      "TIU": 0,
-      "TKP": 166,
-      "total_maks": 225
-    },
-    "rincian": "45 Soal Studi Kasus 6 Aspek TKP",
-    "deskripsi": "Soal dapat dilihat dan dikerjakan secara berkala sesuai jadwal rilis mingguan. Fokus pemantapan pelayanan publik, TIK, dan anti radikalisme.",
-    "file_json": "data/latihan-tkp-3.json"
+    "rincian": "45 Soal TKP (Segera Rilis)",
+    "deskripsi": "Slot latihan TKP Paket 4 edisi lanjutan. Akan dibuka otomatis pada jadwal update mingguan berikutnya.",
+    "file_json": "data/latihan-tkp-4.json"
+  },
+  {
+    "id": "latihan-tkp-5",
+    "judul": "Latihan Bab TKP - Paket 5 (45 Soal)",
+    "kategori": "latihan_bab",
+    "subtes_label": "TKP (Karakteristik Pribadi)",
+    "minggu_rilis": "🔒 Akan Update Minggu Selanjutnya",
+    "status": "upcoming",
+    "durasi_menit": 40,
+    "jumlah_soal": 45,
+    "rincian": "45 Soal TKP (Segera Rilis)",
+    "deskripsi": "Slot latihan TKP Paket 5 edisi pemantapan. Akan dibuka otomatis pada jadwal update mingguan berikutnya.",
+    "file_json": "data/latihan-tkp-5.json"
   }
 ]
