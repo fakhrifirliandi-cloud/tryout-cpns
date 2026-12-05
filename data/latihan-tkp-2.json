@@ -609,26 +609,26 @@
     {
       "no": 26,
       "subtes": "TKP",
-      "topik": "Adaptasi terhadap Perkembangan TIK - Pengelolaan Kata Sandi Aman",
-      "soal": "Untuk memudahkan ingatan, seorang rekan menuliskan seluruh kata sandi akun aplikasi dinas di kertas tempel (sticky note) yang ditempelkan di sudut layar monitor ruang pelayanan umum. Sikap Anda adalah...",
+      "topik": "Adaptasi terhadap Perkembangan TIK - Dilema Akurasi AI vs Tenggat Pimpinan [LEVEL EKSTREM]",
+      "soal": "Instansi Anda mulai menguji coba asisten AI internal untuk merangkum ribuan aspirasi publik menjadi draf rekomendasi kebijakan. Dua jam sebelum rapat penetapan, Anda menemukan AI tersebut keliru mengelompokkan keluhan masyarakat adat sehingga isu krusial mereka hilang dari ringkasan utama, padahal waktu verifikasi manual menyeluruh sangat sempit. Tindakan terbaik Anda adalah...",
       "opsi": {
-        "A": "Memotret catatan sandi tersebut untuk berjaga-jaga.",
-        "B": "Mengingatkannya dengan sopan tentang risiko kebocoran akses.",
-        "C": "Membiarkannya karena memudahkan saat ia sedang cuti.",
-        "D": "Mencabut kertasnya diam-diam dan membuangnya ke tempat sampah tanpa memberi tahu.",
-        "E": "Menyarankannya memindahkan kertas tempel ke bawah papan ketik saja."
+        "A": "Menghubungi tim TI untuk segera memperbaiki parameter pembacaan kata kunci pada sistem AI sebelum hasil ringkasan akhirnya digunakan sebagai dasar bahan rapat hari ini.",
+        "B": "Segera memverifikasi klaster aspirasi masyarakat adat secara terfokus, memperbaiki draf rekomendasi sebelum rapat, dan mencatat celah algoritma tersebut sebagai umpan balik kalibrasi tim TI.",
+        "C": "Tetap menggunakan ringkasan AI yang sudah jadi agar rapat penetapan tidak molor, lalu menyusulkan masukan masyarakat adat pada sesi evaluasi kebijakan triwulan berikutnya.",
+        "D": "Menyampaikan langsung dalam bahan rapat bahwa ringkasan AI masih perlu peninjauan ulang khusus pada segmen masyarakat adat agar pimpinan menunda penetapan sementara waktu.",
+        "E": "Melakukan koreksi manual pada bagian ringkasan yang keliru secepat mungkin lalu menambahkan catatan kaki metodologi agar peserta rapat mengetahui adanya penyesuaian data."
       },
+      "kunci": "B",
       "skor_opsi": {
-        "A": 1,
+        "A": 2,
         "B": 5,
-        "C": 2,
+        "C": 1,
         "D": 4,
         "E": 3
       },
-      "kunci": "B",
-      "inti_soal": "Kesadaran keamanan fisik dan digital terhadap kredensial akses sistem.",
-      "trik_cepat": "Trik 5 Ciri Poin 5 TKP: Pilih tindakan yang tuntas, proaktif, ramah/etis, dikomunikasikan jelas, dan tidak menimbulkan masalah baru. Edukasi risiko secara santun + arahkan ke praktik keamanan sandi yang benar.",
-      "pembahasan": "📌 Inti Pengukuran (Adaptasi terhadap Perkembangan TIK - Pengelolaan Kata Sandi Aman): Kesadaran keamanan fisik dan digital terhadap kredensial akses sistem.\n✅ Analisis Kunci Terbaik — Opsi B (Skor 5): Kredensial sistem pemerintah tidak boleh dipajang terbuka di ruang kerja.\n📊 Bedah Peringkat Skor Seluruh Opsi (5 → 1):\n• Opsi B (Skor 5): \"Mengingatkannya dengan sopan tentang risiko kebocoran akses.\" — Paling tuntas, proaktif, solutif, dan menjaga integritas/etika ASN.\n• Opsi D (Skor 4): \"Mencabut kertasnya diam-diam dan membuangnya ke tempat sampah tanpa memb...\" — Sudah berniat baik dan cukup kooperatif, namun langkah penyelesaiannya belum sekomprehensif opsi skor 5.\n• Opsi E (Skor 3): \"Menyarankannya memindahkan kertas tempel ke bawah papan ketik saja.\" — Cenderung pasif, normatif, atau menyelesaikan masalah secara setengah jalan.\n• Opsi C (Skor 2): \"Membiarkannya karena memudahkan saat ia sedang cuti.\" — Kurang empatik/kurang inisiatif sehingga berpotensi menghambat kualitas layanan atau kerja sama.\n• Opsi A (Skor 1): \"Memotret catatan sandi tersebut untuk berjaga-jaga.\" — Menghindari tanggung jawab, emosional, atau bertentangan langsung dengan kode etik ASN."
+      "inti_soal": "Literasi AI tingkat lanjut (human-in-the-loop): intervensi koreksi terfokus sebelum keputusan diambil + umpan balik perbaikan model ke tim TI.",
+      "trik_cepat": "Jangan pasrah pada output AI dan jangan pula sekadar menunda rapat tanpa membawa data! Skor 5: koreksi terfokus tepat waktu + lapor celah algoritma ke tim TI (perbaikan sistemik).",
+      "pembahasan": "📌 Inti Soal (Adaptasi terhadap Perkembangan TIK - Dilema Akurasi AI vs Tenggat Pimpinan [LEVEL EKSTREM]): Literasi AI tingkat lanjut (human-in-the-loop): intervensi koreksi terfokus sebelum keputusan diambil + umpan balik perbaikan model ke tim TI.\n🏆 Peringkat Skor TKP (5 → 1): B (5) > D (4) > E (3) > A (2) > C (1)\n• Opsi B (Skor 5 — Terbaik): Menjalankan prinsip human-in-the-loop secara paripurna: menyelamatkan kualitas kebijakan tepat waktu sekaligus mencegah bias algoritma berulang di masa depan.\n• Opsi D (Skor 4 — Sangat Kuat): Berani menjaga akurasi keputusan dengan jujur menandai bias AI kepada pimpinan, tetapi lebih kuat jika datang ke rapat sudah membawa hasil verifikasi terfokus.\n• Opsi E (Skor 3 — Cukup): Langkah masih sopan dan tertib, tetapi jangkauan solusinya parsial dan belum menjawab akar dilema.\n• Opsi A (Skor 2 — Kurang): Cenderung menunda keputusan strategis atau mengalihkan tanggung jawab secara birokratis.\n• Opsi C (Skor 1 — Terendah): Mengabaikan prinsip tata kelola ASN, transparansi, atau etika pelayanan publik."
     },
     {
       "no": 27,
@@ -969,26 +969,26 @@
     {
       "no": 41,
       "subtes": "TKP",
-      "topik": "Anti Radikalisme - Menolak Pemaksaan Kehendak atas Nama Keyakinan",
-      "soal": "Dalam sebuah forum diskusi masyarakat, seorang peserta memaksakan agar aturan umum desa hanya mengakomodasi satu golongan saja dan mengancam akan memboikot rapat jika tidak dituruti. Sikap bijak Anda sebagai fasilitator adalah...",
+      "topik": "Anti Radikalisme - Moderasi & Penanganan Narasi Eksklusif Halus [LEVEL EKSTREM]",
+      "soal": "Seorang pegawai berprestasi yang sangat diandalkan tim Anda mulai sering menyisipkan kutipan halus di rapat internal yang meragukan legitimasi aturan negara tertentu dan menyarankan rekan kerja agar mengutamakan loyalitas kelompoknya di atas prosedur dinas. Kinerjanya masih sangat baik sehingga beberapa rekan enggan menegurnya. Sebagai rekan sejawat yang peduli, sikap Anda adalah...",
       "opsi": {
-        "A": "Mengusir peserta tersebut dengan kata-kata kasar.",
-        "B": "Menegaskan dengan tenang bahwa aturan publik harus adil dan melindungi seluruh warga sesuai konstitusi.",
-        "C": "Membiarkan peserta lain saling berteriak membalasnya.",
-        "D": "Menuruti tuntutannya agar rapat cepat selesai tanpa keributan sesuai pertimbangan pribadi pada kondisi tersebut.",
-        "E": "Membubarkan rapat dan membatalkan seluruh program desa selama jam operasional kerja berlangsung sesuai pertimbangan pribadi pada kondisi tersebut."
-      },
-      "skor_opsi": {
-        "A": 2,
-        "B": 5,
-        "C": 1,
-        "D": 3,
-        "E": 4
+        "A": "Memilih fokus pada kontribusi kinerja teknisnya yang unggul selama ia belum pernah melanggar prosedur tertulis atau mengganggu target capaian proyek unit kerja.",
+        "B": "Mengajaknya berdiskusi santun empat mata untuk menegaskan kembali komitmen sumpah ASN pada NKRI dan netralitas prosedur, serta berkonsultasi bijak dengan pembina kepegawaian jika narasi tersebut tetap berulang.",
+        "C": "Meluruskan langsung dengan tenang di dalam forum rapat bahwa seluruh keputusan kerja tetap wajib berlandaskan regulasi negara, tanpa menjatuhkan prestasi pribadinya di hadapan tim.",
+        "D": "Berdiskusi terlebih dahulu dengan atasan langsung secara tertutup mengenai indikasi perubahan sikap tersebut agar pembinaan wawasan kebangsaan dapat dirancang secara menyeluruh.",
+        "E": "Mengingatkannya secara ringan seusai rapat agar memisahkan pandangan kelompok pribadi dari forum dinas supaya tidak menimbulkan salah paham di antara anggota tim lainnya."
       },
       "kunci": "B",
-      "inti_soal": "Ketegasan menjaga ruang publik demokratis dari pemaksaan kehendak.",
-      "trik_cepat": "Trik 5 Ciri Poin 5 TKP: Pilih tindakan yang tuntas, proaktif, ramah/etis, dikomunikasikan jelas, dan tidak menimbulkan masalah baru. Tegaskan prinsip keadilan konstitusional secara tenang dan inklusif.",
-      "pembahasan": "📌 Inti Pengukuran (Anti Radikalisme - Menolak Pemaksaan Kehendak atas Nama Keyakinan): Ketegasan menjaga ruang publik demokratis dari pemaksaan kehendak.\n✅ Analisis Kunci Terbaik — Opsi B (Skor 5): KepmenPANRB 674/2026 menegaskan penolakan terhadap pemaksaan kehendak atas dasar keyakinan pribadi.\n📊 Bedah Peringkat Skor Seluruh Opsi (5 → 1):\n• Opsi B (Skor 5): \"Menegaskan dengan tenang bahwa aturan publik harus adil dan melindungi s...\" — Paling tuntas, proaktif, solutif, dan menjaga integritas/etika ASN.\n• Opsi E (Skor 4): \"Membubarkan rapat dan membatalkan seluruh program desa selama jam operas...\" — Sudah berniat baik dan cukup kooperatif, namun langkah penyelesaiannya belum sekomprehensif opsi skor 5.\n• Opsi D (Skor 3): \"Menuruti tuntutannya agar rapat cepat selesai tanpa keributan sesuai per...\" — Cenderung pasif, normatif, atau menyelesaikan masalah secara setengah jalan.\n• Opsi A (Skor 2): \"Mengusir peserta tersebut dengan kata-kata kasar.\" — Kurang empatik/kurang inisiatif sehingga berpotensi menghambat kualitas layanan atau kerja sama.\n• Opsi C (Skor 1): \"Membiarkan peserta lain saling berteriak membalasnya.\" — Menghindari tanggung jawab, emosional, atau bertentangan langsung dengan kode etik ASN."
+      "skor_opsi": {
+        "A": 1,
+        "B": 5,
+        "C": 4,
+        "D": 3,
+        "E": 2
+      },
+      "inti_soal": "Deteksi dini radikalisme birokrasi pada pegawai berprestasi: prestasi kerja tidak boleh menjadi pembenaran terhadap pelemahan komitmen NKRI dan supremasi aturan negara.",
+      "trik_cepat": "Hati-hati jebakan 'pegawai berprestasi'! Skor 5 menggabungkan pendekatan dialog personal yang bermartabat + eskalasi terukur ke pembina kepegawaian bila berlanjut.",
+      "pembahasan": "📌 Inti Soal (Anti Radikalisme - Moderasi & Penanganan Narasi Eksklusif Halus [LEVEL EKSTREM]): Deteksi dini radikalisme birokrasi pada pegawai berprestasi: prestasi kerja tidak boleh menjadi pembenaran terhadap pelemahan komitmen NKRI dan supremasi aturan negara.\n🏆 Peringkat Skor TKP (5 → 1): B (5) > C (4) > D (3) > E (2) > A (1)\n• Opsi B (Skor 5 — Terbaik): Seimbang antara pembinaan persuasif yang menjaga martabat rekan dan kewaspadaan institusional melalui jalur pembinaan resmi jika benih intoleransi/anti-negara tetap mengeras.\n• Opsi C (Skor 4 — Sangat Kuat): Tegas menjaga norma forum dinas di tempat secara santun, tetapi belum membuka ruang dialog mendalam maupun mekanisme pemantauan pembinaan lanjutan.\n• Opsi D (Skor 3 — Cukup): Langkah masih sopan dan tertib, tetapi jangkauan solusinya parsial dan belum menjawab akar dilema.\n• Opsi E (Skor 2 — Kurang): Cenderung menunda keputusan strategis atau mengalihkan tanggung jawab secara birokratis.\n• Opsi A (Skor 1 — Terendah): Mengabaikan prinsip tata kelola ASN, transparansi, atau etika pelayanan publik."
     },
     {
       "no": 42,

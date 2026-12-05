@@ -273,26 +273,26 @@
     {
       "no": 12,
       "subtes": "TKP",
-      "topik": "Jejaring Kerja - Kemitraan Publik-Swasta & Komunitas",
-      "soal": "Unit kerja Anda ditugaskan menyelenggarakan kampanye literasi keuangan digital bagi pedagang pasar tradisional, namun anggaran sosialisasi yang tersedia sangat terbatas. Strategi kemitraan (networking) paling efektif yang Anda ajukan adalah...",
+      "topik": "Pelayanan Publik - Dilema Transparansi Krisis vs Kepanikan Publik [LEVEL EKSTREM]",
+      "soal": "Anda mengetahui ada celah kesalahan kalkulasi pada sistem antrean subsidi pangan daerah yang membuat sekitar 3% pendaftar berhak sempat terlewat dari daftar tahap pertama. Pengumuman baru saja tayang 15 menit lalu dan belum ada warga yang menyadari. Atasan meminta agar perbaikan dilakukan diam-diam pada tahap kedua bulan depan agar tidak memicu kegaduhan. Sikap Anda yang paling tepat adalah...",
       "opsi": {
-        "A": "Meminta sumbangan uang tunai secara paksa kepada para pedagang pasar untuk membiayai sewa tenda dan konsumsi acara selama jam operasional kerja berlangsung di lingkungan unit kerja yang sedang berjalan",
-        "B": "Membatalkan kegiatan sosialisasi tatap muka dan hanya mengunggah satu poster di situs web resmi kantor",
-        "C": "Menjalankan sosialisasi seadanya sendirian menggunakan pengeras suara keliling tanpa koordinasi dengan pengelola pasar di lingkungan unit kerja yang sedang berjalan",
-        "D": "Menggunakan dana pribadi seluruh staf unit untuk menyewa gedung hotel berbintang agar acara tetap mewah",
-        "E": "Menggandeng paguyuban pedagang pasar, perbankan daerah, dan komunitas mahasiswa melalui skema kolaborasi program edukasi bersama yang bebas konflik kepentingan"
-      },
-      "skor_opsi": {
-        "A": 1,
-        "B": 3,
-        "C": 4,
-        "D": 2,
-        "E": 5
+        "A": "Mengusulkan kepada atasan untuk segera memperbaiki sistem lalu menghubungi langsung 3% warga terdampak secara personal agar hak mereka langsung diproses tanpa menunda.",
+        "B": "Menyiapkan data rinci seluruh pendaftar yang terlewat lalu menanyakan mekanisme koreksi resmi kepada tim inspektorat sebelum mengambil langkah komunikasi publik lebih lanjut.",
+        "C": "Mengikuti arahan atasan untuk memprioritaskan 3% warga tersebut pada tahap kedua bulan depan sembari memastikan sistem kalkulasi diperbaiki agar tidak terulang di periode mendatang.",
+        "D": "Menjalankan instruksi atasan sepenuhnya tanpa mengubah pengumuman yang sudah tayang karena persentase warga terdampak masih sangat kecil dan berisiko menurunkan citra instansi.",
+        "E": "Menyampaikan data 3% warga terdampak kepada atasan dengan opsi rilis pembaruan daftar resmi hari ini agar hak warga tetap terpenuhi secara transparan dan tertib."
       },
       "kunci": "E",
-      "inti_soal": "Mengoptimalkan jejaring kerja pentahelix (pemerintah, komunitas, perbankan, akademisi) saat sumber daya terbatas.",
-      "trik_cepat": "Trik 5 Ciri Poin 5 TKP: Pilih tindakan yang tuntas, proaktif, ramah/etis, dikomunikasikan jelas, dan tidak menimbulkan masalah baru. Keterbatasan anggaran diatasi dengan sinergi kemitraan multi-pemangku kepentingan yang sah dan saling menguntungkan bagi publik (B = 5).",
-      "pembahasan": "📌 Inti Pengukuran (Jejaring Kerja - Kemitraan Publik-Swasta & Komunitas): Mengoptimalkan jejaring kerja pentahelix (pemerintah, komunitas, perbankan, akademisi) saat sumber daya terbatas.\n✅ Analisis Kunci Terbaik — Opsi E (Skor 5): Rincian Skor:\n📊 Bedah Peringkat Skor Seluruh Opsi (5 → 1):\n• Opsi E (Skor 5): \"Menggandeng paguyuban pedagang pasar, perbankan daerah, dan komunitas ma...\" — Paling tuntas, proaktif, solutif, dan menjaga integritas/etika ASN.\n• Opsi C (Skor 4): \"Menjalankan sosialisasi seadanya sendirian menggunakan pengeras suara ke...\" — Sudah berniat baik dan cukup kooperatif, namun langkah penyelesaiannya belum sekomprehensif opsi skor 5.\n• Opsi B (Skor 3): \"Membatalkan kegiatan sosialisasi tatap muka dan hanya mengunggah satu po...\" — Cenderung pasif, normatif, atau menyelesaikan masalah secara setengah jalan.\n• Opsi D (Skor 2): \"Menggunakan dana pribadi seluruh staf unit untuk menyewa gedung hotel be...\" — Kurang empatik/kurang inisiatif sehingga berpotensi menghambat kualitas layanan atau kerja sama.\n• Opsi A (Skor 1): \"Meminta sumbangan uang tunai secara paksa kepada para pedagang pasar unt...\" — Menghindari tanggung jawab, emosional, atau bertentangan langsung dengan kode etik ASN."
+      "skor_opsi": {
+        "A": 4,
+        "B": 3,
+        "C": 2,
+        "D": 1,
+        "E": 5
+      },
+      "inti_soal": "Dilema ekstrem integritas layanan publik vs instruksi atasan: melindungi hak 3% warga SEGERA secara transparan dan akuntabel tanpa melanggar hierarki koordinasi.",
+      "trik_cepat": "Skor 5 vs 4 sangat tipis! Keduanya menyelamatkan hak warga hari ini, tapi Skor 5 memadukan koordinasi atasan + transparansi rilis koreksi resmi (akuntabilitas publik penuh), bukan diam-diam.",
+      "pembahasan": "📌 Inti Soal (Pelayanan Publik - Dilema Transparansi Krisis vs Kepanikan Publik [LEVEL EKSTREM]): Dilema ekstrem integritas layanan publik vs instruksi atasan: melindungi hak 3% warga SEGERA secara transparan dan akuntabel tanpa melanggar hierarki koordinasi.\n🏆 Peringkat Skor TKP (5 → 1): E (5) > A (4) > B (3) > C (2) > D (1)\n• Opsi E (Skor 5 — Terbaik): Berani menyampaikan fakta berbasis data kepada atasan disertai solusi koreksi resmi yang transparan hari itu juga, menjaga hak warga sekaligus kredibilitas jangka panjang instansi.\n• Opsi A (Skor 4 — Sangat Kuat): Sangat solutif dan cepat menyelamatkan hak warga tanpa menunda sebulan, namun koreksi tertutup secara personal masih kurang transparan dibandingkan rilis pembaruan resmi.\n• Opsi B (Skor 3 — Cukup): Langkah masih sopan dan tertib, tetapi jangkauan solusinya parsial dan belum menjawab akar dilema.\n• Opsi C (Skor 2 — Kurang): Cenderung menunda keputusan strategis atau mengalihkan tanggung jawab secara birokratis.\n• Opsi D (Skor 1 — Terendah): Mengabaikan prinsip tata kelola ASN, transparansi, atau etika pelayanan publik."
     },
     {
       "no": 13,
@@ -849,26 +849,26 @@
     {
       "no": 36,
       "subtes": "TKP",
-      "topik": "Profesionalisme - Ketelitian & Kepatuhan SOP di Bawah Tekanan",
-      "soal": "Sebagai verifikator pencairan dana bantuan pendidikan, Anda diminta oleh salah satu koordinator lapangan untuk segera meloloskan 50 berkas penerima dalam waktu 10 menit tanpa memeriksa kelengkapan lampiran satu per satu karena acara simbolis penyerahan akan segera dimulai. Sikap profesional Anda adalah...",
+      "topik": "Profesionalisme - Dilema Loyalitas Tim vs Akuntabilitas Audit [LEVEL EKSTREM]",
+      "soal": "Menjelang audit kinerja tahunan, ketua tim Anda meminta agar dokumen bukti kegiatan yang sebenarnya terlaksana terlambat dua pekan diberi tanggal mundur agar serapan triwulan terlihat rapi, dengan alasan substansi kegiatan tetap tuntas dan demi melindungi tunjangan kinerja seluruh anggota tim. Sikap Anda adalah...",
       "opsi": {
-        "A": "Memilih 5 berkas secara acak untuk diperiksa dan menganggap 45 berkas lainnya sudah pasti benar",
-        "B": "Meloloskan semua berkas terlebih dahulu dengan syarat koordinator lapangan berjanji secara lisan akan melengkapi syaratnya bulan depan selama jam operasional kerja berlangsung",
-        "C": "Tetap menjalankan prosedur verifikasi sesuai SOP secara cepat dan cermat serta menegaskan bahwa hanya berkas yang valid yang dapat dicairkan demi akuntabilitas hukum",
-        "D": "Menolak memeriksa satu pun berkas hari itu dan meninggalkan ruangan karena merasa ditekan",
-        "E": "Langsung menandatangani persetujuan seluruh 50 berkas tanpa dibuka sama sekali agar acara simbolis berjalan meriah di lingkungan unit kerja yang sedang berjalan selama jam operasional kerja berlangsung"
-      },
-      "skor_opsi": {
-        "A": 3,
-        "B": 1,
-        "C": 5,
-        "D": 4,
-        "E": 2
+        "A": "Menyampaikan keberatan secara pribadi kepada ketua tim bahwa mengubah tanggal dokumen melanggar integritas audit, lalu mengusulkan pelaporan apa adanya sesuai tanggal riil.",
+        "B": "Meminta pertimbangan tertulis dari pejabat pengawas internal instansi mengenai batas toleransi pelaporan keterlambatan kegiatan sebelum menandatangani berkas audit tersebut.",
+        "C": "Menolak perubahan tanggal secara santun namun tegas, lalu membantu menyusun catatan penjelasan objektif mengenai kendala riil keterlambatan sebagai lampiran audit yang akuntabel.",
+        "D": "Memilih hanya menandatangani berkas bagian pekerjaan Anda yang selesai tepat waktu dan menyerahkan penandatanganan dokumen terlambat tersebut kepada ketua tim.",
+        "E": "Menyetujui penyesuaian tanggal sekali ini saja mengingat output kegiatan memang benar-benar tuntas dan tidak menimbulkan kerugian keuangan negara secara langsung."
       },
       "kunci": "C",
-      "inti_soal": "Mempertahankan standar akuntabilitas dan kepatuhan SOP meskipun didesak untuk mengambil jalan pintas.",
-      "trik_cepat": "Trik 5 Ciri Poin 5 TKP: Pilih tindakan yang tuntas, proaktif, ramah/etis, dikomunikasikan jelas, dan tidak menimbulkan masalah baru. Jangan pernah mengorbankan SOP verifikasi keuangan negara demi acara seremonial: tetap verifikasi cepat & akurat sesuai aturan (A = 5).",
-      "pembahasan": "📌 Inti Pengukuran (Profesionalisme - Ketelitian & Kepatuhan SOP di Bawah Tekanan): Mempertahankan standar akuntabilitas dan kepatuhan SOP meskipun didesak untuk mengambil jalan pintas.\n✅ Analisis Kunci Terbaik — Opsi C (Skor 5): Rincian Skor:\n📊 Bedah Peringkat Skor Seluruh Opsi (5 → 1):\n• Opsi C (Skor 5): \"Tetap menjalankan prosedur verifikasi sesuai SOP secara cepat dan cermat...\" — Paling tuntas, proaktif, solutif, dan menjaga integritas/etika ASN.\n• Opsi D (Skor 4): \"Menolak memeriksa satu pun berkas hari itu dan meninggalkan ruangan kare...\" — Sudah berniat baik dan cukup kooperatif, namun langkah penyelesaiannya belum sekomprehensif opsi skor 5.\n• Opsi A (Skor 3): \"Memilih 5 berkas secara acak untuk diperiksa dan menganggap 45 berkas la...\" — Cenderung pasif, normatif, atau menyelesaikan masalah secara setengah jalan.\n• Opsi E (Skor 2): \"Langsung menandatangani persetujuan seluruh 50 berkas tanpa dibuka sama ...\" — Kurang empatik/kurang inisiatif sehingga berpotensi menghambat kualitas layanan atau kerja sama.\n• Opsi B (Skor 1): \"Meloloskan semua berkas terlebih dahulu dengan syarat koordinator lapang...\" — Menghindari tanggung jawab, emosional, atau bertentangan langsung dengan kode etik ASN."
+      "skor_opsi": {
+        "A": 4,
+        "B": 3,
+        "C": 5,
+        "D": 2,
+        "E": 1
+      },
+      "inti_soal": "Integritas anti-manipulasi administratif (backdating) meskipun dibungkus alasan solidaritas tim dan tidak merugikan uang negara secara langsung.",
+      "trik_cepat": "Backdating dokumen = pelanggaran integritas mutlak (NO kompromi)! Skor 5 tidak hanya menolak tegas, tapi juga PROAKTIF bantu susun catatan kronologi objektif agar tim tetap akuntabel saat audit.",
+      "pembahasan": "📌 Inti Soal (Profesionalisme - Dilema Loyalitas Tim vs Akuntabilitas Audit [LEVEL EKSTREM]): Integritas anti-manipulasi administratif (backdating) meskipun dibungkus alasan solidaritas tim dan tidak merugikan uang negara secara langsung.\n🏆 Peringkat Skor TKP (5 → 1): C (5) > A (4) > B (3) > D (2) > E (1)\n• Opsi C (Skor 5 — Terbaik): Teguh menolak manipulasi tanggal sekaligus konstruktif membantu tim menghadapi audit secara jujur dengan narasi kendala yang faktual dan terukur.\n• Opsi A (Skor 4 — Sangat Kuat): Berintegritas dan tegas menolak backdating dengan komunikasi sopan, tetapi belum langsung menawarkan dukungan penyusunan narasi mitigasi audit untuk tim.\n• Opsi B (Skor 3 — Cukup): Langkah masih sopan dan tertib, tetapi jangkauan solusinya parsial dan belum menjawab akar dilema.\n• Opsi D (Skor 2 — Kurang): Cenderung menunda keputusan strategis atau mengalihkan tanggung jawab secara birokratis.\n• Opsi E (Skor 1 — Terendah): Mengabaikan prinsip tata kelola ASN, transparansi, atau etika pelayanan publik."
     },
     {
       "no": 37,

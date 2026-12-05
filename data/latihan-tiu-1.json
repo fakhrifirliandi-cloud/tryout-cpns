@@ -230,19 +230,20 @@
     {
       "no": 14,
       "subtes": "TIU",
-      "topik": "Kemampuan Numerik - Operasi Hitung Cepat Aljabar",
-      "soal": "Nilai dari:\n(2026² - 2024²) / (2025 × 4) adalah...",
+      "topik": "Numerik - Matriks Angka 3×3 Polos (Selisih Vertikal & Pengali) [LEVEL EKSTREM 2026]",
+      "soal": "Amati pola hubungan bilangan pada kotak matriks 3×3 berikut. Berapakah nilai x yang tepat?",
       "opsi": {
-        "A": "0,5",
-        "B": "1",
-        "C": "2",
-        "D": "4",
-        "E": "2025"
+        "A": "7",
+        "B": "14",
+        "C": "18",
+        "D": "11",
+        "E": "-14"
       },
       "kunci": "B",
-      "inti_soal": "Menyederhanakan selisih kuadrat a² - b² = (a + b)(a - b) tanpa menghitung kuadrat manual.",
-      "trik_cepat": "Trik Cepat TIU: Jangan pernah mengkuadratkan 2026! Pakai rumus a² - b² = (a + b)(a - b):\nPembilang = (2026 + 2024) × (2026 - 2024) = 4050 × 2 = 8100.\nPenyebut = 2025 × 4 = 8100.\nHasil = 8100 / 8100 = 1 (B).",
-      "pembahasan": "📌 Inti Soal (Kemampuan Numerik - Operasi Hitung Cepat Aljabar): Menyederhanakan selisih kuadrat a² - b² = (a + b)(a - b) tanpa menghitung kuadrat manual.\n✅ Kunci Jawaban: Opsi B — jawaban yang tepat (1) tepat. Berdasarkan identitas aljabar a² - b² = (a + b)(a - b), maka 2026² - 2024² = (2026 + 2024)(2026 - 2024) = 4050 × 2 = 8100. Dibagi dengan (2025 × 4) = 8100, diperoleh 8100 / 8100 = 1.\n🔍 Evaluasi & Eliminasi Opsi Lain:\n• Opsi A (Salah): \"0,5\" — Hasil perhitungan tidak sesuai dengan rumus/pola yang benar (pengecoh kesalahan langkah hitung atau salah baca syarat soal).\n• Opsi C (Salah): \"2\" — Hasil perhitungan tidak sesuai dengan rumus/pola yang benar (pengecoh kesalahan langkah hitung atau salah baca syarat soal).\n• Opsi D (Salah): \"4\" — Hasil perhitungan tidak sesuai dengan rumus/pola yang benar (pengecoh kesalahan langkah hitung atau salah baca syarat soal).\n• Opsi E (Salah): \"2025\" — Hasil perhitungan tidak sesuai dengan rumus/pola yang benar (pengecoh kesalahan langkah hitung atau salah baca syarat soal)."
+      "inti_soal": "Matriks angka 3×3 polos (pola vertikal): Baris 3 = (Baris 1 − Baris 2) × 2.",
+      "trik_cepat": "Cek selisih atas−tengah: Kolom 1: (4 − 7)×2 = −6. Kolom 2: (−2 − 3)×2 = −10. Kolom 3: (9 − 2)×2 = 7×2 = 14!",
+      "pembahasan": "📌 Inti Soal (Numerik - Matriks Angka 3×3 Polos (Selisih Vertikal & Pengali) [LEVEL EKSTREM 2026]): Matriks angka 3×3 polos (pola vertikal): Baris 3 = (Baris 1 − Baris 2) × 2.\n✅ Kunci Jawaban: Opsi B — Setiap kolom mengikuti pola Baris 3 = 2 × (Baris 1 − Baris 2). Kolom 1: 2 × (4 − 7) = −6. Kolom 2: 2 × (−2 − 3) = −10. Maka Kolom 3: x = 2 × (9 − 2) = 14.\n🔍 Evaluasi & Eliminasi Opsi Lain:\n• Opsi A (Salah): \"7\" — Tidak memenuhi aturan operasi pola matriks, syarat kecukupan data, atau hubungan matematis yang dibuktikan di atas.\n• Opsi C (Salah): \"18\" — Tidak memenuhi aturan operasi pola matriks, syarat kecukupan data, atau hubungan matematis yang dibuktikan di atas.\n• Opsi D (Salah): \"11\" — Tidak memenuhi aturan operasi pola matriks, syarat kecukupan data, atau hubungan matematis yang dibuktikan di atas.\n• Opsi E (Salah): \"-14\" — Tidak memenuhi aturan operasi pola matriks, syarat kecukupan data, atau hubungan matematis yang dibuktikan di atas.",
+      "svg": "<svg viewBox=\"0 0 300 206\" class=\"w-full max-w-xs mx-auto rounded-xl border border-slate-200 bg-white shadow-xs\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"24\" y=\"16\" width=\"84\" height=\"58\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"66.0\" y=\"52.0\" text-anchor=\"middle\" fill=\"#0f172a\" font-size=\"20\" font-weight=\"800\" font-family=\"sans-serif\">4</text><rect x=\"108\" y=\"16\" width=\"84\" height=\"58\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"150.0\" y=\"52.0\" text-anchor=\"middle\" fill=\"#0f172a\" font-size=\"20\" font-weight=\"800\" font-family=\"sans-serif\">-2</text><rect x=\"192\" y=\"16\" width=\"84\" height=\"58\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"234.0\" y=\"52.0\" text-anchor=\"middle\" fill=\"#0f172a\" font-size=\"20\" font-weight=\"800\" font-family=\"sans-serif\">9</text><rect x=\"24\" y=\"74\" width=\"84\" height=\"58\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"66.0\" y=\"110.0\" text-anchor=\"middle\" fill=\"#0f172a\" font-size=\"20\" font-weight=\"800\" font-family=\"sans-serif\">7</text><rect x=\"108\" y=\"74\" width=\"84\" height=\"58\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"150.0\" y=\"110.0\" text-anchor=\"middle\" fill=\"#0f172a\" font-size=\"20\" font-weight=\"800\" font-family=\"sans-serif\">3</text><rect x=\"192\" y=\"74\" width=\"84\" height=\"58\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"234.0\" y=\"110.0\" text-anchor=\"middle\" fill=\"#0f172a\" font-size=\"20\" font-weight=\"800\" font-family=\"sans-serif\">2</text><rect x=\"24\" y=\"132\" width=\"84\" height=\"58\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"66.0\" y=\"168.0\" text-anchor=\"middle\" fill=\"#0f172a\" font-size=\"20\" font-weight=\"800\" font-family=\"sans-serif\">-6</text><rect x=\"108\" y=\"132\" width=\"84\" height=\"58\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"150.0\" y=\"168.0\" text-anchor=\"middle\" fill=\"#0f172a\" font-size=\"20\" font-weight=\"800\" font-family=\"sans-serif\">-10</text><rect x=\"192\" y=\"132\" width=\"84\" height=\"58\" fill=\"#fef3c7\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"234.0\" y=\"168.0\" text-anchor=\"middle\" fill=\"#b45309\" font-size=\"22\" font-weight=\"800\" font-family=\"sans-serif\">x</text></svg>"
     },
     {
       "no": 15,
@@ -298,19 +299,19 @@
     {
       "no": 18,
       "subtes": "TIU",
-      "topik": "Kemampuan Numerik - Deret Operasi Bergantian",
-      "soal": "Perhatikan deret angka berikut:\n3, 6, 4, 8, 6, 12, 10, ...\nBilangan selanjutnya adalah...",
+      "topik": "Numerik - Kecukupan Data Jebakan Aljabar (Bilangan Negatif) [LEVEL EKSTREM 2026]",
+      "soal": "Diketahui x dan y adalah bilangan bulat bukan nol. Apakah x > y?\nPutuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.\n(1) x² > y²\n(2) y < 0",
       "opsi": {
-        "A": "8",
-        "B": "14",
-        "C": "18",
-        "D": "20",
-        "E": "24"
+        "A": "DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.",
+        "B": "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA juga cukup.",
+        "C": "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.",
+        "D": "Pernyataan (1) dan (2) tidak cukup untuk menjawab pertanyaan.",
+        "E": "Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup."
       },
       "kunci": "D",
-      "inti_soal": "Deret satu larik dengan operasi bergantian (×2 lalu -2).",
-      "trik_cepat": "Trik Cepat TIU: Cek hubungan tiap langkah:\n3 (×2) -> 6 (-2) -> 4 (×2) -> 8 (-2) -> 6 (×2) -> 12 (-2) -> 10.\nGiliran berikutnya adalah (×2): 10 × 2 = 20 (D).",
-      "pembahasan": "📌 Inti Soal (Kemampuan Numerik - Deret Operasi Bergantian): Deret satu larik dengan operasi bergantian (×2 lalu -2).\n✅ Kunci Jawaban: Opsi D — jawaban yang tepat (20) tepat. Pola deret ini berulang secara konsisten: dikali 2, kemudian dikurangi 2 (×2, -2, ×2, -2, ×2, -2). Setelah dikurangi 2 menghasilkan 10, langkah selanjutnya adalah 10 × 2 = 20.\n🔍 Evaluasi & Eliminasi Opsi Lain:\n• Opsi A (Salah): \"8\" — Hasil perhitungan tidak sesuai dengan rumus/pola yang benar (pengecoh kesalahan langkah hitung atau salah baca syarat soal).\n• Opsi B (Salah): \"14\" — Hasil perhitungan tidak sesuai dengan rumus/pola yang benar (pengecoh kesalahan langkah hitung atau salah baca syarat soal).\n• Opsi C (Salah): \"18\" — Hasil perhitungan tidak sesuai dengan rumus/pola yang benar (pengecoh kesalahan langkah hitung atau salah baca syarat soal).\n• Opsi E (Salah): \"24\" — Hasil perhitungan tidak sesuai dengan rumus/pola yang benar (pengecoh kesalahan langkah hitung atau salah baca syarat soal)."
+      "inti_soal": "Kecukupan Data jebakan tanda negatif: meski digabung (x² > y² dan y < 0), nilai x masih bisa positif (x > y) atau lebih negatif dari y (x < y).",
+      "trik_cepat": "Uji 2 contoh angka saat digabung! Ambil y = −2: (i) x = 3 → 9 > 4 (benar), x > y (YA). (ii) x = −3 → 9 > 4 (benar), tapi −3 < −2 (TIDAK). Bisa YA & TIDAK = TIDAK CUKUP!",
+      "pembahasan": "📌 Inti Soal (Numerik - Kecukupan Data Jebakan Aljabar (Bilangan Negatif) [LEVEL EKSTREM 2026]): Kecukupan Data jebakan tanda negatif: meski digabung (x² > y² dan y < 0), nilai x masih bisa positif (x > y) atau lebih negatif dari y (x < y).\n✅ Kunci Jawaban: Opsi D — Saat (1) dan (2) digabung (misal y = −2): jika x = 3 maka x² = 9 > 4 dan x > y (YA); tetapi jika x = −3 maka x² = 9 > 4 juga terpenuhi namun x < y (TIDAK). Karena tidak menghasilkan jawaban tunggal, kedua pernyataan bersama-sama tetap TIDAK CUKUP.\n🔍 Evaluasi & Eliminasi Opsi Lain:\n• Opsi A (Salah): \"DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pe...\" — Tidak memenuhi aturan operasi pola matriks, syarat kecukupan data, atau hubungan matematis yang dibuktikan di atas.\n• Opsi B (Salah): \"Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA...\" — Tidak memenuhi aturan operasi pola matriks, syarat kecukupan data, atau hubungan matematis yang dibuktikan di atas.\n• Opsi C (Salah): \"Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2)...\" — Tidak memenuhi aturan operasi pola matriks, syarat kecukupan data, atau hubungan matematis yang dibuktikan di atas.\n• Opsi E (Salah): \"Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1)...\" — Tidak memenuhi aturan operasi pola matriks, syarat kecukupan data, atau hubungan matematis yang dibuktikan di atas."
     },
     {
       "no": 19,

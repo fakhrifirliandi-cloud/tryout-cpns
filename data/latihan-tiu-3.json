@@ -264,20 +264,20 @@
     {
       "no": 16,
       "subtes": "TIU",
-      "topik": "Numerik - Deret Angka Bentuk Tabel HOTS (Kuadrat & Selisih) [TREN 2026]",
-      "soal": "Perhatikan pola bilangan pada tabel berikut. Berapakah nilai M yang tepat?",
-      "svg": "<div class=\"flex justify-center py-2\"><table class=\"border-collapse border border-slate-300 text-center text-sm font-bold bg-white\"><thead><tr class=\"bg-slate-100 text-slate-600\"><th class=\"border border-slate-300 px-5 py-2\">Kiri (A)</th><th class=\"border border-slate-300 px-5 py-2\">Tengah</th><th class=\"border border-slate-300 px-5 py-2\">Kanan (B)</th></tr></thead><tbody><tr><td class=\"border border-slate-300 px-5 py-2\">4</td><td class=\"border border-slate-300 px-5 py-2 text-blue-700\">11</td><td class=\"border border-slate-300 px-5 py-2\">5</td></tr><tr><td class=\"border border-slate-300 px-5 py-2\">6</td><td class=\"border border-slate-300 px-5 py-2 text-blue-700\">28</td><td class=\"border border-slate-300 px-5 py-2\">8</td></tr><tr><td class=\"border border-slate-300 px-5 py-2\">7</td><td class=\"border border-slate-300 px-5 py-2 bg-blue-50 text-blue-700\">M</td><td class=\"border border-slate-300 px-5 py-2\">12</td></tr></tbody></table></div>",
+      "topik": "Numerik - Matriks Angka 3×3 Polos (Selisih Horizontal × 3) [LEVEL EKSTREM 2026]",
+      "soal": "Amati pola operasi bilangan pada kotak matriks 3×3 berikut. Berapakah nilai x?",
       "opsi": {
-        "A": "33",
-        "B": "35",
-        "C": "37",
-        "D": "39",
-        "E": "41"
+        "A": "12",
+        "B": "-18",
+        "C": "18",
+        "D": "15",
+        "E": "24"
       },
       "kunci": "C",
-      "inti_soal": "Pola bilangan tabel HOTS: Tengah = A² − B.",
-      "trik_cepat": "Trik Cepat TIU: Baris 1: 4² − 5 = 11. Baris 2: 6² − 8 = 28. Baris 3: 7² − 12 = 49 − 12 = 37!.",
-      "pembahasan": "📌 Inti Soal (Numerik - Deret Angka Bentuk Tabel HOTS (Kuadrat & Selisih) [TREN 2026]): Pola bilangan tabel HOTS: Tengah = A² − B.\n✅ Kunci Jawaban: Opsi C — Aturan setiap baris adalah kuadrat bilangan kiri dikurangi bilangan kanan (A² − B). Maka M = 7² − 12 = 49 − 12 = 37.\n🔍 Evaluasi & Eliminasi Opsi Lain:\n• Opsi A (Salah): \"33\" — Hasil perhitungan tidak sesuai dengan rumus/pola yang benar (pengecoh kesalahan langkah hitung atau salah baca syarat soal).\n• Opsi B (Salah): \"35\" — Hasil perhitungan tidak sesuai dengan rumus/pola yang benar (pengecoh kesalahan langkah hitung atau salah baca syarat soal).\n• Opsi D (Salah): \"39\" — Hasil perhitungan tidak sesuai dengan rumus/pola yang benar (pengecoh kesalahan langkah hitung atau salah baca syarat soal).\n• Opsi E (Salah): \"41\" — Hasil perhitungan tidak sesuai dengan rumus/pola yang benar (pengecoh kesalahan langkah hitung atau salah baca syarat soal)."
+      "inti_soal": "Matriks angka 3×3 polos (pola horizontal): Kolom 3 = (Kolom 2 − Kolom 1) × 3.",
+      "trik_cepat": "Cek (Tengah − Kiri) × 3: Baris 1: (1 − (−2))×3 = 9. Baris 2: (−4 − 2)×3 = −18. Baris 3: (5 − (−1))×3 = 6×3 = 18!",
+      "pembahasan": "📌 Inti Soal (Numerik - Matriks Angka 3×3 Polos (Selisih Horizontal × 3) [LEVEL EKSTREM 2026]): Matriks angka 3×3 polos (pola horizontal): Kolom 3 = (Kolom 2 − Kolom 1) × 3.\n✅ Kunci Jawaban: Opsi C — Setiap baris mengikuti rumus Kolom 3 = 3 × (Kolom 2 − Kolom 1). Baris 1: 3×(1+2)=9. Baris 2: 3×(−4−2)=−18. Baris 3: x = 3×(5−(−1)) = 3×6 = 18.\n🔍 Evaluasi & Eliminasi Opsi Lain:\n• Opsi A (Salah): \"12\" — Tidak memenuhi aturan operasi pola matriks, syarat kecukupan data, atau hubungan matematis yang dibuktikan di atas.\n• Opsi B (Salah): \"-18\" — Tidak memenuhi aturan operasi pola matriks, syarat kecukupan data, atau hubungan matematis yang dibuktikan di atas.\n• Opsi D (Salah): \"15\" — Tidak memenuhi aturan operasi pola matriks, syarat kecukupan data, atau hubungan matematis yang dibuktikan di atas.\n• Opsi E (Salah): \"24\" — Tidak memenuhi aturan operasi pola matriks, syarat kecukupan data, atau hubungan matematis yang dibuktikan di atas.",
+      "svg": "<svg viewBox=\"0 0 300 206\" class=\"w-full max-w-xs mx-auto rounded-xl border border-slate-200 bg-white shadow-xs\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"24\" y=\"16\" width=\"84\" height=\"58\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"66.0\" y=\"52.0\" text-anchor=\"middle\" fill=\"#0f172a\" font-size=\"20\" font-weight=\"800\" font-family=\"sans-serif\">-2</text><rect x=\"108\" y=\"16\" width=\"84\" height=\"58\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"150.0\" y=\"52.0\" text-anchor=\"middle\" fill=\"#0f172a\" font-size=\"20\" font-weight=\"800\" font-family=\"sans-serif\">1</text><rect x=\"192\" y=\"16\" width=\"84\" height=\"58\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"234.0\" y=\"52.0\" text-anchor=\"middle\" fill=\"#0f172a\" font-size=\"20\" font-weight=\"800\" font-family=\"sans-serif\">9</text><rect x=\"24\" y=\"74\" width=\"84\" height=\"58\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"66.0\" y=\"110.0\" text-anchor=\"middle\" fill=\"#0f172a\" font-size=\"20\" font-weight=\"800\" font-family=\"sans-serif\">2</text><rect x=\"108\" y=\"74\" width=\"84\" height=\"58\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"150.0\" y=\"110.0\" text-anchor=\"middle\" fill=\"#0f172a\" font-size=\"20\" font-weight=\"800\" font-family=\"sans-serif\">-4</text><rect x=\"192\" y=\"74\" width=\"84\" height=\"58\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"234.0\" y=\"110.0\" text-anchor=\"middle\" fill=\"#0f172a\" font-size=\"20\" font-weight=\"800\" font-family=\"sans-serif\">-18</text><rect x=\"24\" y=\"132\" width=\"84\" height=\"58\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"66.0\" y=\"168.0\" text-anchor=\"middle\" fill=\"#0f172a\" font-size=\"20\" font-weight=\"800\" font-family=\"sans-serif\">-1</text><rect x=\"108\" y=\"132\" width=\"84\" height=\"58\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"150.0\" y=\"168.0\" text-anchor=\"middle\" fill=\"#0f172a\" font-size=\"20\" font-weight=\"800\" font-family=\"sans-serif\">5</text><rect x=\"192\" y=\"132\" width=\"84\" height=\"58\" fill=\"#fef3c7\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"234.0\" y=\"168.0\" text-anchor=\"middle\" fill=\"#b45309\" font-size=\"22\" font-weight=\"800\" font-family=\"sans-serif\">x</text></svg>"
     },
     {
       "no": 17,
@@ -336,19 +336,20 @@
     {
       "no": 20,
       "subtes": "TIU",
-      "topik": "Numerik - Kecukupan Data HOTS (Jebakan Persamaan Identik) [TREN 2026]",
-      "soal": "Berapakah nilai dari x?\nPutuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut:\n(1) 2x + 4y = 20\n(2) x + 2y = 10",
+      "topik": "Numerik - Matriks Angka 3×3 Polos (Jumlah Konstanta Vertikal) [LEVEL EKSTREM 2026]",
+      "soal": "Tentukan nilai x yang tepat berdasarkan pola tersembunyi pada matriks 3×3 berikut!",
       "opsi": {
-        "A": "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) saja tidak cukup.",
-        "B": "Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) saja tidak cukup.",
-        "C": "DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan saja tidak cukup.",
-        "D": "Pernyataan (1) SAJA cukup dan pernyataan (2) SAJA cukup.",
-        "E": "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan."
+        "A": "3",
+        "B": "-9",
+        "C": "5",
+        "D": "-5",
+        "E": "-3"
       },
       "kunci": "E",
-      "inti_soal": "Jebakan klasik sistem linear: dua persamaan yang sebenarnya kelipatan satu sama lain tidak dapat dieliminasi untuk mencari x tunggal!",
-      "trik_cepat": "Rumus Saku Mentor (A=Andalan 1, B=Bintang 2, C=Combo 1+2, D=Dua-duanya jago, E=Enggak cukup): Tutup (2) cek (1), lalu tutup (1) cek (2), baru gabungkan. Awas jebakan! Bagi (1) dengan 2: 2x + 4y = 20 -> x + 2y = 10 (SAMA PERSIS dengan pernyataan 2!). Karena cuma 1 persamaan untuk 2 variabel, TIDAK CUKUP -> E!.",
-      "pembahasan": "📌 Inti Soal (Numerik - Kecukupan Data HOTS (Jebakan Persamaan Identik) [TREN 2026]): Jebakan klasik sistem linear: dua persamaan yang sebenarnya kelipatan satu sama lain tidak dapat dieliminasi untuk mencari x tunggal!\n✅ Kunci Jawaban: Opsi E — Persamaan (1) 2x + 4y = 20 jika dibagi 2 menjadi x + 2y = 10, yang identik dengan persamaan (2). Jadi kita hanya memiliki satu persamaan independen untuk dua variabel, sehingga nilai x tidak dapat ditentukan (jawaban yang benar).\n🔍 Evaluasi & Eliminasi Opsi Lain:\n• Opsi A (Salah): \"Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (...\" — Tidak sesuai hasil uji 3 langkah kecukupan pernyataan (1) secara terpisah, (2) secara terpisah, maupun gabungan keduanya.\n• Opsi B (Salah): \"Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (...\" — Tidak sesuai hasil uji 3 langkah kecukupan pernyataan (1) secara terpisah, (2) secara terpisah, maupun gabungan keduanya.\n• Opsi C (Salah): \"DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU...\" — Tidak sesuai hasil uji 3 langkah kecukupan pernyataan (1) secara terpisah, (2) secara terpisah, maupun gabungan keduanya.\n• Opsi D (Salah): \"Pernyataan (1) SAJA cukup dan pernyataan (2) SAJA cukup.\" — Tidak sesuai hasil uji 3 langkah kecukupan pernyataan (1) secara terpisah, (2) secara terpisah, maupun gabungan keduanya."
+      "inti_soal": "Matriks angka 3×3 polos (invarian jumlah): jumlah ketiga bilangan di setiap kolom selalu sama dengan 6.",
+      "trik_cepat": "Kalau operasi biasa buntu, langsung JUMLAHKAN tiap kolom! Kolom 1: −4+7+3 = 6. Kolom 2: 9+(−5)+2 = 6. Kolom 3: −2+11+x = 6 → 9+x = 6 → x = −3!",
+      "pembahasan": "📌 Inti Soal (Numerik - Matriks Angka 3×3 Polos (Jumlah Konstanta Vertikal) [LEVEL EKSTREM 2026]): Matriks angka 3×3 polos (invarian jumlah): jumlah ketiga bilangan di setiap kolom selalu sama dengan 6.\n✅ Kunci Jawaban: Opsi E — Jumlah seluruh bilangan pada setiap kolom selalu konstan bernilai 6. Kolom 1: −4 + 7 + 3 = 6. Kolom 2: 9 − 5 + 2 = 6. Maka Kolom 3: −2 + 11 + x = 6 ⇒ x = −3.\n🔍 Evaluasi & Eliminasi Opsi Lain:\n• Opsi A (Salah): \"3\" — Tidak memenuhi aturan operasi pola matriks, syarat kecukupan data, atau hubungan matematis yang dibuktikan di atas.\n• Opsi B (Salah): \"-9\" — Tidak memenuhi aturan operasi pola matriks, syarat kecukupan data, atau hubungan matematis yang dibuktikan di atas.\n• Opsi C (Salah): \"5\" — Tidak memenuhi aturan operasi pola matriks, syarat kecukupan data, atau hubungan matematis yang dibuktikan di atas.\n• Opsi D (Salah): \"-5\" — Tidak memenuhi aturan operasi pola matriks, syarat kecukupan data, atau hubungan matematis yang dibuktikan di atas.",
+      "svg": "<svg viewBox=\"0 0 300 206\" class=\"w-full max-w-xs mx-auto rounded-xl border border-slate-200 bg-white shadow-xs\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"24\" y=\"16\" width=\"84\" height=\"58\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"66.0\" y=\"52.0\" text-anchor=\"middle\" fill=\"#0f172a\" font-size=\"20\" font-weight=\"800\" font-family=\"sans-serif\">-4</text><rect x=\"108\" y=\"16\" width=\"84\" height=\"58\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"150.0\" y=\"52.0\" text-anchor=\"middle\" fill=\"#0f172a\" font-size=\"20\" font-weight=\"800\" font-family=\"sans-serif\">9</text><rect x=\"192\" y=\"16\" width=\"84\" height=\"58\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"234.0\" y=\"52.0\" text-anchor=\"middle\" fill=\"#0f172a\" font-size=\"20\" font-weight=\"800\" font-family=\"sans-serif\">-2</text><rect x=\"24\" y=\"74\" width=\"84\" height=\"58\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"66.0\" y=\"110.0\" text-anchor=\"middle\" fill=\"#0f172a\" font-size=\"20\" font-weight=\"800\" font-family=\"sans-serif\">7</text><rect x=\"108\" y=\"74\" width=\"84\" height=\"58\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"150.0\" y=\"110.0\" text-anchor=\"middle\" fill=\"#0f172a\" font-size=\"20\" font-weight=\"800\" font-family=\"sans-serif\">-5</text><rect x=\"192\" y=\"74\" width=\"84\" height=\"58\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"234.0\" y=\"110.0\" text-anchor=\"middle\" fill=\"#0f172a\" font-size=\"20\" font-weight=\"800\" font-family=\"sans-serif\">11</text><rect x=\"24\" y=\"132\" width=\"84\" height=\"58\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"66.0\" y=\"168.0\" text-anchor=\"middle\" fill=\"#0f172a\" font-size=\"20\" font-weight=\"800\" font-family=\"sans-serif\">3</text><rect x=\"108\" y=\"132\" width=\"84\" height=\"58\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"150.0\" y=\"168.0\" text-anchor=\"middle\" fill=\"#0f172a\" font-size=\"20\" font-weight=\"800\" font-family=\"sans-serif\">2</text><rect x=\"192\" y=\"132\" width=\"84\" height=\"58\" fill=\"#fef3c7\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"234.0\" y=\"168.0\" text-anchor=\"middle\" fill=\"#b45309\" font-size=\"22\" font-weight=\"800\" font-family=\"sans-serif\">x</text></svg>"
     },
     {
       "no": 21,
@@ -370,19 +371,19 @@
     {
       "no": 22,
       "subtes": "TIU",
-      "topik": "Numerik - Soal Cerita HOTS (Perubahan Rata-rata saat Peserta Keluar)",
-      "soal": "Rata-rata nilai simulasi 12 peserta bimbingan adalah 78. Ketika nilai 2 peserta terendah dikeluarkan dari perhitungan, rata-rata 10 peserta yang tersisa naik menjadi 81. Berapakah rata-rata nilai 2 peserta yang dikeluarkan tersebut?",
+      "topik": "Numerik - Kecukupan Data Jebakan Pertidaksamaan [LEVEL EKSTREM 2026]",
+      "soal": "Jika a dan b adalah bilangan real, apakah ab > 0?\nPutuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.\n(1) a + b > 0\n(2) a − b > 0",
       "opsi": {
-        "A": "60",
-        "B": "63",
-        "C": "65",
-        "D": "66",
-        "E": "69"
+        "A": "Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.",
+        "B": "Pernyataan (1) dan (2) tidak cukup untuk menjawab pertanyaan.",
+        "C": "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA juga cukup.",
+        "D": "DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.",
+        "E": "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup."
       },
       "kunci": "B",
-      "inti_soal": "Menghitung selisih total nilai sebelum dan sesudah pengurangan anggota kelompok.",
-      "trik_cepat": "Trik Cepat TIU: Total awal = 12 × 78 = 936. Total sisa = 10 × 81 = 810. Selisih (2 orang) = 936 − 810 = 126 -> rata-rata = 126 / 2 = 63!.",
-      "pembahasan": "📌 Inti Soal (Numerik - Soal Cerita HOTS (Perubahan Rata-rata saat Peserta Keluar)): Menghitung selisih total nilai sebelum dan sesudah pengurangan anggota kelompok.\n✅ Kunci Jawaban: Opsi B — Jumlah nilai 12 peserta = 12 × 78 = 936. Jumlah nilai 10 peserta = 10 × 81 = 810. Total nilai 2 peserta yang dikeluarkan = 936 − 810 = 126, sehingga rata-ratanya 126 / 2 = 63.\n🔍 Evaluasi & Eliminasi Opsi Lain:\n• Opsi A (Salah): \"60\" — Hasil perhitungan tidak sesuai dengan rumus/pola yang benar (pengecoh kesalahan langkah hitung atau salah baca syarat soal).\n• Opsi C (Salah): \"65\" — Hasil perhitungan tidak sesuai dengan rumus/pola yang benar (pengecoh kesalahan langkah hitung atau salah baca syarat soal).\n• Opsi D (Salah): \"66\" — Hasil perhitungan tidak sesuai dengan rumus/pola yang benar (pengecoh kesalahan langkah hitung atau salah baca syarat soal).\n• Opsi E (Salah): \"69\" — Hasil perhitungan tidak sesuai dengan rumus/pola yang benar (pengecoh kesalahan langkah hitung atau salah baca syarat soal)."
+      "inti_soal": "Kecukupan Data pertidaksamaan: gabungan (a+b > 0 dan a−b > 0) hanya memastikan a > 0, sedangkan b bisa positif, nol, atau negatif.",
+      "trik_cepat": "Jumlahkan (1)+(2): 2a > 0 → a > 0. Tapi b bebas selama |b| < a! Uji a=5, b=1 → ab=5 > 0 (YA). Uji a=5, b=−1 → ab=−5 < 0 (TIDAK). Tidak tunggal = TIDAK CUKUP!",
+      "pembahasan": "📌 Inti Soal (Numerik - Kecukupan Data Jebakan Pertidaksamaan [LEVEL EKSTREM 2026]): Kecukupan Data pertidaksamaan: gabungan (a+b > 0 dan a−b > 0) hanya memastikan a > 0, sedangkan b bisa positif, nol, atau negatif.\n✅ Kunci Jawaban: Opsi B — Menggabungkan (1) dan (2) menghasilkan 2a > 0 (a > 0), tetapi tanda b tetap tidak pasti. Contoh: a=5, b=1 memenuhi (1) & (2) dengan ab=5 > 0 (YA); namun a=5, b=−1 juga memenuhi (1) & (2) dengan ab=−5 < 0 (TIDAK). Jadi keduanya tidak cukup.\n🔍 Evaluasi & Eliminasi Opsi Lain:\n• Opsi A (Salah): \"Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1)...\" — Tidak memenuhi aturan operasi pola matriks, syarat kecukupan data, atau hubungan matematis yang dibuktikan di atas.\n• Opsi C (Salah): \"Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA...\" — Tidak memenuhi aturan operasi pola matriks, syarat kecukupan data, atau hubungan matematis yang dibuktikan di atas.\n• Opsi D (Salah): \"DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pe...\" — Tidak memenuhi aturan operasi pola matriks, syarat kecukupan data, atau hubungan matematis yang dibuktikan di atas.\n• Opsi E (Salah): \"Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2)...\" — Tidak memenuhi aturan operasi pola matriks, syarat kecukupan data, atau hubungan matematis yang dibuktikan di atas."
     },
     {
       "no": 23,
