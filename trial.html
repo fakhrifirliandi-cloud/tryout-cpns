@@ -390,12 +390,21 @@
     function finishExam() {
       if (state.timerId) clearInterval(state.timerId);
       let twk = 0, tiu = 0, tkp = 0;
-      state.questions.forEach((q) => {
+      let correctTWK = 0, countTWK = 0, correctTIU = 0, countTIU = 0, maxPointTKP = 0, countTKP = 0;
+      const mappedAnswersByIdx = {};
+      state.questions.forEach((q, idx) => {
+        if (q.subtes === 'TWK') countTWK++;
+        else if (q.subtes === 'TIU') countTIU++;
+        else if (q.subtes === 'TKP') countTKP++;
         const ans = state.answers[q.no];
         if (!ans) return;
-        if (q.subtes === 'TWK' && ans === q.kunci) twk += 5;
-        else if (q.subtes === 'TIU' && ans === q.kunci) tiu += 5;
-        else if (q.subtes === 'TKP' && q.skor_opsi && q.skor_opsi[ans]) tkp += q.skor_opsi[ans];
+        mappedAnswersByIdx[idx] = ans;
+        if (q.subtes === 'TWK' && ans === q.kunci) { twk += 5; correctTWK++; }
+        else if (q.subtes === 'TIU' && ans === q.kunci) { tiu += 5; correctTIU++; }
+        else if (q.subtes === 'TKP' && q.skor_opsi && q.skor_opsi[ans]) {
+          tkp += q.skor_opsi[ans];
+          if (q.skor_opsi[ans] === 5) maxPointTKP++;
+        }
       });
 
       const total = twk + tiu + tkp;
@@ -417,6 +426,40 @@
       if (resHeading) {
         resHeading.textContent = state.participantName ? `Rekap Skor SKD — ${state.participantName}` : 'Rekap Skor SKD Kamu';
       }
+
+      // Simpan otomatis ke Riwayat Skor browser (agar saat member login di domain sama bisa langsung buka pembahasan tanpa mengulang)
+      try {
+        const rawHist = localStorage.getItem('cpns_skd_history_v1');
+        let histArr = [];
+        if (rawHist) {
+          const parsed = JSON.parse(rawHist);
+          if (Array.isArray(parsed)) histArr = parsed;
+        }
+        histArr.unshift({
+          pkgId: 'tryout-trial',
+          judul: 'Paket Trial Try Out SKD (110 Soal)',
+          source: 'trial_public',
+          participantName: state.participantName || '',
+          timestamp: new Date().toLocaleString('id-ID'),
+          scoreTWK: twk,
+          scoreTIU: tiu,
+          scoreTKP: tkp,
+          totalScore: total,
+          maxTotal: 550,
+          passTWK: passTwk,
+          passTIU: passTiu,
+          passTKP: passTkp,
+          passAll: passAll,
+          correctTWK: correctTWK,
+          countTWK: countTWK,
+          correctTIU: correctTIU,
+          countTIU: countTIU,
+          maxPointTKP: maxPointTKP,
+          countTKP: countTKP,
+          userAnswers: mappedAnswersByIdx
+        });
+        localStorage.setItem('cpns_skd_history_v1', JSON.stringify(histArr.slice(0, 30)));
+      } catch (e) {}
 
       // Kirim nama & skor ke Google Sheets jika GOOGLE_SCRIPT_URL sudah diisi
       if (GOOGLE_SCRIPT_URL && GOOGLE_SCRIPT_URL.startsWith('https://')) {
