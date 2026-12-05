@@ -216,6 +216,11 @@
           </div>
         </div>
 
+        <!-- DIAGNOSTIC ALERT PERSONAL BERDASARKAN SKOR -->
+        <div id="diagnosticAlertBox" class="hidden rounded-2xl p-4 sm:p-5 border text-sm leading-relaxed"></div>
+
+
+
         <!-- KARTU CTA TERKUNCI UNTUK PEMBAHASAN & TRIK MENJAWAB -->
         <div class="rounded-3xl bg-gradient-to-br from-slate-950 via-slate-900 to-blue-950 text-white p-6 sm:p-8 space-y-5 shadow-lg">
           <div class="w-14 h-14 rounded-2xl bg-amber-500/20 border border-amber-400/40 flex items-center justify-center text-amber-400">
@@ -230,7 +235,7 @@
             </p>
           </div>
           <div class="pt-1 flex flex-wrap items-center gap-4">
-            <a id="btnCtaPembahasan" href="https://lynk.id/siappns/zkr7lq1jv7wx/checkout" class="px-8 py-4 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-extrabold text-sm sm:text-base shadow-lg transition tracking-wide">
+            <a id="btnCtaPembahasan" href="https://www.siappns.my.id/paket" class="px-8 py-4 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-extrabold text-sm sm:text-base shadow-lg transition tracking-wide">
               BUKA AKSES FULL
             </a>
           </div>
@@ -262,7 +267,7 @@
 
   <script>
     // GANTI LINK INI DENGAN LINK LYNNK.ID / SOSMED / HALAMAN ORDER PEMBAHASANMU
-    const CTA_PEMBAHASAN_URL = 'https://lynk.id/siappns/zkr7lq1jv7wx/checkout';
+    const CTA_PEMBAHASAN_URL = 'https://www.siappns.my.id/paket';
 
     // TEMPEL URL WEB APP GOOGLE APPS SCRIPT DI SINI AGAR NAMA & SKOR OTOMATIS MASUK KE GOOGLE SHEETS
     const GOOGLE_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbzx_AN8XtjlLBkZM6KWYjMhqeksrC6W_-z6fG5R_RnvnvQng6NCG8sfXNHu3_Ah6e0qqw/exec';
@@ -440,6 +445,32 @@
       } else {
         overallBadge.className = 'px-4 py-2 rounded-2xl text-xs sm:text-sm font-extrabold bg-rose-100 text-rose-800 border border-rose-300';
         overallBadge.textContent = 'BELUM MEMENUHI AMBANG BATAS';
+      }
+
+      const diagBox = document.getElementById('diagnosticAlertBox');
+      if (diagBox) {
+        let diagTitle = '';
+        let diagDesc = '';
+        let diagCls = '';
+        if (!passTiu) {
+          const gapTiu = Math.max(1, 80 - tiu);
+          diagCls = 'rounded-2xl p-4 sm:p-5 border bg-rose-50 border-rose-200 text-rose-950 text-sm leading-relaxed';
+          diagTitle = `⚠️ Fokus Perbaikan Utama: Skor TIU Kamu Masih Kurang ${gapTiu} Poin dari PG 80`;
+          diagDesc = 'Mayoritas peserta Try Out gagal PG justru di subtes TIU (terutama soal berhitung cepat, deret/matriks 3×3, dan kecukupan data). Di <strong>Akses Full SIAP PNS</strong>, kamu langsung dapat <strong>Kunci Jawaban, Pembahasan Lengkap dari Nol, Trik &lt;30 Detik</strong>, serta paket latihan khusus TIU agar skor cepat menembus 100+.';
+        } else if (!passTwk || !passTkp) {
+          const weakList = [];
+          if (!passTwk) weakList.push(`TWK kurang ${65 - twk} poin dari PG 65`);
+          if (!passTkp) weakList.push(`TKP kurang ${166 - tkp} poin dari PG 166`);
+          diagCls = 'rounded-2xl p-4 sm:p-5 border bg-amber-50 border-amber-300 text-amber-950 text-sm leading-relaxed';
+          diagTitle = `⚠️ Sedikit Lagi Tembus PG! (${weakList.join(' • ')})`;
+          diagDesc = 'Peluang lulusmu sangat dekat. Buka <strong>Akses Full SIAP PNS</strong> untuk melihat bedah eliminasi opsi TWK dan perbandingan skor 5→1 TKP supaya tidak lagi terjebak opsi pengecoh yang mirip.';
+        } else {
+          diagCls = 'rounded-2xl p-4 sm:p-5 border bg-emerald-50 border-emerald-200 text-emerald-950 text-sm leading-relaxed';
+          diagTitle = `🎉 Mantap! Kamu Sudah Lolos PG (Total ${total}/550) — Saatnya Kejar Skor Aman Perangkingan 450+`;
+          diagDesc = 'Di seleksi CPNS asli, lolos PG saja belum cukup karena hanya 3× formasi terbaik yang lanjut ke SKB. Lanjutkan latihan dengan <strong>semua paket Try Out &amp; Latihan Soal Kisi-Kisi 2026/2027</strong> lengkap Trik &lt;30 Detik di Akses Full.';
+        }
+        diagBox.className = diagCls;
+        diagBox.innerHTML = `<div class="font-extrabold text-sm sm:text-base mb-1">${diagTitle}</div><p class="text-xs sm:text-sm opacity-90">${diagDesc}</p>`;
       }
 
       document.getElementById('viewTrialExam').classList.add('hidden');
