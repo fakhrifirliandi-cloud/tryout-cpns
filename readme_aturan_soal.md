@@ -1,0 +1,161 @@
+# SOP & Aturan Baku Pengembangan Bank Soal PORTAL SIAP PNS (Panduan Wajib Google Antigravity)
+
+Dokumen ini adalah **aturan baku (Source of Truth)** bagi agen AI (**Google Antigravity**) setiap kali menambah paket soal baru, memperbarui soal lama, mengaudit kualitas pembahasan, atau menyinkronkan kode portal **PORTAL SIAP PNS (`siappns.my.id`)**.
+
+**Prinsip Utama:** Kepercayaan pengguna (trust) dibangun dari **konsistensi 100%** antara teks soal, visual/tabel SVG, opsi A–E, kunci jawaban, skor TKP 1–5, pembahasan bernalar berbasis teori/regulasi, dan trik cepat. **Dilarang push atau menyatakan selesai sebelum seluruh audit forensik lulus dengan 0 error.**
+
+## 1. Peta Arsitektur Repo & Invarian Teknis (Dilarang Dilanggar)
+
+| File / Folder | Fungsi Utama | Aturan Wajib (Invarian) |
+| :--- | :--- | :--- |
+| `data/daftar-paket.json` | Daftar 20 paket portal (`14 ready`, `6 upcoming`). | Saat merilis paket baru, ubah `"status": "upcoming"` menjadi `"ready"`, perbarui `"minggu_rilis"`, `"rincian"`, dan `"deskripsi"`. |
+| `data/paket-trial-full.json` | Master Try Out Trial (110 soal) lengkap dengan pembahasan & trik cepat. | Sumber kebenaran untuk `tryout-trial` di `index.html`. |
+| `data/paket-trial-public.json` | Versi publik untuk `/trial` (lead magnet gratis). | **WAJIB** sinkron soal, opsi, kunci, `skor_opsi`, dan **`svg`** dari `paket-trial-full.json`. **DILARANG KERAS** menyertakan field `pembahasan`, `trik_cepat`, atau `inti_soal`. |
+| `data/paket-tryout-1..4.json` | Paket Try Out SKD utuh (masing-masing 110 soal). | Format objek dengan key `soal` berisi array 110 item (30 TWK, 35 TIU, 45 TKP). |
+| `data/latihan-{twk,tiu,tkp}-1..5.json` | Paket latihan fokus per subtes. | TWK = 30 soal, TIU = 35 soal, TKP = 45 soal. |
+| `index.html` | Portal utama member (Login, Dashboard, CAT, Mode Belajar, Riwayat Skor). | `const PACKAGES_META` wajib sinkron dengan `data/daftar-paket.json`. `const QUESTIONS_DB[id]` **WAJIB berupa array (`pkg["soal"]`), BUKAN objek paket utuh**. |
+| `trial.html` | Halaman Try Out Gratis publik (`/trial`). | `const EMBEDDED_TRIAL_PUBLIC` wajib sinkron dengan `data/paket-trial-public.json`. `const CTA_PEMBAHASAN_URL` tetap `https://www.siappns.my.id/paket`. |
+| `paket.html` | Halaman penawaran Paket Pintar & Paket Jenius. | Jangan ubah copywriting penawaran/harga kecuali diminta eksplisit oleh owner. |
+
+### Daftar Hal yang Dilarang Disentuh Saat Update Soal
+1. **URL Google Apps Script Aktif:** Dilarang keras menghapus, menimpa, atau mengosongkan nilai `MEMBER_AUTH_SCRIPT_URL` di `index.html` dan `GOOGLE_SCRIPT_URL` di `trial.html` yang sudah terpasang di repo produksi.
+2. **Integrasi Riwayat Skor (`localStorage`):** Pertahankan key `cpns_skd_history_v1` dan `siappns_auth_ok_v1`. Di `trial.html`, jawaban menggunakan indeks 1-based (`state.answers[q.no]`) yang **wajib** dipetakan ke 0-based (`userAnswers[idx]`) dengan `source: 'trial_public'` agar bisa langsung dibuka pembahasannya di `index.html` setelah user login.
+3. **Top Announcement Bar:** Setiap merilis paket mingguan baru, perbarui teks dan kode versi pengumuman di `index.html` (cari komentar `// UBAH KODE VERSI INI SETIAP WEEKEND SAAT UPDATE`) agar banner update muncul kembali ke member lama.
+
+## 2. Protokol Riset Tren Soal Mingguan (YouTube & Media Sosial)
+
+Sebelum membuat paket soal baru atau meng-upgrade soal lama, Antigravity **WAJIB** melakukan riset tren 7–14 hari terakhir dari ekosistem persiapan CPNS Indonesia (YouTube mentor CPNS populer seperti Viracun, Privat Al Faiz, Ping Lie, Sang Tutor, Fandi AP, Doseen, serta diskusi FR/HOTS di TikTok dan Threads):
+
+1. **Cari pola soal terbaru yang sedang ramai dibahas**, khususnya:
+   - **TWK:** Penalaran kasus implementatif (bukan hafalan pasal/tanggal mentah), batas wewenang lembaga negara, dilema integritas ASN, bela negara di era digital/ekonomi, serta bahasa Indonesia penalaran kalimat efektif & gagasan utama teks panjang.
+   - **TIU:** Variasi terbaru Deret Angka dalam Tabel/Matriks 3×3 (termasuk bilangan negatif & tanpa header kolom), Kecukupan Data (jebakan ketaksamaan kuadrat seperti $x^2 > y^2$), Perbandingan Kuantitatif 2 variabel (`P | Q`) dan 3 variabel (`P | Q | R`), Silogisme 3 premis/negasi ekuivalen, Penalaran Analitis meja/urutan kompleks, dan Figural Matriks 3×3 / Serial / Ketidaksamaan berbasis SVG bersih.
+   - **TKP:** Dilema pelayanan publik vs SOP, jejaring kerja lintas generasi, sosial budaya di lingkungan multikultural, adaptasi teknologi/AI/keamanan data di instansi, profesionalisme di bawah tekanan, dan anti-radikalisme berbasis deteksi dini & prosedural (tanpa opsi "malaikat" yang terlalu mencolok).
+2. **Aturan Orisinalitas Mutlak (Anti-Plagiasi):**
+   - **Dilarang keras** menyalin teks soal mentah dari video YouTube, PDF bimbel lain, atau unggahan media sosial.
+   - Ambil **pola jebakan, struktur logika, dan tingkat kesulitan HOTS-nya**, lalu susun ulang skenario, angka, narasi, dan pengecoh 100% orisinal.
+3. **Validasi Kurikulum Resmi (KepmenPANRB No. 674 Tahun 2026):**
+   - Gunakan istilah resmi terbaru: **`Empat Konsensus Kebangsaan`** (bukan `Pilar Negara`) dan **`Adaptasi terhadap Perkembangan TIK`** (bukan hanya `TIK`).
+   - Pastikan komposisi Try Out utuh selalu: **30 TWK (PG 65)**, **35 TIU (PG 80)**, **45 TKP (PG 166)** — total **110 soal**, durasi **100 menit**, skor maksimum **550**.
+
+## 3. Skema JSON Wajib & Aturan Anti-Bias Soal
+
+### Struktur Item JSON per Subtes
+Setiap objek di dalam array `"soal"` wajib memiliki field lengkap berikut:
+
+- **TWK & TIU:** `no` (integer berurutan mulai 1), `subtes` (`"TWK"` atau `"TIU"`), `topik` (string sesuai kisi-kisi 2026), `soal` (string jelas & bebas typo), `opsi` (objek `{"A": "...", "B": "...", "C": "...", "D": "...", "E": "..."}`), `kunci` (`"A"`–`"E"`), `inti_soal` (1 kalimat ringkas inti masalah), `trik_cepat` (rumus/pola cepat `<30 detik`), `pembahasan` (format Mentor-Based 4 bagian), dan opsional `svg` (string `<svg ...>...</svg>` valid jika soal memakai tabel/diagram/figural).
+- **TKP:** Sama dengan di atas, **wajib** ditambah `skor_opsi` (objek `{"A": 1..5, "B": 1..5, "C": 1..5, "D": 1..5, "E": 1..5}` dengan nilai 1, 2, 3, 4, 5 masing-masing muncul tepat satu kali) dan `kunci` **wajib sama persis** dengan huruf yang memiliki skor `5`.
+
+### Aturan Anti-Bias & Kualitas Konstruksi Soal
+1. **Keseimbangan Kunci Jawaban A–E:** Dalam 1 paket, distribusi huruf `A`, `B`, `C`, `D`, `E` harus seimbang (~18–22% per huruf). Hindari 3 huruf kunci yang sama muncul berturut-turut.
+2. **Panjang Opsi Seimbang (Anti-Tebak):** Opsi benar tidak boleh selalu yang paling panjang, paling sopan, atau paling klise (terutama di TWK dan TKP).
+3. **Kalibrasi TKP Realistis:** Opsi skor `5` dan skor `4` harus sama-sama terdengar positif/masuk akal, namun dibedakan secara tajam oleh **teori pelayanan/regulasi ASN** (misal: solusi sistemik & proaktif vs sekadar responsif pasif; patuh prosedur & transparan vs kompromi informal). Targetnya peserta tidak mudah mendapat skor sempurna 225 secara instan.
+4. **Ketajaman Matematika TIU:** Setiap soal hitung, deret, matriks, perbandingan kuantitatif, dan silogisme **wajib diverifikasi ulang menggunakan skrip Python (`assert`)** sebelum disimpan ke JSON. Dilarang mengira-ngira hasil hitung di kepala.
+5. **Konsistensi Visual SVG:**
+   - Jika narasi soal menyebut *"Perhatikan tabel berikut"*, *"Perhatikan gambar berikut"*, atau *"Matriks 3×3"*, field `svg` **WAJIB ada** dan berisi `<svg viewBox="...">` yang responsif (`width="100%"`, tidak terpotong di layar HP).
+   - Label di dalam SVG (misalnya `Gambar A` sampai `Gambar E`, atau kolom `P | Q | R`) harus 100% identik dengan teks di `opsi` dan `pembahasan`.
+
+## 4. Standar Pembahasan "Mentor-Based & Ramah Pemula dari Nol"
+
+Pembahasan harus terasa seperti dijelaskan langsung oleh **mentor CPNS terbaik di YouTube**: runtut, logis, membumi, berbasis teori/regulasi/matematika yang sahih, mudah dipahami pemula dari nol, dan rapi dibaca di layar HP (gunakan baris baru `\n` karena portal merender dengan `whitespace-pre-line`).
+
+### Format Wajib TIU (4 Bagian)
+```text
+1. Inti Soal:
+[Jelaskan 1-2 kalimat apa yang sebenarnya ditanyakan dan jenis polanya.]
+
+2. Alur Nalar Langkah demi Langkah:
+[Uraikan perhitungan/deduksi dari nol secara transparan. Tulis angka/rumus/premis dengan jelas sampai ketemu jawaban akhir yang persis sama dengan teks opsi kunci.]
+
+3. Jebakan Umum:
+[Jelaskan kesalahan hitung, salah baca premis, atau asumsi keliru yang paling sering membuat peserta memilih pengecoh.]
+
+4. Kunci Pola (<30 Detik):
+[Ringkasan cara mengenali pola serupa dengan cepat saat ujian CAT asli.]
+```
+
+### Format Wajib TWK (4 Bagian)
+```text
+1. Kata Kunci Kasus/Teks:
+[Sorot frasa/fakta krusial di dalam soal yang menjadi penentu arah jawaban.]
+
+2. Penjelasan Konsep Sederhana:
+[Jelaskan dasar teori, asas ketatanegaraan, nilai Pancasila/UUD 1945/Bhinneka Tunggal Ika/NKRI, atau kaidah PUEBI/EYD V dengan bahasa sederhana yang mudah dipahami pemula.]
+
+3. Bedah Eliminasi Opsi Salah:
+[Wajib membedah SEMUA 4 opsi selain kunci satu per satu, menjelaskan mengapa masing-masing salah/kurang tepat sesuai konteks soal.]
+
+4. Pegangan Pola HOTS:
+[Prinsip singkat agar peserta tidak terkecoh soal TWK penalaran serupa di ujian asli.]
+```
+
+### Format Wajib TKP (3 Bagian)
+```text
+1. Aspek & Prinsip ASN Ideal:
+[Sebutkan aspek TKP (Pelayanan Publik / Jejaring Kerja / Sosial Budaya / Adaptasi terhadap Perkembangan TIK / Profesionalisme / Anti-Radikalisme) dan prinsip utama ASN/Core Values BerAKHLAK yang diuji.]
+
+2. Bedah Perbandingan Skor (5 sampai 1):
+[Uraikan berurutan dari Skor 5 ke Skor 1, sebutkan huruf opsinya dengan akurat, dan jelaskan secara nalar mengapa opsi skor 5 mengungguli skor 4 hingga skor 1.]
+
+3. Kata Kunci Skor Tinggi vs Red Flag:
+[Daftar singkat indikator sikap bernilai tinggi vs sinyal bahaya (red flag) yang wajib dihindari di soal bertema sama.]
+```
+
+### Aturan Konsistensi Huruf Opsi (Sangat Kritis)
+- Setiap kali menyebut huruf opsi `(A)`–`(E)` di dalam `pembahasan` maupun `trik_cepat`, huruf tersebut **WAJIB 100% cocok** dengan isi teks di `opsi[huruf]` dan `kunci` (atau `skor_opsi` untuk TKP).
+- Jika opsi pernah diacak ulang (*shuffle*), seluruh referensi huruf di `kunci`, `skor_opsi`, `trik_cepat`, dan `pembahasan` wajib ikut diperbarui dan diaudit ulang.
+
+## 5. Protokol Audit & Self-Healing Soal Lama
+
+Setiap kali Antigravity diminta menambah soal baru **atau** melakukan pemeliharaan paket lama, jalankan juga **audit kualitas substansi** terhadap soal yang disentuh/diminta. Perbaiki langsung jika ditemukan salah satu cacat berikut:
+
+1. **Soal Tidak Nalar / Ambigu:** Premis tidak lengkap, terdapat lebih dari 1 jawaban benar pada TWK/TIU, atau data angka tidak konsisten.
+2. **Pembahasan Tidak Berbasis Teori / Tidak Standar Mentor:** Pembahasan terlalu pendek (`< 600` karakter), hanya mengulang teks kunci jawaban (*"Karena opsi B paling tepat"*), tidak memakai struktur 4 bagian (TWK/TIU) atau 3 bagian (TKP), atau keliru mengutip konsep/regulasi/rumus.
+3. **Trik Cepat Kosong atau Menyesatkan:** `trik_cepat` hanya basa-basi, tidak aplikatif `<30 detik`, atau menunjuk huruf opsi yang salah.
+4. **Soal Terlalu Dangkal / Ketinggalan Tren 2026:** Soal TWK hafalan mentah tanpa konteks kasus, atau soal TKP yang opsi skor 5-nya terlalu klise sehingga langsung ketebak tanpa mikir.
+5. **Visual Hilang atau Rusak:** Soal menyebut gambar/tabel tapi tidak punya `svg`, atau tag `<svg>` tidak tertutup rapi.
+
+Setiap perbaikan soal lama wajib dicatat ringkas dalam laporan akhir Antigravity (Nomor soal, nama file, masalah yang ditemukan, dan ringkasan perbaikan).
+
+## 6. Checklist & Audit Forensik Wajib Sebelum Push (Zero-Error Gate)
+
+Sebelum menyatakan tugas selesai, Antigravity **WAJIB** menjalankan skrip verifikasi Python di lokal repo untuk memastikan seluruh poin berikut **0 error**:
+
+1. **Integritas JSON & Jumlah Soal:** Semua file di `data/*.json` valid JSON; Try Out = 110 soal (`30 TWK + 35 TIU + 45 TKP`), Latihan TWK = 30, TIU = 35, TKP = 45; penomoran `no` urut `1..N` tanpa lompat/duplikat.
+2. **Validitas Kunci & Skor:**
+   - Semua soal memiliki 5 opsi lengkap (`A`–`E`) tidak kosong dan tidak duplikat.
+   - `kunci` valid (`A`–`E`). Untuk TKP, `set(skor_opsi.values()) == {1, 2, 3, 4, 5}` dan `skor_opsi[kunci] == 5`.
+3. **Audit Huruf Opsi Basi:**
+   - Cek akhir kalimat dan isi `trik_cepat` serta `pembahasan`: tidak boleh menyebut huruf selain `kunci` sebagai jawaban benar.
+   - Cek TWK Bagian 3: tepat 4 opsi salah (selain `kunci`) dibedah.
+   - Cek TKP Bagian 2: urutan skor 5→4→3→2→1 menyebut huruf opsi yang 100% identik dengan `skor_opsi`.
+4. **Audit Istilah & Kualitas Pembahasan:**
+   - 0 kemunculan istilah usang (`Pilar Negara`, label topik `TIK -` tanpa `Adaptasi terhadap Perkembangan TIK`).
+   - Semua soal di file member memiliki `inti_soal`, `trik_cepat`, dan `pembahasan` lengkap mengikuti format Mentor-Based.
+5. **Audit Visual SVG:** Setiap soal yang menyebut tabel/gambar/matriks memiliki `<svg` dan `</svg>` yang valid; label gambar cocok dengan opsi.
+6. **Sinkronisasi HTML & Keamanan Trial:**
+   - `index.html`: `PACKAGES_META` cocok dengan `data/daftar-paket.json`; setiap entri di `QUESTIONS_DB` adalah `list` (`isinstance(v, list)`), bukan `dict`; jumlah paket `ready` sesuai.
+   - `trial.html` & `data/paket-trial-public.json`: 0 field `pembahasan`, `trik_cepat`, `inti_soal`; seluruh `svg` dari `paket-trial-full.json` terbawa utuh.
+   - `MEMBER_AUTH_SCRIPT_URL` (`index.html`) dan `GOOGLE_SCRIPT_URL` (`trial.html`) tetap sama persis seperti sebelum edit (tidak terhapus/tertimpa).
+
+## 7. Template Prompt Siap Pakai untuk Google Antigravity
+
+### Prompt A — Rilis Paket Baru Mingguan (Berbasis Tren YouTube/Sosmed Terbaru)
+```text
+Baca dan patuhi 100% aturan di README_ATURAN_SOAL.md.
+Tugas minggu ini: Rilis paket [NAMA PAKET, misal: latihan-tiu-4 / tryout-skd-5].
+1. Riset dulu tren soal CPNS SKD 2026 terbaru dalam 7-14 hari terakhir yang ramai dibahas mentor CPNS di YouTube, TikTok, dan Threads.
+2. Susun soal 100% orisinal (dilarang copy-paste) sesuai KepmenPANRB No. 674/2026, lengkap dengan SVG bersih jika ada tabel/matriks/figural, serta verifikasi semua hitungan TIU dengan Python assert.
+3. Tulis pembahasan format Mentor-Based & Ramah Pemula dari Nol + trik cepat <30 detik, dengan distribusi kunci A-E seimbang.
+4. Update data/daftar-paket.json, sinkronkan PACKAGES_META, QUESTIONS_DB (wajib array pkg["soal"]), dan Top Announcement Bar di index.html tanpa menyentuh MEMBER_AUTH_SCRIPT_URL.
+5. Jalankan skrip audit forensik Python (Zero-Error Gate) sampai 0 error, lalu laporkan hasil auditnya sebelum push.
+```
+
+### Prompt B — Audit & Perbaiki Soal Lama yang Kurang Nalar / Belum Standar Mentor
+```text
+Baca dan patuhi 100% aturan di README_ATURAN_SOAL.md.
+Audit mendalam file [NAMA FILE, misal: data/paket-tryout-1.json]:
+1. Cek satu per satu apakah ada soal yang ambigu, terlalu mudah/hafalan mentah, salah hitung, atau pembahasannya kurang nalar / tidak berbasis teori / tidak sesuai standar mentor CPNS YouTube.
+2. Perbaiki langsung soal, kunci, trik_cepat, pembahasan, dan SVG yang bermasalah (pastikan kunci A-E tetap seimbang dan tidak ada huruf opsi basi).
+3. Sinkronkan ulang ke index.html (dan trial.html + paket-trial-public.json jika menyentuh paket trial, tanpa membocorkan pembahasan/trik_cepat/inti_soal dan tanpa mengubah URL Apps Script).
+4. Jalankan audit forensik Python sampai 0 error dan tampilkan tabel daftar nomor soal yang diperbaiki beserta alasannya.
+```
