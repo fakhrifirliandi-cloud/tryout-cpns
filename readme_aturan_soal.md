@@ -50,9 +50,15 @@ Setiap objek di dalam array `"soal"` wajib memiliki field lengkap berikut:
 2. **Panjang Opsi Seimbang (Anti-Tebak):** Opsi benar tidak boleh selalu yang paling panjang, paling sopan, atau paling klise (terutama di TWK dan TKP).
 3. **Kalibrasi TKP Realistis:** Opsi skor `5` dan skor `4` harus sama-sama terdengar positif/masuk akal, namun dibedakan secara tajam oleh **teori pelayanan/regulasi ASN** (misal: solusi sistemik & proaktif vs sekadar responsif pasif; patuh prosedur & transparan vs kompromi informal). Targetnya peserta tidak mudah mendapat skor sempurna 225 secara instan.
 4. **Ketajaman Matematika TIU:** Setiap soal hitung, deret, matriks, perbandingan kuantitatif, dan silogisme **wajib diverifikasi ulang menggunakan skrip Python (`assert`)** sebelum disimpan ke JSON. Dilarang mengira-ngira hasil hitung di kepala.
-5. **Konsistensi Visual SVG:**
-   - Jika narasi soal menyebut *"Perhatikan tabel berikut"*, *"Perhatikan gambar berikut"*, atau *"Matriks 3×3"*, field `svg` **WAJIB ada** dan berisi `<svg viewBox="...">` yang responsif (`width="100%"`, tidak terpotong di layar HP).
+5. **Konsistensi & Standar Visual SVG (Gaya CAT BKN Minimalis):**
+   - Jika narasi soal menyebut *"Perhatikan tabel berikut"*, *"Perhatikan gambar berikut"*, atau *"Matriks 3×3"*, field `svg` **WAJIB ada** dan berisi `<svg viewBox="...">` yang responsif (`width="100%"`, tidak terpotong di layar HP) serta valid XML (wajib escape `&lt;`, `&gt;`, `&amp;`).
    - Label di dalam SVG (misalnya `Gambar A` sampai `Gambar E`, atau kolom `P | Q | R`) harus 100% identik dengan teks di `opsi` dan `pembahasan`.
+   - **Tanpa Blok Judul Hitam/Navy di Atas Tabel:** Dilarang memasang bar/header judul berwarna gelap (hitam/navy seperti `#0f172a`/`#1e293b`) di atas tabel pada soal mana pun. Tabel cukup langsung dimulai dari baris header kolom yang bersih dan minimalis ala CAT BKN (latar terang `#f8fafc`/`#eff6ff`, garis batas tipis `#cbd5e1`).
+   - **Dilarang Membocorkan Rumus/Metode/Kunci di Visual:** Dilarang keras menulis petunjuk topik, jenis rumus, atau langkah hitung di dalam tabel maupun gambar (misalnya `(PERBANDINGAN BERBALIK NILAI)`, `12 + ? staf`, `Median Skor = 9`, `Pola Garis Lurus vs Lengkung`, atau label sudut rotasi `0°/90°/180°`).
+   - **Anti-Redundansi Visual (Hanya Tambah Jika Bernilai Tambah):**
+     - Soal cerita singkat (1–3 kalimat) yang aslinya di CAT BKN tidak memakai tabel/diagram (seperti perbandingan berbalik nilai, susul-menyusul, umur, diskon-modal, tangki keran, maupun narasi TWK singkat) **TIDAK BOLEH** diberi field `svg` tempelan — biarkan teks soal murni.
+     - Soal Kecukupan Data non-geometri atau Perbandingan Kuantitatif yang hanya mengulang narasi teks soal ke dalam kotak/tabel tanpa nilai tambah visual **DILARANG** memakai tabel redundan (kecuali format kolom `P | Q` atau `P | Q | R` murni tanpa mengulang narasi panjang).
+   - **Wajib Diagram Geometri Asli (Bukan Tabel Teks):** Soal geometri (misalnya persegi panjang `ABCD`, segitiga, lingkaran, sudut) **WAJIB** digambar sebagai diagram bangun datar SVG asli (dengan label titik sudut rapi seperti `A, B, C, D` serta tanda siku-siku/diagonal yang relevan) tanpa membocorkan angka ukuran yang sedang ditanyakan atau diuji dalam pernyataan.
 
 ## 4. Standar Pembahasan "Mentor-Based & Ramah Pemula dari Nol"
 
@@ -131,7 +137,7 @@ Sebelum menyatakan tugas selesai, Antigravity **WAJIB** menjalankan skrip verifi
 4. **Audit Istilah & Kualitas Pembahasan:**
    - 0 kemunculan istilah usang (`Pilar Negara`, label topik `TIK -` tanpa `Adaptasi terhadap Perkembangan TIK`).
    - Semua soal di file member memiliki `inti_soal`, `trik_cepat`, dan `pembahasan` lengkap mengikuti format Mentor-Based.
-5. **Audit Visual SVG:** Setiap soal yang menyebut tabel/gambar/matriks memiliki `<svg` dan `</svg>` yang valid; label gambar cocok dengan opsi.
+5. **Audit Visual SVG:** Setiap soal yang menyebut tabel/gambar/matriks memiliki `<svg` dan `</svg>` yang valid XML (`&lt;`, `&gt;`, `&amp;` ter-escape); label gambar cocok dengan opsi; **0 header blok gelap (hitam/navy)** di atas tabel; **0 spoiler rumus/metode/sudut** di dalam SVG; dan soal geometri memakai diagram bangun datar asli (bukan tabel teks).
 6. **Sinkronisasi HTML & Keamanan Trial:**
    - `index.html`: `PACKAGES_META` cocok dengan `data/daftar-paket.json`; setiap entri di `QUESTIONS_DB` adalah `list` (`isinstance(v, list)`), bukan `dict`; jumlah paket `ready` sesuai.
    - `trial.html` & `data/paket-trial-public.json`: 0 field `pembahasan`, `trik_cepat`, `inti_soal`; seluruh `svg` dari `paket-trial-full.json` terbawa utuh.
