@@ -10,7 +10,7 @@ Dokumen ini adalah **aturan baku (Source of Truth)** bagi agen AI (**Google Anti
 | :--- | :--- | :--- |
 | `data/daftar-paket.json` | Daftar 20 paket portal (`14 ready`, `6 upcoming`). | Saat merilis paket baru, ubah `"status": "upcoming"` menjadi `"ready"`, perbarui `"minggu_rilis"`, `"rincian"`, dan `"deskripsi"`. |
 | `data/paket-trial-full.json` | Master Try Out Trial (110 soal) lengkap dengan pembahasan & trik cepat. | Sumber kebenaran untuk `tryout-trial` di `index.html`. |
-| `data/paket-trial-public.json` | Versi publik untuk `/trial` (lead magnet gratis). | **WAJIB** sinkron soal, opsi, kunci, `skor_opsi`, dan **`svg`** dari `paket-trial-full.json`. **DILARANG KERAS** menyertakan field `pembahasan`, `trik_cepat`, atau `inti_soal`. |
+| `data/paket-trial-public.json` | Versi publik untuk `/trial` (lead magnet gratis). | **WAJIB** sinkron soal, opsi, kunci, `skor_opsi`, **`svg`**, dan **`opsi_svg`** dari `paket-trial-full.json`. **DILARANG KERAS** menyertakan field `pembahasan`, `trik_cepat`, atau `inti_soal`. |
 | `data/paket-tryout-1..4.json` | Paket Try Out SKD utuh (masing-masing 110 soal). | Format objek dengan key `soal` berisi array 110 item (30 TWK, 35 TIU, 45 TKP). |
 | `data/latihan-{twk,tiu,tkp}-1..5.json` | Paket latihan fokus per subtes. | TWK = 30 soal, TIU = 35 soal, TKP = 45 soal. |
 | `index.html` | Portal utama member (Login, Dashboard, CAT, Mode Belajar, Riwayat Skor). | `const PACKAGES_META` wajib sinkron dengan `data/daftar-paket.json`. `const QUESTIONS_DB[id]` **WAJIB berupa array (`pkg["soal"]`), BUKAN objek paket utuh**. |
@@ -42,7 +42,7 @@ Sebelum membuat paket soal baru atau meng-upgrade soal lama, Antigravity **WAJIB
 ### Struktur Item JSON per Subtes
 Setiap objek di dalam array `"soal"` wajib memiliki field lengkap berikut:
 
-- **TWK & TIU:** `no` (integer berurutan mulai 1), `subtes` (`"TWK"` atau `"TIU"`), `topik` (string sesuai kisi-kisi 2026), `soal` (string jelas & bebas typo), `opsi` (objek `{"A": "...", "B": "...", "C": "...", "D": "...", "E": "..."}`), `kunci` (`"A"`–`"E"`), `inti_soal` (1 kalimat ringkas inti masalah), `trik_cepat` (rumus/pola cepat `<30 detik`), `pembahasan` (format Mentor-Based 4 bagian), dan opsional `svg` (string `<svg ...>...</svg>` valid jika soal memakai tabel/diagram/figural).
+- **TWK & TIU:** `no` (integer berurutan mulai 1), `subtes` (`"TWK"` atau `"TIU"`), `topik` (string sesuai kisi-kisi 2026), `soal` (string jelas & bebas typo), `opsi` (objek `{"A": "...", "B": "...", "C": "...", "D": "...", "E": "..."}`), `kunci` (`"A"`–`"E"`), `inti_soal` (1 kalimat ringkas inti masalah), `trik_cepat` (rumus/pola cepat `<30 detik`), `pembahasan` (format Mentor-Based 4 bagian), opsional `svg` (string `<svg ...>...</svg>` valid jika soal memakai tabel/diagram/figural), dan opsional `opsi_svg` (objek `{"A": "<svg ...>", ..., "E": "<svg ...>"}` khusus soal TIU Figural yang opsinya berupa gambar terpisah).
 - **TKP:** Sama dengan di atas, **wajib** ditambah `skor_opsi` (objek `{"A": 1..5, "B": 1..5, "C": 1..5, "D": 1..5, "E": 1..5}` dengan nilai 1, 2, 3, 4, 5 masing-masing muncul tepat satu kali) dan `kunci` **wajib sama persis** dengan huruf yang memiliki skor `5`.
 
 ### Aturan Anti-Bias & Kualitas Konstruksi Soal
@@ -59,6 +59,11 @@ Setiap objek di dalam array `"soal"` wajib memiliki field lengkap berikut:
      - Soal cerita singkat (1–3 kalimat) yang aslinya di CAT BKN tidak memakai tabel/diagram (seperti perbandingan berbalik nilai, susul-menyusul, umur, diskon-modal, tangki keran, maupun narasi TWK singkat) **TIDAK BOLEH** diberi field `svg` tempelan — biarkan teks soal murni.
      - Soal Kecukupan Data non-geometri atau Perbandingan Kuantitatif yang hanya mengulang narasi teks soal ke dalam kotak/tabel tanpa nilai tambah visual **DILARANG** memakai tabel redundan (kecuali format kolom `P | Q` atau `P | Q | R` murni tanpa mengulang narasi panjang).
    - **Wajib Diagram Geometri Asli (Bukan Tabel Teks):** Soal geometri (misalnya persegi panjang `ABCD`, segitiga, lingkaran, sudut) **WAJIB** digambar sebagai diagram bangun datar SVG asli (dengan label titik sudut rapi seperti `A, B, C, D` serta tanda siku-siku/diagonal yang relevan) tanpa membocorkan angka ukuran yang sedang ditanyakan atau diuji dalam pernyataan.
+   - **Standar Opsi Gambar (`opsi_svg`) untuk Soal TIU Figural:**
+     - Untuk soal TIU Figural yang pilihan jawabannya berupa gambar terpisah (Serial, Analogi, Pencerminan/Rotasi, Matriks 3×3), **WAJIB** gunakan field `opsi_svg` bertipe objek `{"A": "<svg ...>", "B": "<svg ...>", "C": "<svg ...>", "D": "<svg ...>", "E": "<svg ...>"}` di samping tetap mengisi `opsi` teks (dipakai sebagai `aria-label`/`title` aksesibilitas serta caption pada halaman Review).
+     - `index.html` (mode ujian & review) dan `trial.html` otomatis merender `opsi_svg` sebagai grid kartu gambar A–E yang responsif dan dapat diklik langsung.
+     - **Pengecualian:** Jangan pasang `opsi_svg` jika opsi hanya berupa angka hitungan (mis. hitung kubus bertumpuk), label sisi/huruf (mis. jaring-jaring kubus), pernyataan verbal, atau jika kelima gambar A–E sudah tergabung di dalam `svg` utama soal (mis. soal ketidaksamaan gambar A–E).
+     - **Akurasi Geometri & Konsistensi:** Kelima SVG di `opsi_svg` wajib unik (tidak ada gambar ganda), valid XML (`xmlns="http://www.w3.org/2000/svg"`, `viewBox` konsisten dengan stimulus, escape `&lt;`, `&gt;`, `&amp;`), memakai palet warna/ketebalan garis yang selaras dengan `svg` stimulus, dan 100% akurat secara geometri sesuai `opsi[A..E]`, `kunci`, dan `pembahasan`.
 
 ## 4. Standar Pembahasan "Mentor-Based & Ramah Pemula dari Nol"
 
@@ -137,10 +142,10 @@ Sebelum menyatakan tugas selesai, Antigravity **WAJIB** menjalankan skrip verifi
 4. **Audit Istilah & Kualitas Pembahasan:**
    - 0 kemunculan istilah usang (`Pilar Negara`, label topik `TIK -` tanpa `Adaptasi terhadap Perkembangan TIK`).
    - Semua soal di file member memiliki `inti_soal`, `trik_cepat`, dan `pembahasan` lengkap mengikuti format Mentor-Based.
-5. **Audit Visual SVG:** Setiap soal yang menyebut tabel/gambar/matriks memiliki `<svg` dan `</svg>` yang valid XML (`&lt;`, `&gt;`, `&amp;` ter-escape); label gambar cocok dengan opsi; **0 header blok gelap (hitam/navy)** di atas tabel; **0 spoiler rumus/metode/sudut** di dalam SVG; dan soal geometri memakai diagram bangun datar asli (bukan tabel teks).
+5. **Audit Visual SVG & `opsi_svg`:** Setiap soal yang menyebut tabel/gambar/matriks memiliki `<svg` dan `</svg>` yang valid XML (`&lt;`, `&gt;`, `&amp;` ter-escape); label gambar cocok dengan opsi; **0 header blok gelap (hitam/navy)** di atas tabel; **0 spoiler rumus/metode/sudut** di dalam SVG; soal geometri memakai diagram bangun datar asli (bukan tabel teks); dan setiap `opsi_svg` memiliki tepat 5 SVG unik (`A`–`E`) yang valid XML, ber-`viewBox`, serta 100% cocok dengan `opsi`, `kunci`, dan `pembahasan`.
 6. **Sinkronisasi HTML & Keamanan Trial:**
    - `index.html`: `PACKAGES_META` cocok dengan `data/daftar-paket.json`; setiap entri di `QUESTIONS_DB` adalah `list` (`isinstance(v, list)`), bukan `dict`; jumlah paket `ready` sesuai.
-   - `trial.html` & `data/paket-trial-public.json`: 0 field `pembahasan`, `trik_cepat`, `inti_soal`; seluruh `svg` dari `paket-trial-full.json` terbawa utuh.
+   - `trial.html` & `data/paket-trial-public.json`: 0 field `pembahasan`, `trik_cepat`, `inti_soal`; seluruh `svg` dan `opsi_svg` dari `paket-trial-full.json` terbawa utuh.
    - `MEMBER_AUTH_SCRIPT_URL` (`index.html`) dan `GOOGLE_SCRIPT_URL` (`trial.html`) tetap sama persis seperti sebelum edit (tidak terhapus/tertimpa).
 
 ## 7. Template Prompt Siap Pakai untuk Google Antigravity
