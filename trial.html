@@ -329,15 +329,27 @@
       const optsContainer = document.getElementById('qOptionsContainer');
       optsContainer.innerHTML = '';
       const selected = state.answers[q.no];
+      const letters = ['A', 'B', 'C', 'D', 'E'];
+      const hasOpsiSvg = !!(q.opsi_svg && letters.every(l => q.opsi_svg[l]));
+      optsContainer.className = hasOpsiSvg
+        ? 'grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-3'
+        : 'space-y-2.5';
 
-      ['A', 'B', 'C', 'D', 'E'].forEach((letter) => {
+      letters.forEach((letter) => {
         const optText = q.opsi[letter];
         if (!optText) return;
         const isSel = selected === letter;
         const btn = document.createElement('button');
         btn.type = 'button';
-        btn.className = `w-full text-left p-3.5 rounded-xl border transition flex items-start gap-3 ${isSel ? 'border-blue-600 bg-blue-50/70 ring-1 ring-blue-600' : 'border-slate-200 bg-white hover:bg-slate-50'}`;
-        btn.innerHTML = `<span class="w-7 h-7 rounded-lg flex-shrink-0 flex items-center justify-center text-xs font-extrabold ${isSel ? 'bg-blue-600 text-white' : 'bg-slate-100 text-slate-700'}">${letter}</span><span class="text-xs sm:text-sm text-slate-800 leading-relaxed pt-0.5">${optText}</span>`;
+        if (hasOpsiSvg) {
+          btn.setAttribute('aria-label', `Opsi ${letter}: ${optText}`);
+          btn.setAttribute('title', optText);
+          btn.className = `w-full p-2.5 rounded-xl border transition flex flex-col items-center justify-center gap-2 ${isSel ? 'border-blue-600 bg-blue-50/70 ring-2 ring-blue-600' : 'border-slate-200 bg-white hover:bg-slate-50'}`;
+          btn.innerHTML = `<span class="w-7 h-7 rounded-lg flex-shrink-0 flex items-center justify-center text-xs font-extrabold self-start ${isSel ? 'bg-blue-600 text-white' : 'bg-slate-100 text-slate-700'}">${letter}</span><div class="w-full max-w-[104px] mx-auto flex items-center justify-center">${q.opsi_svg[letter]}</div>`;
+        } else {
+          btn.className = `w-full text-left p-3.5 rounded-xl border transition flex items-start gap-3 ${isSel ? 'border-blue-600 bg-blue-50/70 ring-1 ring-blue-600' : 'border-slate-200 bg-white hover:bg-slate-50'}`;
+          btn.innerHTML = `<span class="w-7 h-7 rounded-lg flex-shrink-0 flex items-center justify-center text-xs font-extrabold ${isSel ? 'bg-blue-600 text-white' : 'bg-slate-100 text-slate-700'}">${letter}</span><span class="text-xs sm:text-sm text-slate-800 leading-relaxed pt-0.5">${optText}</span>`;
+        }
         btn.addEventListener('click', () => {
           state.answers[q.no] = letter;
           renderQuestion();
