@@ -131,9 +131,7 @@
             <div class="flex flex-wrap items-center gap-2">
               <span id="qNumberBadge" class="px-3 py-1 rounded-lg bg-slate-900 text-white text-xs font-extrabold">Soal 1 / 110</span>
               <span id="qSubtesBadge" class="px-2.5 py-1 rounded-lg bg-blue-50 text-blue-700 border border-blue-200 text-xs font-bold">TWK</span>
-              <span id="qTopicLabel" class="text-xs text-slate-500 font-medium"></span>
             </div>
-            <span id="qScoringInfo" class="text-[11px] font-semibold text-slate-400">Benar +5 • Salah/Kosong 0</span>
           </div>
 
           <div id="qText" class="text-sm sm:text-base text-slate-800 leading-relaxed whitespace-pre-line font-medium"></div>
@@ -313,8 +311,6 @@
 
       document.getElementById('qNumberBadge').textContent = `Soal ${q.no} / ${state.questions.length}`;
       document.getElementById('qSubtesBadge').textContent = q.subtes;
-      document.getElementById('qTopicLabel').textContent = q.topik || '';
-      document.getElementById('qScoringInfo').textContent = q.subtes === 'TKP' ? 'Skor 1–5 per Opsi • Kosong 0' : 'Benar +5 • Salah/Kosong 0';
       document.getElementById('qText').textContent = q.soal;
 
       const svgBox = document.getElementById('qSvgContainer');
