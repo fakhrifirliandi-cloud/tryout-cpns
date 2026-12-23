@@ -95,6 +95,25 @@
     "file_json": "data/paket-tryout-4.json"
   },
   {
+    "id": "tryout-skd-5",
+    "judul": "Paket 5 Try Out SKD (110 Soal)",
+    "kategori": "tryout_utuh",
+    "subtes_label": "Simulasi Try Out • Edisi Pro HOTS 2026",
+    "minggu_rilis": "BARU • 2026",
+    "status": "ready",
+    "durasi_menit": 100,
+    "jumlah_soal": 110,
+    "ambang_batas": {
+      "TWK": 65,
+      "TIU": 80,
+      "TKP": 166,
+      "total_maks": 550
+    },
+    "rincian": "30 TWK • 35 TIU (Induktif & Matriks SVG) • 45 TKP",
+    "deskripsi": "Simulasi CAT SKD HOTS edisi ke-5 Kisi-Kisi KepmenPANRB No. 674/2026: 100% soal orisinal lengkap dengan pembahasan ala mentor, trik cepat <30 detik, opsi gambar Figural, dan kalibrasi TKP BerAKHLAK.",
+    "file_json": "data/paket-tryout-5.json"
+  },
+  {
     "id": "latihan-twk-1",
     "judul": "Latihan Bab TWK - Paket 1 (30 Soal)",
     "kategori": "latihan_bab",
