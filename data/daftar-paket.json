@@ -114,6 +114,44 @@
     "file_json": "data/paket-tryout-5.json"
   },
   {
+    "id": "tryout-skd-6",
+    "judul": "Paket 6 Try Out SKD (110 Soal)",
+    "kategori": "tryout_utuh",
+    "subtes_label": "Simulasi Try Out • Update Mingguan",
+    "minggu_rilis": "🔒 Akan Update Minggu Selanjutnya",
+    "status": "upcoming",
+    "durasi_menit": 100,
+    "jumlah_soal": 110,
+    "ambang_batas": {
+      "TWK": 65,
+      "TIU": 80,
+      "TKP": 166,
+      "total_maks": 550
+    },
+    "rincian": "30 TWK • 35 TIU • 45 TKP (Segera Rilis)",
+    "deskripsi": "Slot Simulasi Try Out SKD Paket 6 edisi HOTS Kisi-Kisi 2026. Akan dibuka otomatis pada jadwal update mingguan berikutnya.",
+    "file_json": "data/paket-tryout-6.json"
+  },
+  {
+    "id": "tryout-skd-7",
+    "judul": "Paket 7 Try Out SKD (110 Soal)",
+    "kategori": "tryout_utuh",
+    "subtes_label": "Simulasi Try Out • Update Mingguan",
+    "minggu_rilis": "🔒 Akan Update Minggu Selanjutnya",
+    "status": "upcoming",
+    "durasi_menit": 100,
+    "jumlah_soal": 110,
+    "ambang_batas": {
+      "TWK": 65,
+      "TIU": 80,
+      "TKP": 166,
+      "total_maks": 550
+    },
+    "rincian": "30 TWK • 35 TIU • 45 TKP (Segera Rilis)",
+    "deskripsi": "Slot Simulasi Try Out SKD Paket 7 edisi pemantapan HOTS Kisi-Kisi 2026. Akan dibuka otomatis pada jadwal update mingguan berikutnya.",
+    "file_json": "data/paket-tryout-7.json"
+  },
+  {
     "id": "latihan-twk-1",
     "judul": "Latihan Bab TWK - Paket 1 (30 Soal)",
     "kategori": "latihan_bab",
@@ -325,5 +363,83 @@
     "rincian": "45 Soal TKP HOTS Pemantapan (Skor 1–5)",
     "deskripsi": "Latihan pemantapan 45 soal TKP HOTS edisi ke-5 berpola kasus ASN modern (UU PDP, AI human-in-the-loop, moderasi beragama, & value for money) lengkap skor 1–5 tiap opsi.",
     "file_json": "data/latihan-tkp-5.json"
+  },
+  {
+    "id": "latihan-twk-6",
+    "judul": "Latihan Bab TWK - Paket 6 (30 Soal)",
+    "kategori": "latihan_bab",
+    "subtes_label": "TWK (Wawasan Kebangsaan)",
+    "minggu_rilis": "🔒 Akan Update Minggu Selanjutnya",
+    "status": "upcoming",
+    "durasi_menit": 30,
+    "jumlah_soal": 30,
+    "rincian": "30 Soal TWK (Segera Rilis)",
+    "deskripsi": "Slot latihan TWK Paket 6 edisi lanjutan Kisi-Kisi 2026. Akan dibuka otomatis pada jadwal update mingguan berikutnya.",
+    "file_json": "data/latihan-twk-6.json"
+  },
+  {
+    "id": "latihan-twk-7",
+    "judul": "Latihan Bab TWK - Paket 7 (30 Soal)",
+    "kategori": "latihan_bab",
+    "subtes_label": "TWK (Wawasan Kebangsaan)",
+    "minggu_rilis": "🔒 Akan Update Minggu Selanjutnya",
+    "status": "upcoming",
+    "durasi_menit": 30,
+    "jumlah_soal": 30,
+    "rincian": "30 Soal TWK (Segera Rilis)",
+    "deskripsi": "Slot latihan TWK Paket 7 edisi pemantapan Kisi-Kisi 2026. Akan dibuka otomatis pada jadwal update mingguan berikutnya.",
+    "file_json": "data/latihan-twk-7.json"
+  },
+  {
+    "id": "latihan-tiu-6",
+    "judul": "Latihan Bab TIU - Paket 6 (35 Soal)",
+    "kategori": "latihan_bab",
+    "subtes_label": "TIU (Intelegensia Umum)",
+    "minggu_rilis": "🔒 Akan Update Minggu Selanjutnya",
+    "status": "upcoming",
+    "durasi_menit": 35,
+    "jumlah_soal": 35,
+    "rincian": "35 Soal TIU (Segera Rilis)",
+    "deskripsi": "Slot latihan TIU Paket 6 edisi lanjutan Kisi-Kisi 2026. Akan dibuka otomatis pada jadwal update mingguan berikutnya.",
+    "file_json": "data/latihan-tiu-6.json"
+  },
+  {
+    "id": "latihan-tiu-7",
+    "judul": "Latihan Bab TIU - Paket 7 (35 Soal)",
+    "kategori": "latihan_bab",
+    "subtes_label": "TIU (Intelegensia Umum)",
+    "minggu_rilis": "🔒 Akan Update Minggu Selanjutnya",
+    "status": "upcoming",
+    "durasi_menit": 35,
+    "jumlah_soal": 35,
+    "rincian": "35 Soal TIU (Segera Rilis)",
+    "deskripsi": "Slot latihan TIU Paket 7 edisi pemantapan Kisi-Kisi 2026. Akan dibuka otomatis pada jadwal update mingguan berikutnya.",
+    "file_json": "data/latihan-tiu-7.json"
+  },
+  {
+    "id": "latihan-tkp-6",
+    "judul": "Latihan Bab TKP - Paket 6 (45 Soal)",
+    "kategori": "latihan_bab",
+    "subtes_label": "TKP (Karakteristik Pribadi)",
+    "minggu_rilis": "🔒 Akan Update Minggu Selanjutnya",
+    "status": "upcoming",
+    "durasi_menit": 40,
+    "jumlah_soal": 45,
+    "rincian": "45 Soal TKP (Segera Rilis)",
+    "deskripsi": "Slot latihan TKP Paket 6 edisi lanjutan Kisi-Kisi 2026. Akan dibuka otomatis pada jadwal update mingguan berikutnya.",
+    "file_json": "data/latihan-tkp-6.json"
+  },
+  {
+    "id": "latihan-tkp-7",
+    "judul": "Latihan Bab TKP - Paket 7 (45 Soal)",
+    "kategori": "latihan_bab",
+    "subtes_label": "TKP (Karakteristik Pribadi)",
+    "minggu_rilis": "🔒 Akan Update Minggu Selanjutnya",
+    "status": "upcoming",
+    "durasi_menit": 40,
+    "jumlah_soal": 45,
+    "rincian": "45 Soal TKP (Segera Rilis)",
+    "deskripsi": "Slot latihan TKP Paket 7 edisi pemantapan Kisi-Kisi 2026. Akan dibuka otomatis pada jadwal update mingguan berikutnya.",
+    "file_json": "data/latihan-tkp-7.json"
   }
 ]
