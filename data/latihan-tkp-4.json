@@ -1,0 +1,1090 @@
+{
+  "id": "latihan-tkp-4",
+  "judul": "Latihan Bab TKP - Paket 4 (45 Soal)",
+  "kategori": "latihan_bab",
+  "deskripsi": "Latihan fokus 45 soal TKP HOTS Kisi-Kisi KepmenPANRB No. 674/2026 Edisi 4: Pelayanan Publik, Jejaring Kerja, Sosial Budaya, Adaptasi terhadap Perkembangan TIK, Profesionalisme, & Anti-Radikalisme lengkap dengan bedah skor 5→1.",
+  "durasi_menit": 40,
+  "jumlah_soal": 45,
+  "soal": [
+    {
+      "no": 1,
+      "subtes": "TKP",
+      "topik": "Pelayanan Publik - Salah Alamat Layanan Warga di Gedung Terpadu",
+      "soal": "Seorang warga datang ke loket Anda dengan wajah lelah setelah antre cukup lama untuk mengurus surat rekomendasi usaha, tetapi ternyata layanan tersebut berada di gedung dinas sebelah yang berjarak dua blok. Tindakan paling tepat yang Anda lakukan adalah...",
+      "opsi": {
+        "A": "Memberi tahu warga tersebut secara sopan bahwa ia salah masuk gedung dan mengarahkannya menuju pintu keluar ke arah dinas sebelah.",
+        "B": "Meminta maaf atas ketidaknyamanannya, membantu mengecek kesiapan berkas serta menjelaskan lokasi dinas tujuan, lalu membantu menghubungi petugas di sana bila memungkinkan.",
+        "C": "Menyampaikan singkat bahwa loket ini bukan tempat pengurusan izin usaha dan memintanya membaca papan petunjuk gedung di halaman depan secara teliti.",
+        "D": "Menjelaskan dengan ramah bahwa layanan tersebut berada di gedung dinas sebelah serta menunjukkan arah jalan dan daftar persyaratan berkasnya secara lengkap agar ia tidak kebingungan lagi.",
+        "E": "Meminta petugas keamanan di lobi untuk mengantar atau menjelaskan alamat dinas yang benar agar antrean loket saya segera berjalan kembali."
+      },
+      "kunci": "B",
+      "skor_opsi": {
+        "B": 5,
+        "D": 4,
+        "A": 3,
+        "E": 2,
+        "C": 1
+      },
+      "inti_soal": "Memberikan pelayanan publik berempati dan solutif meski permohonan warga berada di luar unit loket sendiri.",
+      "trik_cepat": "Warga salah loket/gedung = JANGAN usir dingin! Beri empati + cek syarat berkas + arahkan jelas & koordinasikan bila memungkinkan (Kunci terbaik: Opsi B).",
+      "pembahasan": "1. Aspek & Prinsip ASN Ideal:\nAspek Pelayanan Publik (Salah Alamat Layanan Warga di Gedung Terpadu). Core Values Berorientasi Pelayanan menuntut ASN menjadi wajah ramah negara secara utuh tanpa sekat ego antarunit; warga yang salah alamat tetap berhak mendapat panduan tuntas dan empatik.\n\n2. Bedah Perbandingan Skor (5 sampai 1):\nUrutan Skor: B (5) > D (4) > A (3) > E (2) > C (1)\n• Opsi B (Skor 5): Berempati tinggi, proaktif membantu memastikan berkas warga sudah lengkap sebelum berpindah gedung, serta memfasilitasi koordinasi antarunit agar warga tidak bolak-balik.\n• Opsi D (Skor 4): Sudah ramah dan informatif membantu kelengkapan awal warga, namun belum membantu memastikan ketersediaan layanan di dinas tujuan.\n• Opsi A (Skor 3): Sopan secara minimal, tetapi kurang membantu memeriksa kesiapan berkas warga sehingga berisiko warga kembali kecewa di lokasi berikutnya.\n• Opsi E (Skor 2): Cenderung mengalihkan sepenuhnya tanggung jawab informasi layanan kepada petugas keamanan tanpa memberi panduan awal yang memadai.\n• Opsi C (Skor 1): Dingin, kaku, tidak berempati, dan menyalahkan warga yang sudah lelah mengantre.\n\n3. Kata Kunci Skor Tinggi vs Red Flag:\nSkor Tinggi: empati tulus, jelaskan lokasi & syarat rinci, bantu koordinasi. Red Flag: menyuruh baca papan sendiri, menolak dingin."
+    },
+    {
+      "no": 2,
+      "subtes": "TKP",
+      "topik": "Pelayanan Publik - Pemohon Membutuhkan Dokumen Darurat untuk Keperluan Medis",
+      "soal": "Seorang warga datang tergesa-gesa mengurus pembaruan data kependudukan karena data anaknya yang sedang dirawat di rumah sakit belum sinkron dengan sistem jaminan kesehatan. Seluruh syarat administrasi dasarnya lengkap, tetapi antrean pencetakan fisik masih panjang. Langkah paling tepat Anda adalah...",
+      "opsi": {
+        "A": "Menegaskan bahwa seluruh pemohon wajib menunggu urutan antrean normal tanpa pengecualian apa pun termasuk alasan perawatan rumah sakit.",
+        "B": "Memverifikasi kelengkapan berkasnya dengan cepat dan segera berkoordinasi dengan kepala loket untuk memintakan persetujuan percepatan antrean darurat medis agar ia merasa lebih tenang.",
+        "C": "Memverifikasi berkasnya segera, menggunakan prosedur layanan darurat kemanusiaan sesuai SOP instansi, dan membantu menerbitkan bukti sinkronisasi digital tercepat.",
+        "D": "Mencatat berkasnya dalam daftar antrean reguler sambil berjanji memprioritaskan pencetakannya begitu seluruh antrean sebelumnya selesai diproses.",
+        "E": "Menyarankan warga tersebut mengurus sendiri melalui aplikasi daring dari rumah sakit agar tidak perlu menunggu antrean cetak fisik di kantor."
+      },
+      "kunci": "C",
+      "skor_opsi": {
+        "C": 5,
+        "B": 4,
+        "D": 3,
+        "E": 2,
+        "A": 1
+      },
+      "inti_soal": "Menerapkan ketanggapan kemanusiaan dalam koridor prosedur layanan darurat resmi (SOP).",
+      "trik_cepat": "Darurat medis/kemanusiaan + syarat lengkap = pakai jalur darurat sesuai SOP + bantu sinkronisasi digital tercepat! (Kunci terbaik: Opsi C).",
+      "pembahasan": "1. Aspek & Prinsip ASN Ideal:\nAspek Pelayanan Publik (Pemohon Membutuhkan Dokumen Darurat untuk Keperluan Medis). Pelayanan publik yang cekatan dan solutif (Berorientasi Pelayanan) menempatkan keselamatan jiwa masyarakat sebagai prioritas melalui mekanisme layanan darurat resmi, bukan memotong antrean secara liar.\n\n2. Bedah Perbandingan Skor (5 sampai 1):\nUrutan Skor: C (5) > B (4) > D (3) > E (2) > A (1)\n• Opsi C (Skor 5): Tanggap terhadap kedaruratan kemanusiaan tanpa melanggar aturan, memanfaatkan prosedur layanan darurat resmi dan kanal digital agar keselamatan pasien segera tertangani.\n• Opsi B (Skor 4): Tertib secara hierarki dan berempati tinggi pada urgensi medis, meski sedikit lebih lambat bila SOP layanan darurat sudah memberi kewenangan langsung bagi petugas.\n• Opsi D (Skor 3): Kurang peka terhadap kondisi darurat kesehatan yang menyangkut keselamatan jiwa warga.\n• Opsi E (Skor 2): Melepas tanggung jawab pendampingan di saat warga sedang panik menghadapi keadaan darurat keluarga.\n• Opsi A (Skor 1): Birokratis kaku yang mengabaikan asas kemanusiaan dan mekanisme layanan darurat resmi.\n\n3. Kata Kunci Skor Tinggi vs Red Flag:\nSkor Tinggi: verifikasi cepat, jalur darurat sesuai SOP, solusi digital instan. Red Flag: kaku menolak kondisi darurat medis, menyuruh urus sendiri."
+    },
+    {
+      "no": 3,
+      "subtes": "TKP",
+      "topik": "Pelayanan Publik - Menjaga Kualitas Layanan bagi Pemohon Berpenampilan Sederhana",
+      "soal": "Saat loket sedang ramai, datang dua pemohon berturut-turut: seorang warga berpakaian lusuh sandal jepit yang datang lebih awal, dan seorang pengusaha berpakaian rapi yang datang lima menit kemudian lalu langsung mendekat ke meja Anda menanyakan apakah berkasnya bisa dicek cepat. Sikap paling tepat Anda adalah...",
+      "opsi": {
+        "A": "Menjelaskan singkat kepada pemohon kedua agar mengambil nomor antrean terlebih dahulu tanpa perlu menyapa warga pertama yang sedang menunggu.",
+        "B": "Mengecek sekilas kelengkapan berkas pengusaha tersebut selama satu menit terlebih dahulu agar ia segera tenang sebelum melayani warga pertama.",
+        "C": "Melayani pengusaha tersebut lebih dahulu karena berkas usahanya tampak lebih rumit dan bernilai ekonomi besar bagi daerah.",
+        "D": "Melayani warga yang datang lebih awal terlebih dahulu dengan ramah dan setara, serta mempersilakan pemohon kedua menunggu antrean dengan santun.",
+        "E": "Tetap memproses berkas warga pertama sesuai urutan antrean sambil meminta rekan di meja informasi menjelaskan alur antrean kepada pemohon kedua."
+      },
+      "kunci": "D",
+      "skor_opsi": {
+        "D": 5,
+        "E": 4,
+        "A": 3,
+        "B": 2,
+        "C": 1
+      },
+      "inti_soal": "Menegakkan prinsip nondiskriminasi dan kesetaraan pelayanan publik tanpa memandang status sosial.",
+      "trik_cepat": "Semua warga setara di hadapan loket negara! Layani sesuai urutan antrean dengan keramahan yang sama persis tanpa memandang penampilan! (Kunci terbaik: Opsi D).",
+      "pembahasan": "1. Aspek & Prinsip ASN Ideal:\nAspek Pelayanan Publik (Menjaga Kualitas Layanan bagi Pemohon Berpenampilan Sederhana). UU No. 25 Tahun 2009 tentang Pelayanan Publik menegaskan asas persamaan perlakuan dan tidak diskriminatif. Setiap warga negara berhak atas keramahan dan kecepatan layanan yang setara.\n\n2. Bedah Perbandingan Skor (5 sampai 1):\nUrutan Skor: D (5) > E (4) > A (3) > B (2) > C (1)\n• Opsi D (Skor 5): Menegakkan asas keadilan, nondiskriminasi, dan kesamaan martabat seluruh warga negara secara santun tanpa memandang status sosial.\n• Opsi E (Skor 4): Sudah adil mendahulukan pemohon pertama, tetapi kurang langsung mengomunikasikan kejelasan antrean secara ramah kepada pemohon kedua.\n• Opsi A (Skor 3): Sudah menegakkan urutan antrean, namun pelayanan terasa kaku dan kurang menghadirkan keramahan yang setara.\n• Opsi B (Skor 2): Meski singkat, mendahulukan pemohon yang datang belakangan mencederai asas keadilan antrean dan menyinggung perasaan warga pertama.\n• Opsi C (Skor 1): Diskriminatif berdasarkan status sosial ekonomi dan melanggar langsung asas persamaan perlakuan UU Pelayanan Publik.\n\n3. Kata Kunci Skor Tinggi vs Red Flag:\nSkor Tinggi: urutan adil, keramahan setara bagi semua status sosial, santun ke semua pihak. Red Flag: mendahulukan orang berpakaian rapi/kaya, cek sekilas potong antrean."
+    },
+    {
+      "no": 4,
+      "subtes": "TKP",
+      "topik": "Pelayanan Publik - Kesalahan Cetak Data pada Dokumen yang Sudah Diterima Warga",
+      "soal": "Seorang warga kembali ke loket dalam keadaan kecewa karena terdapat salah ketik satu huruf pada nama belakang di surat keterangan yang baru saja dicetak oleh unit Anda kemarin, sehingga berkasnya ditolak bank. Tindakan paling tepat yang Anda lakukan adalah...",
+      "opsi": {
+        "A": "Meminta maaf atas kesalahan ketik tersebut lalu segera mencetak ulang surat keterangan yang benar secara gratis agar warga bisa langsung kembali ke bank.",
+        "B": "Menyampaikan bahwa warga seharusnya memeriksa sendiri setiap huruf pada dokumen sebelum meninggalkan loket kemarin sehingga perbaikan dikenai antrean normal.",
+        "C": "Meminta warga mengambil nomor antrean perbaikan baru dan menunggu giliran bersama pemohon layanan hari ini agar sistem antrean tetap tertib.",
+        "D": "Memeriksa arsip formulir pendaftaran kemarin terlebih dahulu untuk memastikan apakah kesalahan ketik berasal dari petugas atau tulisan tangan warga.",
+        "E": "Meminta maaf dengan tulus, langsung mencetak ulang surat bebas biaya tanpa antre ulang, dan memperketat pengecekan ganda."
+      },
+      "kunci": "E",
+      "skor_opsi": {
+        "E": 5,
+        "A": 4,
+        "D": 3,
+        "C": 2,
+        "B": 1
+      },
+      "inti_soal": "Mengambil tanggung jawab penuh atas kesalahan layanan internal dengan perbaikan cepat dan pencegahan berulang.",
+      "trik_cepat": "Salah ketik dari instansi = Minta maaf tulus + Cetak ulang segera GRATIS tanpa antre ulang + Perketat double-check! (Kunci terbaik: Opsi E).",
+      "pembahasan": "1. Aspek & Prinsip ASN Ideal:\nAspek Pelayanan Publik (Kesalahan Cetak Data pada Dokumen yang Sudah Diterima Warga). Akuntabilitas dalam pelayanan publik berarti instansi menanggung koreksi atas kekeliruan internal secara cepat, tanpa biaya tambahan, dan tanpa menghukum warga dengan antrean ulang.\n\n2. Bedah Perbandingan Skor (5 sampai 1):\nUrutan Skor: E (5) > A (4) > D (3) > C (2) > B (1)\n• Opsi E (Skor 5): Bertanggung jawab penuh atas kesalahan instansi, langsung menuntaskan hak warga tanpa membebani antrean ulang, sekaligus memperbaiki sistem kontrol mutu internal.\n• Opsi A (Skor 4): Sangat responsif dan solutif bagi warga tersebut, hanya sedikit belum menyertakan langkah perbaikan sistemik pengecekan ganda agar tidak terulang.\n• Opsi D (Skor 3): Terlalu fokus mencari siapa yang salah terlebih dahulu sebelum menunjukkan empati dan solusi cepat bagi warga yang kecewa.\n• Opsi C (Skor 2): Membebani warga mengantre ulang atas kesalahan yang berasal dari pihak instansi sendiri.\n• Opsi B (Skor 1): Defensif, menyalahkan masyarakat atas kelalaian petugas, dan merusak kepercayaan publik.\n\n3. Kata Kunci Skor Tinggi vs Red Flag:\nSkor Tinggi: minta maaf tulus, perbaikan cepat tanpa antre ulang, evaluasi double-check. Red Flag: menyalahkan warga tidak cek kemarin, suruh antre dari awal."
+    },
+    {
+      "no": 5,
+      "subtes": "TKP",
+      "topik": "Pelayanan Publik - Transparansi Biaya & Estimasi Waktu Layanan (Maklumat Pelayanan)",
+      "soal": "Beberapa warga yang baru pertama kali mengurus izin kerap ragu dan bertanya berbisik apakah perlu menyiapkan 'uang pelicin' agar dokumen mereka selesai dalam tiga hari kerja sesuai standar. Sebagai petugas layanan garis depan, respons paling tepat Anda adalah...",
+      "opsi": {
+        "A": "Menegaskan dengan ramah bahwa layanan bebas pungli sesuai tarif resmi dan standar tiga hari kerja, sambil menunjukkan papan maklumat serta kanal lacak berkas.",
+        "B": "Menjelaskan dengan sopan bahwa tidak ada biaya tambahan di luar tarif resmi dan meyakinkan warga bahwa berkasnya pasti selesai dalam tiga hari kerja sesuai ketentuan yang berlaku di instansi.",
+        "C": "Tersenyum saja lalu mengalihkan pembicaraan ke kelengkapan berkas tanpa menjawab tegas pertanyaan mengenai uang pelicin tersebut.",
+        "D": "Menunjuk papan tarif resmi di dinding ruang tunggu agar warga membacanya sendiri dan memahami bahwa instansi tidak memungut biaya tambahan.",
+        "E": "Menyampaikan bahwa secara resmi gratis, tetapi jika warga ingin memberikan ucapan terima kasih sukarela kepada petugas hal itu terserah pemohon."
+      },
+      "kunci": "A",
+      "skor_opsi": {
+        "A": 5,
+        "B": 4,
+        "D": 3,
+        "C": 2,
+        "E": 1
+      },
+      "inti_soal": "Membangun transparansi biaya, kepastian waktu, dan edukasi antipungli langsung kepada masyarakat.",
+      "trik_cepat": "Warga tanya 'uang pelicin' = Tegas ramah katakan BEBAS PUNGLI + tunjukkan maklumat tarif/waktu resmi + kanal lacak status berkas! (Kunci terbaik: Opsi A).",
+      "pembahasan": "1. Aspek & Prinsip ASN Ideal:\nAspek Pelayanan Publik (Transparansi Biaya & Estimasi Waktu Layanan (Maklumat Pelayanan)). Keterbukaan standar pelayanan (biaya, waktu, alur) adalah senjata utama mencegah pungli dan calo. Petugas garis depan wajib mengedukasi warga dengan ramah, tegas, dan transparan.\n\n2. Bedah Perbandingan Skor (5 sampai 1):\nUrutan Skor: A (5) > B (4) > D (3) > C (2) > E (1)\n• Opsi A (Skor 5): Membangun kepercayaan publik melalui transparansi penuh, menolak tegas pungli, dan memberi kepastian layanan yang dapat dipantau mandiri oleh warga.\n• Opsi B (Skor 4): Sudah jujur dan menenangkan warga terhadap praktik pungli, namun belum menunjukkan instrumen transparansi seperti maklumat pelayanan atau fitur pelacakan berkas.\n• Opsi D (Skor 3): Informasi benar, tetapi cara penyampaian terasa dingin dan kurang membangun rasa aman bagi pemohon baru.\n• Opsi C (Skor 2): Sikap ambigu yang justru dapat disalahartikan warga seolah-olah praktik uang pelicin masih dimungkinkan.\n• Opsi E (Skor 1): Membuka celah pungli dan gratifikasi yang melanggar hukum serta meruntuhkan Zona Integritas.\n\n3. Kata Kunci Skor Tinggi vs Red Flag:\nSkor Tinggi: tegas ramah bebas pungli, tunjukkan maklumat & lacak status. Red Flag: jawaban ambigu, buka celah 'ucapan terima kasih sukarela'."
+    },
+    {
+      "no": 6,
+      "subtes": "TKP",
+      "topik": "Pelayanan Publik - Menghadapi Lonjakan Antrean Mendadak Saat Rekan Berhalangan",
+      "soal": "Pada hari Senin pagi, dua dari empat petugas loket tidak dapat masuk karena sakit mendadak, padahal jumlah pemohon yang hadir melonjak jauh di atas rata-rata harian. Antrean mulai mengular hingga luar ruangan. Tindakan paling tepat yang Anda lakukan adalah...",
+      "opsi": {
+        "A": "Tetap melayani dengan ritme santai seperti biasa karena kekurangan petugas adalah tanggung jawab pimpinan, bukan kesalahan saya.",
+        "B": "Segera melaporkan kekurangan petugas kepada kepala unit untuk meminta bantuan personel dari bagian administrasi sambil tetap melayani antrean dengan cepat agar warga tidak terlalu lama menunggu.",
+        "C": "Bekerja lebih cepat daripada biasanya di loket saya sendiri tanpa jeda agar antrean panjang tersebut bisa berkurang sedikit demi sedikit.",
+        "D": "Mengatur ulang pembagian tugas sementara bersama rekan yang hadir, melapor ke atasan untuk meminta petugas cadangan, dan menginformasikan estimasi tunggu ke warga.",
+        "E": "Membatasi jumlah nomor antrean hanya separuh kuota normal sejak pagi lalu meminta warga sisanya pulang dan kembali besok."
+      },
+      "kunci": "D",
+      "skor_opsi": {
+        "D": 5,
+        "B": 4,
+        "C": 3,
+        "E": 2,
+        "A": 1
+      },
+      "inti_soal": "Mengelola krisis kekurangan personel loket secara proaktif melalui koordinasi cadangan dan komunikasi antrean.",
+      "trik_cepat": "Loket kekurangan petugas saat ramai = Atur ulang alur cepat + Lapor atasan minta cadangan SDM + Info estimasi tunggu ke warga! (Kunci terbaik: Opsi D).",
+      "pembahasan": "1. Aspek & Prinsip ASN Ideal:\nAspek Pelayanan Publik (Menghadapi Lonjakan Antrean Mendadak Saat Rekan Berhalangan). Pelayanan publik adaptif menuntut koordinasi cepat antarunit (resource sharing) dan manajemen informasi ruang tunggu saat menghadapi lonjakan beban tak terduga.\n\n2. Bedah Perbandingan Skor (5 sampai 1):\nUrutan Skor: D (5) > B (4) > C (3) > E (2) > A (1)\n• Opsi D (Skor 5): Sigap memadukan koordinasi internal (minta cadangan SDM), efisiensi pembagian tugas, dan komunikasi transparan agar ruang tunggu tetap tertib.\n• Opsi B (Skor 4): Responsif mencari dukungan SDM dari atasan sambil menjaga pelayanan berjalan, meski belum memberi informasi estimasi tunggu yang menenangkan warga.\n• Opsi C (Skor 3): Menunjukkan kerja keras individu, tetapi kurang taktis dalam koordinasi tim dan manajemen ekspektasi antrean.\n• Opsi E (Skor 2): Memangkas hak layanan warga secara sepihak sebelum berupaya mencari dukungan personel cadangan dari unit lain.\n• Opsi A (Skor 1): Apatis terhadap penumpukan warga dan tidak memiliki rasa tanggung jawab kolektif pelayanan publik.\n\n3. Kata Kunci Skor Tinggi vs Red Flag:\nSkor Tinggi: atur tugas darurat, minta cadangan ke atasan, komunikasikan estimasi tunggu. Red Flag: tutup antrean sepihak sejak pagi, bekerja santai masa bodoh."
+    },
+    {
+      "no": 7,
+      "subtes": "TKP",
+      "topik": "Pelayanan Publik - Layanan Jemput Bola bagi Warga Wilayah Sulit Akses",
+      "soal": "Berdasarkan evaluasi triwulan, capaian kepemilikan dokumen administrasi warga di dua desa terpencil paling rendah di kabupaten karena biaya transportasi ke kantor dinas sangat mahal bagi penduduk lansia dan petani. Sebagai staf perencana layanan, usulan paling berdampak yang Anda ajukan adalah...",
+      "opsi": {
+        "A": "Merancang layanan keliling jemput bola berkala di balai desa bersama pemerintah desa disertai sosialisasi syarat berkas sebelumnya.",
+        "B": "Memperbanyak pemasangan spanduk ajakan mengurus dokumen di desa tersebut agar kesadaran warga untuk datang ke kantor dinas meningkat.",
+        "C": "Membiarkan capaian desa tersebut tetap rendah karena kantor dinas sudah menyediakan loket yang memadai bagi siapa pun yang mau datang.",
+        "D": "Mengusulkan pengadaan pos layanan keliling sementara pada akhir pekan di desa tersebut agar warga dapat mengurus dokumen lebih dekat dari rumah.",
+        "E": "Menyarankan warga desa tersebut menitipkan seluruh berkas asli mereka kepada satu orang perwakilan desa untuk diuruskan sekaligus di kantor dinas agar biaya transportasi mereka lebih ringan."
+      },
+      "kunci": "A",
+      "skor_opsi": {
+        "A": 5,
+        "D": 4,
+        "B": 3,
+        "E": 2,
+        "C": 1
+      },
+      "inti_soal": "Menginisiasi inovasi layanan jemput bola kolaboratif untuk menjangkau masyarakat di wilayah sulit akses.",
+      "trik_cepat": "Warga terpencil terhambat jarak & biaya = layanan keliling JEMPUT BOLA berkala + kolaborasi pemerintah desa + sosialisasi syarat sebelum hari-H! (Kunci terbaik: Opsi A).",
+      "pembahasan": "1. Aspek & Prinsip ASN Ideal:\nAspek Pelayanan Publik (Layanan Jemput Bola bagi Warga Wilayah Sulit Akses). Pelayanan publik modern bersifat proaktif menjemput kebutuhan warga (inclusive outreach), bukan sekadar menunggu di balik meja kantor pusat.\n\n2. Bedah Perbandingan Skor (5 sampai 1):\nUrutan Skor: A (5) > D (4) > B (3) > E (2) > C (1)\n• Opsi A (Skor 5): Solusi proaktif dan terukur yang memutus hambatan geografis dan biaya warga secara berkelanjutan melalui kolaborasi perangkat desa.\n• Opsi D (Skor 4): Inisiatif jemput bola yang sangat baik, hanya sedikit kurang lengkap bila tidak disertai koordinasi sosialisasi berkas awal agar warga datang siap.\n• Opsi B (Skor 3): Kurang menyentuh akar masalah; hambatan utama warga bukan ketidaktahuan semata, melainkan mahalnya biaya transportasi dan akses geografis.\n• Opsi E (Skor 2): Berisiko menimbulkan kerawanan hilangnya dokumen asli atau pungutan perantara tidak resmi, apalagi beberapa layanan mensyaratkan kehadiran/biometrik warga.\n• Opsi C (Skor 1): Pasif menunggu dan mengabaikan keadilan akses pelayanan dasar bagi masyarakat terpencil.\n\n3. Kata Kunci Skor Tinggi vs Red Flag:\nSkor Tinggi: layanan keliling berkala, kolaborasi desa, sosialisasi awal. Red Flag: pasif menunggu di kantor, sekadar pasang spanduk tanpa solusi jarak."
+    },
+    {
+      "no": 8,
+      "subtes": "TKP",
+      "topik": "Pelayanan Publik - Konsistensi Standar Layanan Ramah Meski Jam Menjelang Sore",
+      "soal": "Menjelang pukul 14.45 WIB setelah melayani puluhan pemohon sejak pagi, tubuh Anda terasa sangat lelah. Datang seorang warga yang berbicara agak lambat dan menanyakan ulang beberapa hal yang sebenarnya sudah tertulis di formulir. Sikap paling tepat Anda adalah...",
+      "opsi": {
+        "A": "Menjawab dengan nada ketus sambil mengingatkan bahwa seluruh penjelasan sudah tercetak jelas di formulir sehingga tidak perlu ditanyakan berulang kali.",
+        "B": "Menarik napas sejenak untuk menjaga ketenangan, tetap menyapa ramah, lalu menjelaskan poin yang ditanyakan dengan bahasa sederhana dan sabar hingga ia paham.",
+        "C": "Menandai bagian penting di lembar formulir dengan stabilo lalu menyerahkannya agar warga tersebut dapat membacanya perlahan di kursi tunggu.",
+        "D": "Meminta rekan di sebelah menggantikan melayani warga tersebut karena saya merasa energi dan kesabaran saya sudah habis menjelang sore.",
+        "E": "Tetap menjawab seluruh pertanyaan warga tersebut secara lengkap dan sopan meski dengan tempo bicara yang sedikit lebih singkat agar cepat selesai."
+      },
+      "kunci": "B",
+      "skor_opsi": {
+        "B": 5,
+        "E": 4,
+        "C": 3,
+        "D": 2,
+        "A": 1
+      },
+      "inti_soal": "Menjaga konsistensi keramahan, kesabaran, dan empati layanan dari pagi hingga akhir jam pelayanan.",
+      "trik_cepat": "Lelah di sore hari + warga banyak tanya = Kelola diri (tarik napas) + Tetap ramah & jelaskan dengan bahasa sederhana hingga paham! (Kunci terbaik: Opsi B).",
+      "pembahasan": "1. Aspek & Prinsip ASN Ideal:\nAspek Pelayanan Publik (Konsistensi Standar Layanan Ramah Meski Jam Menjelang Sore). Prinsip Berorientasi Pelayanan menuntut standar mutu yang konsisten ('ramah, cekatan, solutif, dan dapat diandalkan') tanpa dipengaruhi kelelahan pribadi petugas.\n\n2. Bedah Perbandingan Skor (5 sampai 1):\nUrutan Skor: B (5) > E (4) > C (3) > D (2) > A (1)\n• Opsi B (Skor 5): Menunjukkan ketangguhan profesional dan empati konsisten; standar keramahan pelayanan publik tidak boleh turun hanya karena petugas mulai lelah.\n• Opsi E (Skor 4): Tetap memenuhi kebutuhan informasi warga secara sopan, namun tempo terburu-buru bisa membuat warga yang lambat menangkap informasi merasa kurang nyaman.\n• Opsi C (Skor 3): Cukup membantu secara visual, tetapi minim interaksi empatik lisan yang sebenarnya dibutuhkan warga tersebut.\n• Opsi D (Skor 2): Kurang konsisten menjaga profesionalisme pribadi dengan membebankan pekerjaan pelayanan kepada rekan di jam akhir.\n• Opsi A (Skor 1): Arogan, melanggar etika pelayanan prima, dan merusak citra keramahan ASN.\n\n3. Kata Kunci Skor Tinggi vs Red Flag:\nSkor Tinggi: kelola lelah dengan tenang, tetap ramah, bahasa sederhana & sabar. Red Flag: nada ketus, menyuruh baca sendiri."
+    },
+    {
+      "no": 9,
+      "subtes": "TKP",
+      "topik": "Jejaring Kerja - Koordinasi Lintas Instansi dalam Penanganan Laporan Warga Terpadu",
+      "soal": "Sebuah laporan kerusakan jalan yang juga disertai putusnya saluran pipa air bersih dan kabel penerangan masuk ke dinas Anda. Penanganannya memerlukan kerja sama tiga instansi berbeda agar tidak terjadi gali-tutup jalan berulang kali. Langkah paling tepat Anda sebagai koordinator lapangan adalah...",
+      "opsi": {
+        "A": "Menyelesaikan bagian perbaikan jalan yang menjadi tugas pokok dinas saya terlebih dahulu lalu mengirim surat pemberitahuan resmi kepada dua instansi lainnya agar mereka bisa menjadwalkan pekerjaannya.",
+        "B": "Menunggu kedua instansi lainnya selesai bekerja sepenuhnya meski tanpa kepastian jadwal, baru kemudian dinas saya memulai perbaikan jalan.",
+        "C": "Menginisiasi rapat koordinasi teknis bersama ketiga instansi untuk menyusun jadwal pengerjaan terpadu satu kali gali sehingga efisien dan cepat selesai.",
+        "D": "Menolak menindaklanjuti laporan warga tersebut sampai pemerintah daerah membentuk panitia khusus gabungan antarinstansi.",
+        "E": "Menghubungi perwakilan dua instansi lainnya lewat pesan resmi untuk menginformasikan jadwal perbaikan dinas saya agar mereka bisa menyesuaikan waktunya."
+      },
+      "kunci": "C",
+      "skor_opsi": {
+        "C": 5,
+        "E": 4,
+        "A": 3,
+        "B": 2,
+        "D": 1
+      },
+      "inti_soal": "Membangun koordinasi teknis terpadu lintas instansi guna mencegah tumpang tindih dan pemborosan proyek.",
+      "trik_cepat": "Kerjaan menyangkut 3 instansi = inisiasi rapat koordinasi teknis -> susun jadwal terpadu bersama agar efisien & tak bongkar-pasang! (Kunci terbaik: Opsi C).",
+      "pembahasan": "1. Aspek & Prinsip ASN Ideal:\nAspek Jejaring Kerja (Koordinasi Lintas Instansi dalam Penanganan Laporan Warga Terpadu). Core Values Kolaboratif menekankan sinergi lintas organisasi agar sumber daya publik digunakan efektif tanpa ego sektoral.\n\n2. Bedah Perbandingan Skor (5 sampai 1):\nUrutan Skor: C (5) > E (4) > A (3) > B (2) > D (1)\n• Opsi C (Skor 5): Kolaboratif tingkat tinggi: menyatukan tiga pemangku kepentingan dalam jadwal terintegrasi demi efisiensi anggaran negara dan kenyamanan warga.\n• Opsi E (Skor 4): Sudah berinisiatif memberi tahu mitra instansi lain, tetapi koordinasi masih satu arah dibanding menyepakati jadwal terpadu bersama.\n• Opsi A (Skor 3): Kaku pada batas tupoksi masing-masing sehingga berisiko tinggi menimbulkan bongkar-pasang jalan yang merugikan masyarakat.\n• Opsi B (Skor 2): Pasif menunggu tanpa komunikasi aktif sehingga pelayanan perbaikan bagi warga tertunda berkepanjangan.\n• Opsi D (Skor 1): Birokratis lamban dan melepas tanggung jawab koordinasi lintas sektor.\n\n3. Kata Kunci Skor Tinggi vs Red Flag:\nSkor Tinggi: rapat koordinasi teknis, jadwal terpadu bersama, efisien bagi warga. Red Flag: kerja sendiri-sendiri, pasif menunggu tanpa kepastian."
+    },
+    {
+      "no": 10,
+      "subtes": "TKP",
+      "topik": "Jejaring Kerja - Menghadapi Anggota Tim yang Pasif dalam Diskusi Kelompok",
+      "soal": "Dalam tim penyusun buku panduan pelayanan, salah satu anggota yang baru bergabung selalu diam sepanjang rapat meski ia sebenarnya memiliki latar belakang desain grafis yang sangat dibutuhkan tim. Anggota lain mulai menganggapnya kurang peduli terhadap proyek bersama. Sikap paling tepat Anda sebagai rekan satu tim adalah...",
+      "opsi": {
+        "A": "Membagi porsi tugas desain secara tertulis dan mengirimkannya lewat grup agar ia tetap memiliki peran meski tidak banyak berbicara saat rapat.",
+        "B": "Langsung menanyakan pendapatnya secara sopan di tengah rapat agar ia mendapat kesempatan berbicara dan terlibat aktif dalam perancangan buku panduan bersama anggota tim yang lainnya.",
+        "C": "Menyampaikan keluhan kepada ketua tim agar anggota baru tersebut diganti dengan pegawai lain yang lebih aktif berbicara di forum.",
+        "D": "Membiarkannya tetap diam dan mengambil alih sendiri sebagian besar urusan desain agar target penyusunan panduan tidak terhambat.",
+        "E": "Mengajaknya berbicara santai di luar rapat untuk memahami kendalanya, lalu melibatkannya secara hangat memberi masukan desain di rapat berikutnya."
+      },
+      "kunci": "E",
+      "skor_opsi": {
+        "E": 5,
+        "B": 4,
+        "A": 3,
+        "D": 2,
+        "C": 1
+      },
+      "inti_soal": "Memberdayakan rekan tim yang pendiam melalui pendekatan personal hangat dan penciptaan ruang aman berpendapat.",
+      "trik_cepat": "Rekan baru pendiam padahal ahli = dekati santai di luar rapat + bangun rasa aman + beri panggung hangat di rapat berikutnya! (Kunci terbaik: Opsi E).",
+      "pembahasan": "1. Aspek & Prinsip ASN Ideal:\nAspek Jejaring Kerja (Menghadapi Anggota Tim yang Pasif dalam Diskusi Kelompok). Jejaring kerja unggul tidak meninggalkan anggota yang pemalu/baru beradaptasi, melainkan membangun psychological safety agar setiap talenta tim berkontribusi optimal.\n\n2. Bedah Perbandingan Skor (5 sampai 1):\nUrutan Skor: E (5) > B (4) > A (3) > D (2) > C (1)\n• Opsi E (Skor 5): Inklusif, peka membangun ruang aman psikologis, dan memberdayakan keahlian terpendam rekan baru demi kekuatan seluruh tim.\n• Opsi B (Skor 4): Sudah berinisiatif melibatkan rekan baru, namun bertanya mendadak di forum ramai terkadang membuat rekan pemalu makin gugup tanpa pendekatan awal.\n• Opsi A (Skor 3): Cukup adil memberi peran teknis, tetapi belum membangun kedekatan komunikasi dan rasa memiliki dalam tim.\n• Opsi D (Skor 2): Justru membuat rekan baru makin terpinggirkan dan membebani pekerjaan tim secara tidak seimbang.\n• Opsi C (Skor 1): Cepat menghakimi tanpa mengenal potensi dan kendala adaptasi rekan baru.\n\n3. Kata Kunci Skor Tinggi vs Red Flag:\nSkor Tinggi: pendekatan personal hangat, bangun percaya diri, libatkan keahliannya. Red Flag: cepat minta ganti anggota, biarkan terpinggirkan."
+    },
+    {
+      "no": 11,
+      "subtes": "TKP",
+      "topik": "Jejaring Kerja - Membangun Kepercayaan dengan Mitra Swasta Secara Akuntabel",
+      "soal": "Instansi Anda menggandeng sebuah perusahaan rintisan teknologi untuk uji coba gratis sistem peta digital wilayah selama tiga bulan. Di tengah masa uji coba, perwakilan perusahaan mulai mendesak Anda menandatangani nota kesepahaman pembelian jangka panjang secara langsung tanpa melalui mekanisme pengadaan resmi. Sikap paling tepat Anda adalah...",
+      "opsi": {
+        "A": "Menolak menandatangani nota pembelian tersebut dengan tegas dan menyerahkan pembicaraan kerja sama lanjutan sepenuhnya kepada pejabat pengadaan.",
+        "B": "Menandatangani surat minat awal secara tidak resmi agar hubungan baik terjaga sambil berharap pejabat pengadaan nanti menyetujuinya.",
+        "C": "Langsung memutus uji coba hari itu juga dengan nada keras karena merasa perusahaan tersebut mencoba menekan instansi pemerintah.",
+        "D": "Meminta waktu menunda jawaban hingga masa uji coba tiga bulan selesai tanpa menjelaskan ketentuan prosedur pengadaan kepada mitra agar suasana rapat evaluasi tetap terasa santai dan nyaman.",
+        "E": "Mengapresiasi uji coba tersebut secara santun sambil menegaskan kerja sama lanjutan wajib mengikuti aturan pengadaan transparan."
+      },
+      "kunci": "E",
+      "skor_opsi": {
+        "E": 5,
+        "A": 4,
+        "D": 3,
+        "B": 2,
+        "C": 1
+      },
+      "inti_soal": "Menyeimbangkan profesionalisme relasi kemitraan eksternal dengan kepatuhan mutlak pada aturan pengadaan.",
+      "trik_cepat": "Mitra desak kontrak langsung di luar prosedur = Apresiasi santun kerja samanya + Tegaskan wajib ikut prosedur pengadaan transparan & adil! (Kunci terbaik: Opsi E).",
+      "pembahasan": "1. Aspek & Prinsip ASN Ideal:\nAspek Jejaring Kerja (Membangun Kepercayaan dengan Mitra Swasta Secara Akuntabel). Jejaring kerja ASN dengan sektor swasta dibangun di atas prinsip saling menghormati namun tetap berdiri tegak di dalam koridor regulasi dan akuntabilitas publik.\n\n2. Bedah Perbandingan Skor (5 sampai 1):\nUrutan Skor: E (5) > A (4) > D (3) > B (2) > C (1)\n• Opsi E (Skor 5): Menjaga relasi kemitraan tetap profesional dan saling menghormati sekaligus teguh mematuhi regulasi tata kelola pengadaan negara.\n• Opsi A (Skor 4): Sudah teguh menolak pelanggaran aturan, tetapi komunikasi apresiasi kemitraan dapat dibuat lebih hangat agar evaluasi uji coba tetap berjalan baik.\n• Opsi D (Skor 3): Menghindari konflik sesaat, tetapi kurang transparan menjelaskan batasan aturan sejak awal sehingga mitra bisa terus berharap keliru.\n• Opsi B (Skor 2): Memberikan janji tertulis di luar kewenangan yang berisiko menimbulkan sengketa hukum dan benturan kepentingan.\n• Opsi C (Skor 1): Reaktif emosional yang merusak jejaring kerja padahal cukup diluruskan secara profesional dan tegas.\n\n3. Kata Kunci Skor Tinggi vs Red Flag:\nSkor Tinggi: santun apresiasi mitra, tegas patuh aturan pengadaan transparan. Red Flag: beri surat minat liar, memutus hubungan secara emosional."
+    },
+    {
+      "no": 12,
+      "subtes": "TKP",
+      "topik": "Jejaring Kerja - Menghargai Kontribusi Seluruh Anggota Saat Tim Meraih Apresiasi",
+      "soal": "Proyek inovasi layanan yang Anda pimpin terpilih sebagai juara pertama tingkat provinsi. Pada sesi wawancara media dan sambutan penyerahan penghargaan, pembawa acara hanya menyebut nama Anda sebagai pencetus utama seolah-olah seluruh keberhasilan adalah hasil kerja pribadi Anda. Sikap paling tepat Anda adalah...",
+      "opsi": {
+        "A": "Tersenyum menerima pujian media tersebut lalu baru mengucapkan terima kasih kepada anggota tim secara internal di grup kantor setelah acara selesai.",
+        "B": "Menyampaikan ucapan terima kasih kepada pimpinan dan seluruh staf instansi secara umum dalam sambutan singkat tanpa merinci kontribusi tim inti.",
+        "C": "Mengucapkan terima kasih sambil segera meluruskan dengan hangat bahwa capaian tersebut adalah hasil kerja keras seluruh anggota tim dan mitra pendukung.",
+        "D": "Membiarkan sorotan media tertuju pada saya karena sebagai ketua tim memang saya yang memikul tanggung jawab terbesar atas keseluruhan proyek inovasi yang dijalankan sejak tahap awal tersebut.",
+        "E": "Menegaskan di depan media bahwa gagasan inti memang sepenuhnya lahir dari pemikiran saya sementara tim hanya membantu pelaksanaan teknis ringan."
+      },
+      "kunci": "C",
+      "skor_opsi": {
+        "C": 5,
+        "B": 4,
+        "A": 3,
+        "D": 2,
+        "E": 1
+      },
+      "inti_soal": "Menumbuhkan kepercayaan tim melalui pengakuan terbuka atas kontribusi bersama (shared credit).",
+      "trik_cepat": "Tim menang lalu cuma nama kita disebut = Langsung bagikan kredit secara hangat kepada seluruh anggota tim & mitra di depan publik! (Kunci terbaik: Opsi C).",
+      "pembahasan": "1. Aspek & Prinsip ASN Ideal:\nAspek Jejaring Kerja (Menghargai Kontribusi Seluruh Anggota Saat Tim Meraih Apresiasi). Prinsip emas kepemimpinan kolaboratif: pemimpin mengambil tanggung jawab saat tim salah, dan membagikan apresiasi saat tim berhasil.\n\n2. Bedah Perbandingan Skor (5 sampai 1):\nUrutan Skor: C (5) > B (4) > A (3) > D (2) > E (1)\n• Opsi C (Skor 5): Mencerminkan kerendahan hati pemimpin kolaboratif yang mengakui peran setiap kontributor sehingga memperkuat loyalitas dan semangat tim.\n• Opsi B (Skor 4): Sudah cukup rendah hati tidak mengklaim sendiri, meski pengakuan spesifik kepada tim kerja dan mitra jauh lebih menguatkan ikatan kolaborasi.\n• Opsi A (Skor 3): Kurang memberi pengakuan publik yang layak bagi rekan tim yang telah bekerja keras bersama.\n• Opsi D (Skor 2): Cenderung mengambil panggung sendiri dan berisiko menurunkan rasa dihargai para anggota tim.\n• Opsi E (Skor 1): Arogan, meremehkan kontribusi rekan kerja, dan menghancurkan kepercayaan jejaring tim.\n\n3. Kata Kunci Skor Tinggi vs Red Flag:\nSkor Tinggi: akui peran seluruh tim & mitra secara terbuka dan tulus. Red Flag: mengklaim ide sendiri, meremehkan kerja teknis rekan."
+    },
+    {
+      "no": 13,
+      "subtes": "TKP",
+      "topik": "Jejaring Kerja - Menangani Miskomunikasi Jadwal dengan Mitra Eksternal",
+      "soal": "Akibat kesalahan pengiriman lampiran surat dari unit Anda, perwakilan komunitas mitra datang ke kantor sehari lebih awal dari jadwal rapat koordinasi yang seharusnya berlangsung besok. Mereka tampak kecewa karena sudah menempuh perjalanan cukup jauh. Tindakan paling tepat Anda adalah...",
+      "opsi": {
+        "A": "Meminta maaf tulus atas kekeliruan surat, menyambut mereka dengan hangat, mengajak diskusi awal poin penting hari ini, serta memfasilitasi opsi daring untuk rapat besok.",
+        "B": "Menjelaskan bahwa staf persuratan yang keliru mengetik tanggal sehingga rapat resmi tetap tidak bisa dilaksanakan hari ini.",
+        "C": "Meminta maaf atas kesalahan administrasi tersebut, menyajikan minuman di ruang tamu, lalu mengonfirmasi ulang jadwal rapat yang benar untuk esok pagi.",
+        "D": "Meminta mereka kembali besok sesuai jadwal resmi karena pimpinan unit tidak berkenan mengubah agenda rapat secara mendadak.",
+        "E": "Meminta maaf dengan tulus atas kekeliruan tanggal di surat dan segera mengajak perwakilan mitra berdiskusi singkat bersama koordinator yang sedang berada di kantor."
+      },
+      "kunci": "A",
+      "skor_opsi": {
+        "A": 5,
+        "E": 4,
+        "C": 3,
+        "B": 2,
+        "D": 1
+      },
+      "inti_soal": "Memulihkan kepercayaan mitra kerja saat terjadi kesalahan komunikasi internal melalui empati dan solusi fleksibel.",
+      "trik_cepat": "Salah tanggal surat bikin mitra datang kecepetan = Minta maaf tulus + Sambut hangat + Ajak bahas poin awal hari ini + Opsi daring besok agar tak bolak-balik! (Kunci terbaik: Opsi A).",
+      "pembahasan": "1. Aspek & Prinsip ASN Ideal:\nAspek Jejaring Kerja (Menangani Miskomunikasi Jadwal dengan Mitra Eksternal). Memelihara jejaring kerja berarti menghargai waktu mitra setinggi waktu sendiri; saat unit kita keliru, solusi proaktif menyelamatkan relasi jangka panjang.\n\n2. Bedah Perbandingan Skor (5 sampai 1):\nUrutan Skor: A (5) > E (4) > C (3) > B (2) > D (1)\n• Opsi A (Skor 5): Bertanggung jawab atas kesalahan komunikasi, menjaga martabat dan waktu mitra melalui solusi kreatif agar perjalanan mereka tetap bermakna.\n• Opsi E (Skor 4): Sangat responsif menghargai kedatangan mitra hari itu, hanya sedikit kurang lengkap bila belum menawarkan kemudahan daring untuk agenda esok hari.\n• Opsi C (Skor 3): Sopan dan mengakui kesalahan, tetapi tidak memberi solusi agar mitra tidak harus mengulang perjalanan jauh dua hari berturut-turut.\n• Opsi B (Skor 2): Melempar kesalahan kepada staf internal dan terkesan kurang berempati terhadap waktu serta tenaga mitra.\n• Opsi D (Skor 1): Kaku, tidak empatik, dan merusak kepercayaan mitra kerja eksternal.\n\n3. Kata Kunci Skor Tinggi vs Red Flag:\nSkor Tinggi: akui salah tulus, maksimalkan diskusi awal hari ini, tawarkan opsi daring besok. Red Flag: salahkan staf surat, suruh pulang datang lagi besok."
+    },
+    {
+      "no": 14,
+      "subtes": "TKP",
+      "topik": "Jejaring Kerja - Menjembatani Perselisihan Dua Rekan Kerja Satu Proyek",
+      "soal": "Dua rekan satu tim Anda berselisih paham mengenai pembagian beban kerja hingga keduanya berhenti saling berbicara selama dua hari, padahal berkas yang mereka kerjakan saling bergantung satu sama lain dan tenggat tinggal empat hari lagi. Sebagai rekan sejawat di tim yang sama, langkah paling konstruktif adalah...",
+      "opsi": {
+        "A": "Fokus mengerjakan bagian tugas saya sendiri sebaik mungkin karena mencampuri perselisihan pribadi dua rekan kerja bisa membuat saya ikut dimusuhi.",
+        "B": "Mengajak keduanya berdialog santai di ruang netral, mendengarkan perspektif masing-masing tanpa memihak, lalu membantu menyepakati pembagian tugas tertulis yang adil.",
+        "C": "Ikut memihak rekan yang menurut saya bebannya lebih berat dan menyindir rekan lainnya di grup proyek agar ia mau mengalah.",
+        "D": "Mendekati masing-masing secara terpisah untuk menenangkan emosi mereka dan mendorong keduanya segera berdiskusi langsung demi menjaga ketepatan tenggat penyelesaian proyek bersama.",
+        "E": "Melaporkan kebuntuan komunikasi kedua rekan tersebut kepada ketua tim agar pimpinan yang langsung menengahi dan membagi ulang tugas mereka."
+      },
+      "kunci": "B",
+      "skor_opsi": {
+        "B": 5,
+        "D": 4,
+        "E": 3,
+        "A": 2,
+        "C": 1
+      },
+      "inti_soal": "Berperan sebagai penengah konstruktif dan netral saat konflik antarrekan mengancam target bersama.",
+      "trik_cepat": "2 rekan musuhan bikin proyek macet = Ajak dialog netral + Dengarkan dua sisi adil + Sepakati pembagian tugas tertulis yang jelas! (Kunci terbaik: Opsi B).",
+      "pembahasan": "1. Aspek & Prinsip ASN Ideal:\nAspek Jejaring Kerja (Menjembatani Perselisihan Dua Rekan Kerja Satu Proyek). Jejaring kerja sehat memerlukan keberanian menjadi jembatan rekonsiliasi secara netral dan fokus pada kejelasan tugas, bukan menyalahkan personal.\n\n2. Bedah Perbandingan Skor (5 sampai 1):\nUrutan Skor: B (5) > D (4) > E (3) > A (2) > C (1)\n• Opsi B (Skor 5): Proaktif memulihkan komunikasi tim secara objektif dan adil tanpa bergosip maupun memihak, sehingga target proyek kembali lancar.\n• Opsi D (Skor 4): Baik dalam meredam ketegangan secara persuasif, meski memfasilitasi kesepakatan pembagian kerja bersama jauh lebih memastikan konflik tuntas.\n• Opsi E (Skor 3): Cukup tertib secara struktural, tetapi langsung eskalasi sebelum mencoba pendekatan mediasi kekeluargaan antarrekan kerja.\n• Opsi A (Skor 2): Pasif dan abai terhadap ketergantungan proyek bersama yang terancam gagal bila konflik dibiarkan.\n• Opsi C (Skor 1): Memperkeruh konflik internal dan merusak iklim kerja sama tim.\n\n3. Kata Kunci Skor Tinggi vs Red Flag:\nSkor Tinggi: dialog netral, dengar dua sisi, sepakati bagi tugas adil. Red Flag: memihak & menyindir di grup, masa bodoh menunggu proyek gagal."
+    },
+    {
+      "no": 15,
+      "subtes": "TKP",
+      "topik": "Jejaring Kerja - Menjaga Komunikasi Kolaboratif dalam Tim Kerja Hibrida (Jarak Jauh)",
+      "soal": "Tim proyek lintas daerah Anda terdiri dari enam orang yang bekerja dari kota berbeda sehingga seluruh koordinasi dilakukan secara daring. Belakangan, beberapa tugas tumpang tindih dan perkembangan progres sulit dipantau karena komunikasi hanya tercecer di obrolan grup pesan singkat. Inisiatif terbaik Anda adalah...",
+      "opsi": {
+        "A": "Menyusun daftar pembagian tugas tertulis di dokumen bersama dan mengingatkan anggota tim melaporkan pembaruan progres setiap sore di grup pesan agar tidak ada lagi pekerjaan yang tumpang tindih.",
+        "B": "Meminta seluruh anggota tim datang berkumpul secara fisik setiap minggu ke kantor pusat meski memerlukan biaya perjalanan dinas besar.",
+        "C": "Menghubungi masing-masing anggota secara pribadi setiap dua hari sekali untuk menanyakan sampai mana pekerjaan mereka agar tidak bentrok dengan bagian saya.",
+        "D": "Mengusulkan papan pelacakan tugas bersama daring (shared tracker) beserta jadwal sinkronisasi singkat rutin mingguan agar peran dan progres transparan bagi semua.",
+        "E": "Tetap bekerja sesuai perkiraan saya sendiri lalu menyerahkan penyelarasan dokumen yang tumpang tindih kepada ketua tim di akhir proyek."
+      },
+      "kunci": "D",
+      "skor_opsi": {
+        "D": 5,
+        "A": 4,
+        "C": 3,
+        "B": 2,
+        "E": 1
+      },
+      "inti_soal": "Membangun sistem koordinasi transparan dan efektif pada tim kerja kolaboratif jarak jauh.",
+      "trik_cepat": "Tim remote/lintas kota saling tumpang tindih = Buat shared tracker (papan tugas bersama) + sync rutin singkat agar progres transparan! (Kunci terbaik: Opsi D).",
+      "pembahasan": "1. Aspek & Prinsip ASN Ideal:\nAspek Jejaring Kerja (Menjaga Komunikasi Kolaboratif dalam Tim Kerja Hibrida (Jarak Jauh)). Kolaborasi di era kerja hibrida bertumpu pada kejelasan alat pelacakan bersama (single source of truth) dan ritme komunikasi yang ringkas serta teratur.\n\n2. Bedah Perbandingan Skor (5 sampai 1):\nUrutan Skor: D (5) > A (4) > C (3) > B (2) > E (1)\n• Opsi D (Skor 5): Solusi sistemik berbasis kolaborasi modern yang langsung mengatasi tumpang tindih tugas dan memperjelas akuntabilitas tim jarak jauh.\n• Opsi A (Skor 4): Sudah menertibkan pembagian tugas dan pelaporan rutin, namun papan pelacakan terpusat plus sinkronisasi singkat jauh lebih mencegah informasi tenggelam di chat.\n• Opsi C (Skor 3): Cukup peduli mencegah tumpang tindih, tetapi tidak efisien dan hanya memecahkan koordinasi dari sudut pandang pribadi.\n• Opsi B (Skor 2): Tidak efisien secara anggaran dan mengabaikan keunggulan kerja kolaboratif jarak jauh.\n• Opsi E (Skor 1): Individualistis dan menciptakan beban perbaikan menumpuk di akhir tenggat.\n\n3. Kata Kunci Skor Tinggi vs Red Flag:\nSkor Tinggi: papan pelacakan tugas bersama, sinkronisasi rutin singkat, peran transparan. Red Flag: kerja masing-masing tanpa koordinasi, paksa rapat fisik boros anggaran."
+    },
+    {
+      "no": 16,
+      "subtes": "TKP",
+      "topik": "Sosial Budaya - Menghormati Pantangan Makanan & Kebiasaan dalam Jamuan Lintas Budaya",
+      "soal": "Anda ditunjuk menjadi panitia konsumsi rapat kerja nasional yang dihadiri delegasi dari seluruh provinsi dengan beragam latar belakang agama dan pantangan pola makan. Untuk memastikan seluruh peserta merasa dihargai dan nyaman, langkah paling tepat yang Anda lakukan adalah...",
+      "opsi": {
+        "A": "Mendata kebutuhan pantangan peserta sejak awal lalu menyediakan menu halal terjamin dan pilihan ramah pantangan berlabel bahan jelas.",
+        "B": "Menyerahkan uang makan tunai secara terpisah hanya kepada peserta yang memiliki pantangan khusus agar mereka membeli makanan sendiri di luar.",
+        "C": "Menyediakan menu standar paling populer di kota penyelenggara dan meminta peserta memilih sendiri makanan yang dianggap sesuai dengan keyakinan maupun kebiasaan masing-masing saat jam makan.",
+        "D": "Memesan seluruh hidangan dari katering bersertifikat halal dan menanyakan di hari-H apakah ada peserta yang memiliki pantangan khusus.",
+        "E": "Menetapkan satu menu seragam tanpa label keterangan bahan karena menganggap peserta seharusnya dapat menyesuaikan diri dengan makanan panitia."
+      },
+      "kunci": "A",
+      "skor_opsi": {
+        "A": 5,
+        "D": 4,
+        "C": 3,
+        "B": 2,
+        "E": 1
+      },
+      "inti_soal": "Menunjukkan kepekaan sosial budaya dalam penyelenggaraan acara lintas agama dan daerah melalui inklusivitas konsumsi.",
+      "trik_cepat": "Acara lintas agama/daerah = Menu inklusif (halal terjamin + opsi vegetarian/pantangan) + Label bahan jelas di tiap hidangan! (Kunci terbaik: Opsi A).",
+      "pembahasan": "1. Aspek & Prinsip ASN Ideal:\nAspek Sosial Budaya (Menghormati Pantangan Makanan & Kebiasaan dalam Jamuan Lintas Budaya). Kepekaan Sosial Budaya terwujud hingga detail kecil seperti jamuan makan: menghormati keyakinan setiap peserta menciptakan rasa aman dan keharmonisan sejak awal pertemuan.\n\n2. Bedah Perbandingan Skor (5 sampai 1):\nUrutan Skor: A (5) > D (4) > C (3) > B (2) > E (1)\n• Opsi A (Skor 5): Inklusif, antisipatif, dan menghormati keyakinan maupun kebutuhan kesehatan seluruh peserta tanpa membeda-bedakan.\n• Opsi D (Skor 4): Sudah memperhatikan kehalalan secara umum, namun pendataan dan pelabelan sejak awal jauh lebih menjamin kenyamanan peserta berpantangan khusus.\n• Opsi C (Skor 3): Kurang antisipatif terhadap keragaman kebutuhan diet peserta lintas agama dan budaya.\n• Opsi B (Skor 2): Berpotensi membuat peserta tertentu merasa dikecualikan dari kebersamaan jamuan rapat.\n• Opsi E (Skor 1): Tidak peka terhadap keragaman keyakinan dan berisiko menyinggung hak beragama serta kesehatan peserta.\n\n3. Kata Kunci Skor Tinggi vs Red Flag:\nSkor Tinggi: menu inklusif halal & ramah pantangan, label bahan jelas. Red Flag: satu menu seragam tanpa label, memisahkan peserta tertentu secara canggung."
+    },
+    {
+      "no": 17,
+      "subtes": "TKP",
+      "topik": "Sosial Budaya - Menyikapi Gaya Komunikasi Lugas vs Halus Antardaerah di Kantor",
+      "soal": "Anda terbiasa berbicara dengan intonasi lembut dan tidak langsung sesuai budaya daerah asal Anda. Di unit kerja baru, Anda berpasangan dengan rekan dari daerah lain yang terbiasa berbicara lantang, lugas, dan langsung ke inti masalah sehingga awalnya sempat membuat Anda merasa seolah-olah sedang dimarahi. Sikap paling matang secara sosial budaya adalah...",
+      "opsi": {
+        "A": "Memintanya mengubah total nada bicaranya menjadi lembut seperti kebiasaan pegawai lokal agar suasana ruangan lebih nyaman bagi saya.",
+        "B": "Membalasnya dengan nada bicara yang sama keras dan ketus supaya ia merasakan ketidaknyamanan yang saya alami saat berbicara dengannya.",
+        "C": "Menyadari bahwa gaya bicara lantang tersebut hanyalah kebiasaan daerah asalnya dan berusaha tidak mengambil hati setiap kali ia menyampaikan masukan dalam diskusi sehari-hari di kantor.",
+        "D": "Memahami perbedaan gaya komunikasi lintas budaya secara terbuka, menilai niat baik di balik kata-katanya, serta membangun saling pengertian tentang gaya bicara.",
+        "E": "Membatasi komunikasi dengan rekan tersebut lewat pesan teks tertulis saja agar saya tidak perlu mendengar nada bicaranya yang terdengar keras."
+      },
+      "kunci": "D",
+      "skor_opsi": {
+        "D": 5,
+        "C": 4,
+        "E": 3,
+        "A": 2,
+        "B": 1
+      },
+      "inti_soal": "Menerapkan kecerdasan budaya (cultural intelligence) dalam memahami perbedaan gaya komunikasi antardaerah.",
+      "trik_cepat": "Beda intonasi bicara antardaerah (lantang vs lembut) = Pahami latar budaya + Fokus pada niat & isi pesan + Bangun saling pengertian! (Kunci terbaik: Opsi D).",
+      "pembahasan": "1. Aspek & Prinsip ASN Ideal:\nAspek Sosial Budaya (Menyikapi Gaya Komunikasi Lugas vs Halus Antardaerah di Kantor). Keragaman Indonesia mencakup gaya berkomunikasi (high-context halus vs low-context lugas). ASN yang peka budaya tidak cepat menghakimi nada bicara, melainkan memahami konteks kulturalnya.\n\n2. Bedah Perbandingan Skor (5 sampai 1):\nUrutan Skor: D (5) > C (4) > E (3) > A (2) > B (1)\n• Opsi D (Skor 5): Menunjukkan kecerdasan budaya (cultural intelligence) tinggi: tidak mudah tersinggung oleh perbedaan intonasi dan proaktif menyelaraskan komunikasi tim.\n• Opsi C (Skor 4): Sudah dewasa dan tidak mudah tersinggung secara pribadi, meski komunikasi dua arah mengenai preferensi gaya bicara akan semakin mempererat kerja sama.\n• Opsi E (Skor 3): Mengurangi gesekan sesaat, tetapi menghindari interaksi langsung justru memperlambat kedekatan dan sinergi tim.\n• Opsi A (Skor 2): Memaksakan standar budaya sendiri kepada orang lain tanpa menghargai keberagaman karakter daerah.\n• Opsi B (Skor 1): Reaktif emosional dan memicu konflik antarkultur yang tidak perlu di tempat kerja.\n\n3. Kata Kunci Skor Tinggi vs Red Flag:\nSkor Tinggi: pahami beda kultur, fokus substansi/niat baik, bangun saling pengertian. Red Flag: membalas ketus, memaksa ubah logat/gaya budaya orang lain."
+    },
+    {
+      "no": 18,
+      "subtes": "TKP",
+      "topik": "Sosial Budaya - Sosialisasi Program Pemerintah di Wilayah dengan Bahasa & Tokoh Adat Kuat",
+      "soal": "Dinas Anda akan menyosialisasikan program imunisasi anak di sebuah kecamatan yang masyarakatnya sangat menghormati tokoh adat serta masih memiliki keraguan terhadap program kesehatan baru akibat informasi keliru. Pendekatan sosial budaya paling efektif yang Anda lakukan adalah...",
+      "opsi": {
+        "A": "Menyampaikan secara tegas di forum warga bahwa kepercayaan lama yang meragukan imunisasi adalah pola pikir tertinggal yang harus segera ditinggalkan.",
+        "B": "Menempelkan surat edaran resmi kepala dinas tentang jadwal wajib imunisasi di seluruh pos ronda dan sekolah desa.",
+        "C": "Melibatkan tokoh adat dan tokoh agama setempat sejak tahap persiapan, berdialog dengan bahasa yang menghargai budaya lokal, dan menyajikan penjelasan medis sederhana.",
+        "D": "Menetapkan sanksi penghentian seluruh bantuan sosial bagi keluarga yang belum mengikuti imunisasi tanpa terlebih dahulu melakukan dialog budaya.",
+        "E": "Mengundang seluruh warga ke balai desa untuk mendengarkan pemaparan tenaga medis yang disertai brosur berbahasa daerah setempat."
+      },
+      "kunci": "C",
+      "skor_opsi": {
+        "C": 5,
+        "E": 4,
+        "B": 3,
+        "A": 2,
+        "D": 1
+      },
+      "inti_soal": "Menggunakan pendekatan dialogis berbasis tokoh adat dan kearifan lokal untuk menyukseskan program publik.",
+      "trik_cepat": "Program publik di wilayah adat kuat = Gandeng tokoh adat/agama sejak awal + Dialog hangat bahasa lokal + Edukasi sederhana tanpa menggurui! (Kunci terbaik: Opsi C).",
+      "pembahasan": "1. Aspek & Prinsip ASN Ideal:\nAspek Sosial Budaya (Sosialisasi Program Pemerintah di Wilayah dengan Bahasa & Tokoh Adat Kuat). Keberhasilan kebijakan publik di masyarakat majemuk sangat ditentukan oleh sensitivitas sosial budaya: memosisikan tokoh lokal sebagai mitra dialog jauh lebih efektif daripada pemaksaan.\n\n2. Bedah Perbandingan Skor (5 sampai 1):\nUrutan Skor: C (5) > E (4) > B (3) > A (2) > D (1)\n• Opsi C (Skor 5): Pendekatan kultural partisipatif yang membangun kepercayaan warga melalui figur panutan lokal dan komunikasi inklusif yang mudah diterima.\n• Opsi E (Skor 4): Sudah berusaha mendekatkan bahasa kepada warga, namun belum menggandeng tokoh adat sejak awal sebagai jembatan kepercayaan masyarakat.\n• Opsi B (Skor 3): Terlalu administratif-instruktif dan kurang menyentuh akar keraguan sosial budaya masyarakat.\n• Opsi A (Skor 2): Merendahkan masyarakat lokal dan justru memicu penolakan keras terhadap program kesehatan.\n• Opsi D (Skor 1): Pendekatan koersif-represif yang merusak hubungan negara dengan masyarakat dan melanggar etika pelayanan publik.\n\n3. Kata Kunci Skor Tinggi vs Red Flag:\nSkor Tinggi: libatkan tokoh adat sejak awal, dialog bahasa lokal, edukasi ramah. Red Flag: menghina pola pikir warga, mengancam hentikan bansos tanpa dialog."
+    },
+    {
+      "no": 19,
+      "subtes": "TKP",
+      "topik": "Sosial Budaya - Menghormati Tata Krama Adat saat Bertugas Lapangan",
+      "soal": "Anda ditugaskan melakukan pendataan bantuan rumah layak huni di sebuah desa adat yang masyarakatnya memiliki aturan tata krama khusus saat bertamu, yakni melepas alas kaki sebelum melangkah ke serambi rumah warga dan menyapa tetua keluarga terlebih dahulu. Beberapa anggota tim lapangan merasa aturan itu merepotkan karena jadwal pendataan hari itu cukup padat. Sikap paling tepat Anda adalah...",
+      "opsi": {
+        "A": "Mengikuti aturan melepas alas kaki dan menyapa tetua keluarga dengan sopan setiap kali saya memasuki rumah warga agar hubungan baik dengan masyarakat desa adat tetap terjaga sepanjang pendataan.",
+        "B": "Tetap melangkah masuk ke serambi memakai sepatu dinas karena merasa tugas resmi pemerintah tidak perlu terikat aturan adat lokal.",
+        "C": "Melakukan wawancara pendataan hanya dari pinggir jalan di luar halaman rumah agar tim tidak perlu melepas alas kaki maupun masuk serambi.",
+        "D": "Meminta izin kepada warga agar tim diperbolehkan tetap memakai sepatu demi mempercepat jadwal pendataan ke rumah berikutnya.",
+        "E": "Mematuhi tata krama setempat dengan tulus, menyapa ramah tetua rumah, dan mengajak tim menghormati adat agar pendataan lancar."
+      },
+      "kunci": "E",
+      "skor_opsi": {
+        "E": 5,
+        "A": 4,
+        "D": 3,
+        "C": 2,
+        "B": 1
+      },
+      "inti_soal": "Menghormati adat istiadat dan tata krama lokal saat menjalankan tugas pelayanan di tengah masyarakat.",
+      "trik_cepat": "Tugas lapangan di desa adat = Patuhi tata krama lokal dengan tulus + Ajak tim menghormati adat ('di mana bumi dipijak, di situ langit dijunjung')! (Kunci terbaik: Opsi E).",
+      "pembahasan": "1. Aspek & Prinsip ASN Ideal:\nAspek Sosial Budaya (Menghormati Tata Krama Adat saat Bertugas Lapangan). ASN yang peka sosial budaya selalu menghormati adat istiadat dan tata krama setempat saat bertugas di lapangan; penghormatan tulus justru mempercepat penerimaan warga dan kelancaran pendataan.\n\n2. Bedah Perbandingan Skor (5 sampai 1):\nUrutan Skor: E (5) > A (4) > D (3) > C (2) > B (1)\n• Opsi E (Skor 5): Menunjukkan kepekaan budaya tinggi ('di mana bumi dipijak, di situ langit dijunjung'), membangun kepercayaan warga secara hangat, serta menularkan sikap hormat kepada seluruh tim.\n• Opsi A (Skor 4): Sudah patuh dan sopan secara pribadi terhadap adat setempat, meski mengajak seluruh anggota tim melakukan hal yang sama akan menjaga citra instansi secara utuh.\n• Opsi D (Skor 3): Meski meminta izin, menawar aturan tata krama adat demi kenyamanan sendiri terkesan kurang menghargai kearifan lokal tuan rumah.\n• Opsi C (Skor 2): Cenderung menjaga jarak sosial dengan masyarakat dan berisiko membuat verifikasi kondisi fisik rumah kurang akurat.\n• Opsi B (Skor 1): Arogan secara budaya, melukai rasa hormat masyarakat adat, dan berpotensi menimbulkan penolakan terhadap program pemerintah.\n\n3. Kata Kunci Skor Tinggi vs Red Flag:\nSkor Tinggi: patuhi tata krama lokal tulus, hormati tetua, ajak tim kompak. Red Flag: masuk pakai sepatu merasa tugas resmi lebih tinggi dari adat, wawancara dari pinggir jalan."
+    },
+    {
+      "no": 20,
+      "subtes": "TKP",
+      "topik": "Sosial Budaya - Menyambut Hari Besar Keagamaan & Budaya Nasional secara Inklusif",
+      "soal": "Instansi Anda rutin mengadakan acara kebersamaan lintas pegawai setiap akhir tahun. Tahun ini beberapa pegawai mengusulkan agar dekorasi dan susunan acara mencerminkan kekayaan budaya Nusantara serta ucapan hangat bagi seluruh hari besar keagamaan pegawai secara proporsional. Sebagai panitia, sikap paling tepat Anda adalah...",
+      "opsi": {
+        "A": "Membuat tema acara serba netral tanpa unsur budaya daerah maupun ucapan hari besar apa pun agar panitia tidak repot mengatur proporsinya.",
+        "B": "Menyambut antusias usulan tersebut dengan merancang konsep acara bertema keberagaman Nusantara yang melibatkan perwakilan pegawai lintas latar belakang secara setara.",
+        "C": "Menolak usulan tersebut dengan alasan acara instansi pemerintah tidak perlu mencampurkan unsur seni daerah maupun keberagaman pegawai.",
+        "D": "Mempertahankan tema lama yang hanya menampilkan budaya mayoritas setempat karena persiapannya lebih mudah dan sudah biasa dipakai tiap tahun.",
+        "E": "Menerima usulan tersebut dan memasukkan beberapa penampilan seni daerah dalam susunan acara yang sudah dirancang panitia inti agar suasana perayaan akhir tahun kantor terasa lebih meriah."
+      },
+      "kunci": "B",
+      "skor_opsi": {
+        "B": 5,
+        "E": 4,
+        "A": 3,
+        "D": 2,
+        "C": 1
+      },
+      "inti_soal": "Merayakan keberagaman budaya dan keyakinan pegawai secara inklusif dalam kegiatan kebersamaan instansi.",
+      "trik_cepat": "Kegiatan kantor majemuk = Rangkul tema keberagaman Nusantara + Libatkan perwakilan lintas latar belakang secara setara! (Kunci terbaik: Opsi B).",
+      "pembahasan": "1. Aspek & Prinsip ASN Ideal:\nAspek Sosial Budaya (Menyambut Hari Besar Keagamaan & Budaya Nasional secara Inklusif). Pengelolaan sosial budaya yang sehat menjadikan keberagaman bukan sebagai sumber kecanggungan, melainkan sumber kebanggaan dan perekat harmoni organisasi.\n\n2. Bedah Perbandingan Skor (5 sampai 1):\nUrutan Skor: B (5) > E (4) > A (3) > D (2) > C (1)\n• Opsi B (Skor 5): Merawat semangat Bhinneka Tunggal Ika secara nyata, partisipatif, dan inklusif sehingga setiap pegawai merasa menjadi bagian dari keluarga besar instansi.\n• Opsi E (Skor 4): Sudah terbuka terhadap keberagaman, namun pelibatan perwakilan lintas latar belakang sejak perencanaan akan membuat rasa memiliki jauh lebih kuat.\n• Opsi A (Skor 3): Aman secara administratif, tetapi melewatkan momentum berharga untuk merayakan kekayaan kebinekaan sebagai perekat pegawai.\n• Opsi D (Skor 2): Kurang inklusif dan kurang peka terhadap aspirasi pegawai dari latar belakang budaya lain.\n• Opsi C (Skor 1): Tertutup dan bertentangan dengan nilai Harmonis serta identitas kebangsaan Indonesia.\n\n3. Kata Kunci Skor Tinggi vs Red Flag:\nSkor Tinggi: tema keberagaman Nusantara, partisipasi setara lintas latar belakang. Red Flag: menolak unsur keberagaman, mempertahankan dominasi satu budaya saja."
+    },
+    {
+      "no": 21,
+      "subtes": "TKP",
+      "topik": "Sosial Budaya - Menghindari Prasangka Sosial terhadap Warga dengan Latar Belakang Berbeda",
+      "soal": "Seorang pemohon layanan dengan penampilan bertato penuh di lengan datang mengurus surat keterangan catatan administratif di loket Anda. Beberapa rekan petugas tampak saling berbisik dengan tatapan curiga sebelum pemohon tersebut sempat berbicara. Sikap paling tepat Anda adalah...",
+      "opsi": {
+        "A": "Melayani pemohon tersebut sesuai prosedur standar dengan ekspresi datar tanpa banyak berbicara agar proses cepat selesai.",
+        "B": "Segera melayani pemohon tersebut dengan ramah dan profesional seperti pemohon lainnya tanpa ikut terpengaruh bisikan rekan sekitar.",
+        "C": "Menyambut pemohon tersebut dengan senyum tulus dan melayani keperluannya secara profesional sesuai SOP, lalu mengingatkan rekan secara pribadi agar tidak menghakimi.",
+        "D": "Mengalihkan antrean pemohon tersebut ke loket lain sambil ikut berbisik bahwa pemohon berpenampilan seperti itu perlu diawasi ekstra.",
+        "E": "Meminta petugas keamanan berdiri dekat loket selama saya melayani pemohon tersebut semata-mata karena penampilannya terlihat berbeda dan saya ingin berjaga-jaga demi keamanan ruangan."
+      },
+      "kunci": "C",
+      "skor_opsi": {
+        "C": 5,
+        "B": 4,
+        "A": 3,
+        "E": 2,
+        "D": 1
+      },
+      "inti_soal": "Menghapus stereotip dan prasangka penampilan fisik dalam memberikan pelayanan publik yang bermartabat.",
+      "trik_cepat": "Pelayanan publik bebas stereotip = Sambut ramah profesional tanpa melihat tato/penampilan + Ingatkan rekan secara pribadi agar tidak menghakimi! (Kunci terbaik: Opsi C).",
+      "pembahasan": "1. Aspek & Prinsip ASN Ideal:\nAspek Sosial Budaya (Menghindari Prasangka Sosial terhadap Warga dengan Latar Belakang Berbeda). Nilai Harmonis BerAKHLAK menegaskan ASN menghargai setiap orang apa pun latar belakang dan penampilannya; profesionalisme menilai warga dari hak layanan dan kelengkapan syarat, bukan stigma fisik.\n\n2. Bedah Perbandingan Skor (5 sampai 1):\nUrutan Skor: C (5) > B (4) > A (3) > E (2) > D (1)\n• Opsi C (Skor 5): Menjunjung martabat kemanusiaan bebas prasangka (antistereotip), melayani profesional, serta mengedukasi rekan secara santun menjaga etika layanan.\n• Opsi B (Skor 4): Sudah bersikap adil dan bebas prasangka secara pribadi, meski mengingatkan rekan secara halus juga penting demi menjaga budaya layanan unit.\n• Opsi A (Skor 3): Memenuhi syarat prosedural dasar, tetapi sikap dingin tetap mencerminkan jarak sosial yang kurang ramah.\n• Opsi E (Skor 2): Perlakuan diskriminatif berbasis stereotip penampilan tanpa adanya indikasi gangguan keamanan sama sekali.\n• Opsi D (Skor 1): Memperkuat stigma sosial dan melanggar etika pelayanan publik yang menghargai setiap warga negara.\n\n3. Kata Kunci Skor Tinggi vs Red Flag:\nSkor Tinggi: ramah profesional tanpa prasangka, ingatkan rekan secara pribadi. Red Flag: panggil satpam tanpa alasan, ikut berbisik menghakimi."
+    },
+    {
+      "no": 22,
+      "subtes": "TKP",
+      "topik": "Sosial Budaya - Gotong Royong Lingkungan Tempat Tinggal di Tengah Kesibukan ASN",
+      "soal": "Warga di lingkungan tempat tinggal baru Anda mengadakan kerja bakti membersihkan saluran air menjelang musim hujan pada Minggu pagi. Kebetulan pada akhir pekan ini Anda tidak sedang bertugas dinas, meskipun Anda masih merasa agak lelah setelah bekerja penuh selama lima hari kerja. Sikap paling tepat Anda adalah...",
+      "opsi": {
+        "A": "Menyampaikan kepada ketua RT bahwa pembersihan saluran air seharusnya dikerjakan sepenuhnya oleh petugas kebersihan dinas, bukan warga.",
+        "B": "Mengirimkan sumbangan minuman dan makanan ringan untuk warga yang bekerja bakti disertai pesan permintaan maaf kepada ketua RT karena saya masih ingin beristirahat penuh di rumah.",
+        "C": "Tetap berada di dalam rumah tanpa memberi kabar kepada ketua RT karena menganggap akhir pekan adalah hak istirahat mutlak bagi pegawai.",
+        "D": "Ikut hadir membantu selama satu jam pertama lalu berpamitan dengan sopan jika memang masih ada keperluan keluarga mendesak.",
+        "E": "Hadir ikut kerja bakti sesuai kemampuan sekaligus bersilaturahmi mengenal tetangga di lingkungan baru."
+      },
+      "kunci": "E",
+      "skor_opsi": {
+        "E": 5,
+        "D": 4,
+        "B": 3,
+        "C": 2,
+        "A": 1
+      },
+      "inti_soal": "Mengaktualisasikan budaya gotong royong dan membaur positif di lingkungan masyarakat sekitar.",
+      "trik_cepat": "Kerja bakti warga saat libur = Hadir ikut gotong royong sesuai kemampuan + silaturahmi bangun kedekatan sosial (ASN membaur, bukan eksklusif)! (Kunci terbaik: Opsi E).",
+      "pembahasan": "1. Aspek & Prinsip ASN Ideal:\nAspek Sosial Budaya (Gotong Royong Lingkungan Tempat Tinggal di Tengah Kesibukan ASN). ASN hidup di tengah masyarakat dan menjadi teladan nilai luhur gotong royong serta kepedulian lingkungan (Sosial Budaya & Harmonis).\n\n2. Bedah Perbandingan Skor (5 sampai 1):\nUrutan Skor: E (5) > D (4) > B (3) > C (2) > A (1)\n• Opsi E (Skor 5): Mewujudkan teladan gotong royong dan kepedulian sosial ASN di tengah masyarakat, memperkuat harmoni lingkungan tempat tinggal.\n• Opsi D (Skor 4): Sudah menunjukkan kepedulian dan partisipasi langsung dalam gotong royong warga, namun membatasi waktu satu jam dengan alasan urusan mendesak yang tidak ada di soal masih di bawah komitmen penuh Opsi E.\n• Opsi B (Skor 3): Menunjukkan niat baik membantu logistik, tetapi kehadiran langsung jauh lebih efektif membangun kedekatan sosial di lingkungan baru.\n• Opsi C (Skor 2): Bersifat individualistis dan berpotensi menimbulkan kesan eksklusif sebagai warga baru.\n• Opsi A (Skor 1): Arogan, meremehkan budaya gotong royong bangsa, dan menciptakan jarak sosial dengan tetangga.\n\n3. Kata Kunci Skor Tinggi vs Red Flag:\nSkor Tinggi: hadir langsung gotong royong, silaturahmi hangat. Red Flag: menolak gotong royong dengan alasan tugas dinas, menutup diri tanpa kabar."
+    },
+    {
+      "no": 23,
+      "subtes": "TKP",
+      "topik": "Adaptasi terhadap Perkembangan TIK - Keamanan Kredensial & Autentikasi Dua Faktor (2FA) Akun Kedinasan",
+      "soal": "Tim keamanan informasi instansi mewajibkan seluruh pegawai mengaktifkan autentikasi dua faktor (2FA) dan mengganti kata sandi secara berkala pada portal layanan pegawai. Beberapa rekan mengeluh fitur tersebut merepotkan setiap kali masuk sistem sehingga berencana menuliskan kata sandi di kertas tempel di pinggir monitor. Sikap paling tepat Anda adalah...",
+      "opsi": {
+        "A": "Segera mengaktifkan 2FA pada akun saya dan menjelaskan kepada rekan bahwa fitur tersebut sangat penting untuk melindungi seluruh data kedinasan instansi dari ancaman peretasan pihak luar.",
+        "B": "Segera mengaktifkan 2FA dengan kata sandi kuat, mengingatkan rekan bahaya menulis sandi di monitor, dan membantu mereka mengatur aplikasi autentikator dengan mudah.",
+        "C": "Menunda pengaktifan 2FA dan ikut menempelkan catatan kata sandi di monitor karena pekerjaan loket menuntut login yang sangat cepat.",
+        "D": "Mengaktifkan 2FA pada akun pribadi saya sesuai edaran tim IT tanpa mencampuri cara rekan lain menyimpan kata sandi mereka.",
+        "E": "Mengaktifkan 2FA tetapi tetap memakai kata sandi sederhana yang sama dengan akun media sosial pribadi agar mudah diingat."
+      },
+      "kunci": "B",
+      "skor_opsi": {
+        "B": 5,
+        "A": 4,
+        "D": 3,
+        "E": 2,
+        "C": 1
+      },
+      "inti_soal": "Menerapkan kebersihan siber (2FA & pengelolaan kata sandi aman) serta membantu adaptasi rekan kerja.",
+      "trik_cepat": "2FA & kata sandi kantor = Segera aktifkan + Cegah tulis sandi di monitor + Bantu rekan pasang autentikator (keamanan sistem adalah tanggung jawab kolektif)! (Kunci terbaik: Opsi B).",
+      "pembahasan": "1. Aspek & Prinsip ASN Ideal:\nAspek Adaptasi terhadap Perkembangan TIK (Keamanan Kredensial & Autentikasi Dua Faktor (2FA) Akun Kedinasan). Adaptasi terhadap Perkembangan TIK menuntut disiplin keamanan informasi (cyber hygiene): satu akun yang bocor dapat menjadi pintu masuk peretasan seluruh jaringan instansi.\n\n2. Bedah Perbandingan Skor (5 sampai 1):\nUrutan Skor: B (5) > A (4) > D (3) > E (2) > C (1)\n• Opsi B (Skor 5): Patuh keamanan siber, proaktif mencegah celah kebocoran kredensial, sekaligus mendampingi rekan beradaptasi sehingga keamanan instansi terjaga menyeluruh.\n• Opsi A (Skor 4): Sudah patuh dan memberi edukasi kesadaran keamanan, namun belum mendampingi praktik pengaturan teknis bagi rekan yang merasa kesulitan.\n• Opsi D (Skor 3): Aman bagi akun sendiri, tetapi abai terhadap risiko kebocoran sistem bersama yang bisa masuk lewat kelalaian akun rekan seruangan.\n• Opsi E (Skor 2): Memakai ulang kata sandi (password reuse) membuka celah keamanan besar bila salah satu akun eksternal bocor.\n• Opsi C (Skor 1): Mengabaikan protokol keamanan SPBE dan membuka risiko serius penyalahgunaan akun kedinasan.\n\n3. Kata Kunci Skor Tinggi vs Red Flag:\nSkor Tinggi: aktifkan 2FA & sandi kuat, cegah tulis di monitor, bantu rekan setting. Red Flag: tempel sandi di monitor, pakai ulang sandi medsos."
+    },
+    {
+      "no": 24,
+      "subtes": "TKP",
+      "topik": "Adaptasi terhadap Perkembangan TIK - Menggunakan Perangkat Lunak Legal & Menolak Aplikasi Bajakan di Kantor",
+      "soal": "Untuk mengolah desain infografis layanan publik, seorang rekan menyarankan mengunduh perangkat lunak desain berbayar versi bajakan (crack) dari situs tidak resmi agar kantor tidak perlu mengeluarkan biaya lisensi. Tindakan paling tepat Anda adalah...",
+      "opsi": {
+        "A": "Memasang aplikasi bajakan tersebut di laptop pribadi saya saja untuk mengerjakan desain kantor agar komputer instansi tetap aman.",
+        "B": "Menolak memakai aplikasi bajakan karena melanggar aturan keamanan IT kantor dan memilih membuat desain sederhana memakai perangkat lunak bawaan yang sudah berlisensi.",
+        "C": "Langsung memasang perangkat lunak bajakan di komputer kantor karena hasil desainnya jauh lebih menarik dan menghemat anggaran negara.",
+        "D": "Menolak perangkat lunak bajakan karena berisiko malware dan melanggar hak cipta, lalu merekomendasikan aplikasi desain sumber terbuka/legal atau mengusulkan lisensi resmi.",
+        "E": "Menanyakan kepada tim IT apakah aplikasi bajakan tersebut aman jika dipasang di komputer yang tidak terhubung dengan jaringan internet kantor."
+      },
+      "kunci": "D",
+      "skor_opsi": {
+        "D": 5,
+        "B": 4,
+        "E": 3,
+        "A": 2,
+        "C": 1
+      },
+      "inti_soal": "Menolak perangkat lunak bajakan demi keamanan siber dan kepatuhan hukum serta memilih alternatif legal.",
+      "trik_cepat": "Aplikasi bajakan (crack) = Risiko MALWARE + Langgar UU Hak Cipta! Solusi Skor 5: Tolak + Pakai aplikasi legal/open-source atau ajukan lisensi resmi! (Kunci terbaik: Opsi D).",
+      "pembahasan": "1. Aspek & Prinsip ASN Ideal:\nAspek Adaptasi terhadap Perkembangan TIK (Menggunakan Perangkat Lunak Legal & Menolak Aplikasi Bajakan di Kantor). ASN melek TIK memahami bahwa perangkat lunak bajakan adalah jalur utama infeksi ransomware/pencurian data sekaligus pelanggaran hukum kekayaan intelektual.\n\n2. Bedah Perbandingan Skor (5 sampai 1):\nUrutan Skor: D (5) > B (4) > E (3) > A (2) > C (1)\n• Opsi D (Skor 5): Cerdas keamanan siber dan taat hukum HKI sekaligus solutif menghadirkan alternatif aplikasi legal/gratis yang produktif.\n• Opsi B (Skor 4): Sudah patuh hukum dan keamanan siber, meski menyarankan alternatif aplikasi sumber terbuka (open source) modern akan menghasilkan mutu desain lebih baik.\n• Opsi E (Skor 3): Masih membuka peluang pemakaian perangkat lunak ilegal yang melanggar UU Hak Cipta meski tanpa internet.\n• Opsi A (Skor 2): Tetap melanggar hukum hak cipta dan memindahkan risiko pencurian data dokumen kantor melalui malware di laptop pribadi.\n• Opsi C (Skor 1): Melanggar UU Hak Cipta dan membahayakan jaringan instansi dengan risiko malware/ransomware dari file crack.\n\n3. Kata Kunci Skor Tinggi vs Red Flag:\nSkor Tinggi: tolak bajakan (malware & HKI), pakai alternatif legal/open-source atau usul lisensi. Red Flag: pasang crack di kantor/laptop pribadi."
+    },
+    {
+      "no": 25,
+      "subtes": "TKP",
+      "topik": "Adaptasi terhadap Perkembangan TIK - Pemanfaatan Dasbor Data Real-Time untuk Pengambilan Keputusan",
+      "soal": "Instansi Anda baru mengembangkan dasbor pemantauan aduan warga secara waktu nyata (real-time), tetapi sebagian pegawai masih terbiasa membuat rekap manual bulanan di buku agenda sehingga respons atas aduan mendesak sering terlambat. Sebagai staf analis layanan, langkah paling tepat Anda adalah...",
+      "opsi": {
+        "A": "Memanfaatkan dasbor real-time untuk memetakan aduan prioritas harian, menyusun panduan singkat pembacaan dasbor, dan mendorong tim beralih ke pemantauan digital.",
+        "B": "Hanya membuka dasbor tersebut menjelang rapat evaluasi bulanan karena pemeriksaan harian dianggap menyita waktu kerja rutin.",
+        "C": "Tetap mengandalkan buku agenda manual sepenuhnya karena dianggap lebih mudah dibaca dan tidak bergantung pada koneksi internet.",
+        "D": "Menggunakan dasbor real-time sambil tetap menyalin seluruh isinya secara manual ke buku agenda agar rekap lama tidak terputus.",
+        "E": "Rutin memantau dasbor real-time setiap pagi untuk menindaklanjuti aduan yang menjadi bagian tugas saya agar waktu respons terhadap keluhan masyarakat menjadi jauh lebih cepat daripada sebelumnya."
+      },
+      "kunci": "A",
+      "skor_opsi": {
+        "A": 5,
+        "E": 4,
+        "D": 3,
+        "B": 2,
+        "C": 1
+      },
+      "inti_soal": "Mengoptimalkan dasbor data waktu nyata untuk mempercepat tindak lanjut pelayanan dan membangun budaya kerja berbasis data.",
+      "trik_cepat": "Ada dasbor real-time = Pakai aktif untuk deteksi prioritas harian + bantu tim beralih dari rekap manual (hindari kerja ganda salin ke buku)! (Kunci terbaik: Opsi A).",
+      "pembahasan": "1. Aspek & Prinsip ASN Ideal:\nAspek Adaptasi terhadap Perkembangan TIK (Pemanfaatan Dasbor Data Real-Time untuk Pengambilan Keputusan). Transformasi digital SPBE bertujuan menghadirkan layanan cepat berbasis data (data-driven decision making); manfaat dasbor baru optimal bila dipakai harian oleh seluruh tim.\n\n2. Bedah Perbandingan Skor (5 sampai 1):\nUrutan Skor: A (5) > E (4) > D (3) > B (2) > C (1)\n• Opsi A (Skor 5): Memaksimalkan teknologi informasi untuk percepatan keputusan berbasis data sekaligus menggerakkan budaya kerja digital tim.\n• Opsi E (Skor 4): Sudah adaptif memanfaatkan dasbor untuk kinerja sendiri, namun belum mengajak dan membantu rekan tim mengadopsi cara kerja berbasis dasbor.\n• Opsi D (Skor 3): Menimbulkan kerja ganda (duplikasi pencatatan) yang mengurangi manfaat efisiensi digitalisasi.\n• Opsi B (Skor 2): Menghilangkan keunggulan utama pemantauan real-time dalam mendeteksi aduan darurat sejak dini.\n• Opsi C (Skor 1): Resisten terhadap pemanfaatan TIK dan memperlambat kualitas respons pelayanan publik.\n\n3. Kata Kunci Skor Tinggi vs Red Flag:\nSkor Tinggi: pakai dasbor real-time harian, buat panduan singkat, ajak tim beralih. Red Flag: tetap pakai buku manual, hanya dibuka sebulan sekali."
+    },
+    {
+      "no": 26,
+      "subtes": "TKP",
+      "topik": "Adaptasi terhadap Perkembangan TIK - Menghadapi Tanda Tangan Elektronik (TTE) yang Diragukan Pemohon",
+      "soal": "Seorang pemohon surat keterangan menolak menerima dokumen resmi bertanda tangan elektronik (TTE) tersertifikasi dengan kode QR dari kantor Anda, dan bersikeras meminta tanda tangan basah serta stempel tinta karena khawatir tidak diakui saat melamar kerja. Tindakan paling tepat Anda adalah...",
+      "opsi": {
+        "A": "Menegaskan dengan nada kesal bahwa zaman sudah serba digital sehingga warga harus menerima dokumen tersebut tanpa banyak bertanya.",
+        "B": "Menjelaskan dengan ramah dasar hukum keabsahan TTE tersertifikasi (BSrE/UU ITE), mendemonstrasikan cara memindai kode QR verifikasi, serta siap membantu konfirmasi bila diperlukan.",
+        "C": "Memintakan tanda tangan basah dan stempel manual dari pimpinan khusus untuk pemohon tersebut agar ia tidak lagi memperpanjang perdebatan.",
+        "D": "Menjelaskan secara sopan bahwa tanda tangan elektronik resmi memiliki kekuatan hukum yang sama sahnya dengan tanda tangan basah dan stempel tinta sesuai peraturan perundang-undangan yang berlaku.",
+        "E": "Menyerahkan salinan surat edaran tentang pemberlakuan tanda tangan elektronik agar pemohon dapat melampirkannya saat melamar kerja."
+      },
+      "kunci": "B",
+      "skor_opsi": {
+        "B": 5,
+        "D": 4,
+        "E": 3,
+        "C": 2,
+        "A": 1
+      },
+      "inti_soal": "Mengedukasi masyarakat secara sabar dan demonstratif tentang keabsahan hukum Tanda Tangan Elektronik (TTE).",
+      "trik_cepat": "Warga ragu TTE/QR = Jelaskan ramah kekuatan hukumnya (UU ITE/BSrE) + Demo langsung scan QR biar yakin + siap bantu konfirmasi! (Kunci terbaik: Opsi B).",
+      "pembahasan": "1. Aspek & Prinsip ASN Ideal:\nAspek Adaptasi terhadap Perkembangan TIK (Menghadapi Tanda Tangan Elektronik (TTE) yang Diragukan Pemohon). Adopsi TIK di sektor publik membutuhkan literasi kepada masyarakat; petugas yang sabar mendemonstrasikan cara verifikasi QR mempercepat kepercayaan publik pada layanan digital.\n\n2. Bedah Perbandingan Skor (5 sampai 1):\nUrutan Skor: B (5) > D (4) > E (3) > C (2) > A (1)\n• Opsi B (Skor 5): Edukatif, sabar, dan membangun literasi digital masyarakat melalui pembuktian langsung keaslian TTE tanpa mengembalikan proses ke cara manual.\n• Opsi D (Skor 4): Sudah memberikan edukasi hukum dengan sopan, namun belum mendemonstrasikan langsung pemindaian kode QR agar warga benar-benar yakin.\n• Opsi E (Skor 3): Cukup membantu secara administratif, tetapi kurang menghadirkan komunikasi persuasif dan pembuktian verifikasi kode QR secara langsung.\n• Opsi C (Skor 2): Melemahkan konsistensi kebijakan transformasi digital instansi dan menciptakan standar ganda dokumen.\n• Opsi A (Skor 1): Tidak ramah, tidak edukatif, dan merusak citra pelayanan digital pemerintah.\n\n3. Kata Kunci Skor Tinggi vs Red Flag:\nSkor Tinggi: edukasi ramah dasar hukum TTE, demo scan QR langsung, jaminan konfirmasi. Red Flag: nada kesal, kembali pakai tanda tangan basah melanggar SOP digital."
+    },
+    {
+      "no": 27,
+      "subtes": "TKP",
+      "topik": "Adaptasi terhadap Perkembangan TIK - Menjaga Keamanan Data saat Bekerja di Jaringan Wi-Fi Publik",
+      "soal": "Saat sedang melakukan perjalanan dinas luar kota dan menunggu jadwal penerbangan di bandara, Anda diminta atasan segera memeriksa dan mengirimkan revisi dokumen anggaran internal instansi. Di bandara tersedia Wi-Fi publik gratis tanpa kata sandi. Langkah paling aman secara TIK yang Anda ambil adalah...",
+      "opsi": {
+        "A": "Menghubungkan laptop dinas ke Wi-Fi publik bandara sambil mematikan firewall perangkat agar koneksi internet berjalan lebih lancar.",
+        "B": "Menggunakan tethering internet pribadi dari ponsel saya untuk mengakses portal resmi instansi agar tidak terhubung ke Wi-Fi publik bandara.",
+        "C": "Menggunakan Wi-Fi publik bandara namun memastikan situs portal instansi sudah berawalan HTTPS dan segera keluar (logout) dari seluruh akun setelah proses pengiriman berkas selesai dilakukan.",
+        "D": "Memakai tethering seluler pribadi atau VPN resmi instansi lalu mengirim berkas lewat kanal resmi terenkripsi.",
+        "E": "Mengirimkan dokumen lewat Wi-Fi publik bandara menggunakan aplikasi pesan instan pribadi supaya proses unggahnya lebih cepat."
+      },
+      "kunci": "D",
+      "skor_opsi": {
+        "D": 5,
+        "B": 4,
+        "C": 3,
+        "E": 2,
+        "A": 1
+      },
+      "inti_soal": "Menerapkan keamanan jaringan (tethering pribadi / VPN resmi) saat mengakses dokumen kedinasan di ruang publik.",
+      "trik_cepat": "Kirim dokumen dinas di tempat umum (bandara/kafe) = HINDARI Wi-Fi publik gratisan! Pakai tethering seluler pribadi / VPN resmi instansi + kanal terenkripsi! (Kunci terbaik: Opsi D).",
+      "pembahasan": "1. Aspek & Prinsip ASN Ideal:\nAspek Adaptasi terhadap Perkembangan TIK (Menjaga Keamanan Data saat Bekerja di Jaringan Wi-Fi Publik). Wi-Fi publik terbuka sangat rawan penyadapan data (sniffing/MITM). ASN adaptif TIK wajib melindungi kerahasiaan data negara bahkan saat bekerja secara mobile.\n\n2. Bedah Perbandingan Skor (5 sampai 1):\nUrutan Skor: D (5) > B (4) > C (3) > E (2) > A (1)\n• Opsi D (Skor 5): Menerapkan praktik keamanan jaringan terbaik (hindari Wi-Fi publik terbuka untuk dokumen sensitif, gunakan koneksi aman/VPN resmi dan kanal terenkripsi).\n• Opsi B (Skor 4): Sudah sangat baik menghindari Wi-Fi publik tak aman; melengkapi dengan VPN/enkripsi kanal resmi makin menyempurnakan proteksi.\n• Opsi C (Skor 3): Tetap menyisakan risiko penyadapan/serangan man-in-the-middle pada Wi-Fi publik terbuka dibanding memakai jaringan seluler pribadi atau VPN.\n• Opsi E (Skor 2): Menggabungkan dua celah risiko sekaligus: jaringan publik tak aman dan kanal pesan nonresmi.\n• Opsi A (Skor 1): Tindakan sangat berbahaya yang membuka celah serangan siber langsung ke perangkat dinas.\n\n3. Kata Kunci Skor Tinggi vs Red Flag:\nSkor Tinggi: tethering pribadi / VPN resmi, kanal resmi terenkripsi. Red Flag: matikan firewall di Wi-Fi publik, kirim dokumen rahasia lewat Wi-Fi gratis tak aman."
+    },
+    {
+      "no": 28,
+      "subtes": "TKP",
+      "topik": "Adaptasi terhadap Perkembangan TIK - Verifikasi Informasi Digital Sebelum Dipublikasikan di Akun Resmi Instansi",
+      "soal": "Sebagai pengelola media sosial resmi dinas, Anda menerima kiriman grafik statistik capaian pembangunan dari grup tidak resmi yang tampilannya sangat menarik dan berpotensi mendapat banyak suka jika segera diunggah. Namun sumber data dan tahun pengukurannya tidak tercantum jelas. Sikap paling tepat Anda adalah...",
+      "opsi": {
+        "A": "Mengunggah grafik tersebut dengan menambahkan keterangan di takarir bahwa data masih bersifat sementara dan menunggu pembaruan resmi.",
+        "B": "Mengunggah grafik tersebut terlebih dahulu demi mengejar momen tren harian lalu menghapusnya kemudian apabila ada warga yang mengoreksi.",
+        "C": "Menunda pengunggahan grafik tersebut hingga saya mendapat konfirmasi tertulis dari atasan apakah data capaian tersebut memang akurat dan boleh dipublikasikan melalui media sosial resmi dinas.",
+        "D": "Langsung mengunggah grafik tersebut sambil menambahkan logo instansi agar terlihat lebih resmi dan menarik interaksi pengikut.",
+        "E": "Menahan unggahan tersebut, memverifikasi keakuratan angka kepada bidang pengampu data resmi terlebih dahulu, lalu membuat konten terverifikasi dengan sumber jelas."
+      },
+      "kunci": "E",
+      "skor_opsi": {
+        "E": 5,
+        "C": 4,
+        "A": 3,
+        "B": 2,
+        "D": 1
+      },
+      "inti_soal": "Menjaga akurasi dan validitas data pada kanal publikasi digital resmi instansi sebelum disebarluaskan.",
+      "trik_cepat": "Admin medsos instansi dapat data bagus tapi sumber tak jelas = TAHAN dulu + Verifikasi ke bidang data resmi + Publikasikan dengan sumber sahih! (Kunci terbaik: Opsi E).",
+      "pembahasan": "1. Aspek & Prinsip ASN Ideal:\nAspek Adaptasi terhadap Perkembangan TIK (Verifikasi Informasi Digital Sebelum Dipublikasikan di Akun Resmi Instansi). Kredibilitas komunikasi digital pemerintah bergantung pada akurasi, bukan kecepatan semata. Setiap data di akun resmi wajib lolos verifikasi (single source of truth).\n\n2. Bedah Perbandingan Skor (5 sampai 1):\nUrutan Skor: E (5) > C (4) > A (3) > B (2) > D (1)\n• Opsi E (Skor 5): Menjunjung tinggi akurasi informasi publik dan kredibilitas kanal digital instansi melalui verifikasi sumber resmi sebelum publikasi.\n• Opsi C (Skor 4): Sudah berhati-hati menahan konten belum terverifikasi, meski inisiatif proaktif mengecek ke bidang data dan menyusun ulang konten resmi lebih solutif.\n• Opsi A (Skor 3): Tetap berisiko menyebarkan data keliru lewat kanal resmi negara; disclaimer tidak membenarkan publikasi data yang belum diverifikasi.\n• Opsi B (Skor 2): Mengutamakan kecepatan/viralitas di atas akurasi dan merusak kepercayaan publik terhadap informasi resmi pemerintah.\n• Opsi D (Skor 1): Menyebarkan informasi tidak terverifikasi atas nama instansi negara yang dapat berujung pada disinformasi publik.\n\n3. Kata Kunci Skor Tinggi vs Red Flag:\nSkor Tinggi: tahan publikasi, verifikasi ke bidang data resmi, cantumkan sumber jelas. Red Flag: pasang logo instansi tanpa cek, unggah dulu hapus belakangan."
+    },
+    {
+      "no": 29,
+      "subtes": "TKP",
+      "topik": "Adaptasi terhadap Perkembangan TIK - Pembelajaran Mandiri Keterampilan Digital Baru untuk Efisiensi Kerja",
+      "soal": "Unit kerja Anda mulai diminta menyajikan analisis tren layanan dalam bentuk visualisasi peta dan grafik interaktif, sementara keterampilan Anda selama ini masih terbatas pada pengolahan tabel angka dasar. Jadwal pelatihan TIK dari kantor baru tersedia semester depan. Sikap paling tepat Anda adalah...",
+      "opsi": {
+        "A": "Segera belajar mandiri lewat kursus daring kredibel dan dokumentasi resmi, mempraktikkan pada data simulasi kerja, lalu membagikan hasilnya untuk masukan tim.",
+        "B": "Tetap menyajikan laporan dalam format tabel angka biasa sambil memberi catatan bahwa pelatihan visualisasi data belum diselenggarakan kantor.",
+        "C": "Mempelajari tutorial dasar visualisasi data secara mandiri di waktu luang agar saya mulai memahami cara kerjanya sebelum pelatihan resmi tiba.",
+        "D": "Meminta rekan yang sudah mahir mengerjakan seluruh bagian visualisasi grafik sementara saya fokus menyiapkan tabel angka mentahnya saja.",
+        "E": "Menyatakan kepada atasan bahwa tugas visualisasi interaktif seharusnya hanya dibebankan kepada pegawai muda lulusan bidang informatika."
+      },
+      "kunci": "A",
+      "skor_opsi": {
+        "A": 5,
+        "C": 4,
+        "D": 3,
+        "B": 2,
+        "E": 1
+      },
+      "inti_soal": "Menunjukkan semangat pembelajaran mandiri (upskilling) dalam menguasai perangkat lunak analisis/visualisasi modern.",
+      "trik_cepat": "Tuntutan skill digital baru + diklat masih lama = Belajar mandiri dari sumber kredibel + Praktik langsung di data kerja + Minta masukan tim! (Kunci terbaik: Opsi A).",
+      "pembahasan": "1. Aspek & Prinsip ASN Ideal:\nAspek Adaptasi terhadap Perkembangan TIK (Pembelajaran Mandiri Keterampilan Digital Baru untuk Efisiensi Kerja). Di era perkembangan TIK yang sangat cepat, ASN tidak boleh bergantung pada pelatihan formal semata; belajar mandiri yang aplikatif adalah kunci ketangguhan karier.\n\n2. Bedah Perbandingan Skor (5 sampai 1):\nUrutan Skor: A (5) > C (4) > D (3) > B (2) > E (1)\n• Opsi A (Skor 5): Proaktif meningkatkan kompetensi digital (upskilling mandiri), langsung aplikatif pada pekerjaan, dan kolaboratif meminta umpan balik.\n• Opsi C (Skor 4): Sudah berinisiatif belajar mandiri dengan baik, meski mempraktikkan langsung pada kasus kerja dan berdiskusi dengan tim mempercepat penguasaan.\n• Opsi D (Skor 3): Cukup menjaga target jangka pendek lewat pembagian kerja, tetapi membuat kompetensi digital pribadi tidak berkembang.\n• Opsi B (Skor 2): Pasif menunggu pelatihan formal dan lamban menyesuaikan diri dengan standar kerja modern.\n• Opsi E (Skor 1): Menolak belajar teknologi baru dan bertentangan dengan nilai Adaptif serta Kompeten BerAKHLAK.\n\n3. Kata Kunci Skor Tinggi vs Red Flag:\nSkor Tinggi: upskilling mandiri, praktik pada kasus nyata, kolaborasi umpan balik. Red Flag: pasif tunggu diklat, lempar ke pegawai muda/IT."
+    },
+    {
+      "no": 30,
+      "subtes": "TKP",
+      "topik": "Adaptasi terhadap Perkembangan TIK - Menjaga Etika & Fokus Kerja Saat Menggunakan Perangkat Digital Pribadi",
+      "soal": "Instansi memperbolehkan pegawai membawa ponsel pribadi ke meja kerja untuk menunjang komunikasi cepat koordinasi layanan. Namun Anda menyadari beberapa rekan kerap membuka media sosial dan belanja daring cukup lama di sela-sela antrean pelayanan warga sehingga respons mereka melambat. Sikap paling tepat Anda adalah...",
+      "opsi": {
+        "A": "Hanya membuka media sosial pribadi saat ruang tunggu sedang benar-benar sepi agar tidak terlihat oleh masyarakat yang datang.",
+        "B": "Tetap disiplin menyimpan ponsel pribadi dalam mode senyap saat melayani warga agar fokus pekerjaan saya di loket sama sekali tidak terganggu oleh notifikasi percakapan maupun pesan pribadi.",
+        "C": "Menjaga disiplin pribadi memakai ponsel hanya untuk keperluan dinas saat jam layanan, serta mengingatkan rekan secara hangat saat antrean padat agar fokus melayani.",
+        "D": "Ikut membuka media sosial di sela-sela pelayanan karena pimpinan tidak menerapkan larangan tegas membawa ponsel ke loket.",
+        "E": "Memfoto rekan yang sedang bermain ponsel di jam layanan lalu mengirimkannya secara anonim ke grup pimpinan agar mereka diberi teguran."
+      },
+      "kunci": "C",
+      "skor_opsi": {
+        "C": 5,
+        "B": 4,
+        "A": 3,
+        "E": 2,
+        "D": 1
+      },
+      "inti_soal": "Menerapkan disiplin penggunaan perangkat digital pribadi dan etika kerja selama jam pelayanan publik.",
+      "trik_cepat": "Ponsel di meja layanan = Disiplin pribadi fokus keperluan dinas + Ingatkan rekan secara hangat saat antrean ramai! (Kunci terbaik: Opsi C).",
+      "pembahasan": "1. Aspek & Prinsip ASN Ideal:\nAspek Adaptasi terhadap Perkembangan TIK (Menjaga Etika & Fokus Kerja Saat Menggunakan Perangkat Digital Pribadi). Adaptasi TIK yang bijak berarti mengendalikan teknologi agar menunjang produktivitas, bukan menjadi sumber distraksi yang mengurangi mutu pelayanan masyarakat.\n\n2. Bedah Perbandingan Skor (5 sampai 1):\nUrutan Skor: C (5) > B (4) > A (3) > E (2) > D (1)\n• Opsi C (Skor 5): Memberi keteladanan etika digital di tempat kerja sekaligus menjaga mutu layanan tim lewat pengingat persahabatan yang santun.\n• Opsi B (Skor 4): Sudah menunjukkan integritas dan kedisiplinan digital pribadi yang kuat, meski mengingatkan rekan terdekat secara halus ikut menjaga citra unit.\n• Opsi A (Skor 3): Masih memakai jam kerja untuk aktivitas nonkedinasan meskipun dilakukan saat antrean sedang sepi.\n• Opsi E (Skor 2): Kurang etis secara kebersamaan tim karena langsung menjatuhkan rekan tanpa pengingat kekeluargaan terlebih dahulu.\n• Opsi D (Skor 1): Menormalisasi ketidakdisiplinan dan menurunkan kualitas serta wibawa pelayanan publik.\n\n3. Kata Kunci Skor Tinggi vs Red Flag:\nSkor Tinggi: disiplin fokus layanan, teladan etika digital, ingatkan rekan secara hangat. Red Flag: main medsos/belanja online di loket, memfoto diam-diam tanpa tegur santun."
+    },
+    {
+      "no": 31,
+      "subtes": "TKP",
+      "topik": "Profesionalisme - Menjaga Fokus & Integritas di Tengah Rumor Mutasi/Rotasi Jabatan",
+      "soal": "Beredar kabar belum resmi di lingkungan kantor bahwa bulan depan akan ada rotasi besar-besaran antarunit sehingga sebagian pegawai mulai kehilangan semangat bekerja dan sering berkumpul membahas spekulasi penempatan baru di jam kerja. Sikap paling profesional yang Anda tunjukkan adalah...",
+      "opsi": {
+        "A": "Tetap fokus menyelesaikan seluruh target kinerja saya dengan mutu terbaik, tidak ikut menyebarkan rumor, serta siap ditempatkan di mana pun sesuai kebutuhan organisasi.",
+        "B": "Tetap bekerja menyelesaikan seluruh tugas harian seperti biasa dan berusaha menghindari perbincangan spekulasi rotasi pegawai bersama rekan lain selama jam kerja resmi sedang berlangsung.",
+        "C": "Menunda memulai inisiatif perbaikan kerja jangka panjang karena khawatir bulan depan saya sudah dipindahkan ke unit lain.",
+        "D": "Ikut berdiskusi panjang tentang rumor mutasi di jam kerja dan mencari koneksi agar tidak dipindahkan ke unit yang beban kerjanya tinggi.",
+        "E": "Tetap menuntaskan tugas prioritas sambil sesekali menanyakan perkembangan kabar rotasi tersebut kepada kenalan di bagian kepegawaian."
+      },
+      "kunci": "A",
+      "skor_opsi": {
+        "A": 5,
+        "B": 4,
+        "E": 3,
+        "C": 2,
+        "D": 1
+      },
+      "inti_soal": "Mempertahankan etos kerja, fokus target, dan kesiapan penempatan di tengah ketidakpastian isu rotasi.",
+      "trik_cepat": "Ada rumor mutasi/rotasi = Tetap fokus mutu kerja terbaik + Tidak sebar rumor + Siap ditempatkan di mana pun sesuai kebutuhan organisasi! (Kunci terbaik: Opsi A).",
+      "pembahasan": "1. Aspek & Prinsip ASN Ideal:\nAspek Profesionalisme (Menjaga Fokus & Integritas di Tengah Rumor Mutasi/Rotasi Jabatan). Profesionalisme dan Loyalitas ASN menuntut kinerja tetap prima dalam segala situasi serta kesediaan ditempatkan di seluruh unit/wilayah NKRI.\n\n2. Bedah Perbandingan Skor (5 sampai 1):\nUrutan Skor: A (5) > B (4) > E (3) > C (2) > D (1)\n• Opsi A (Skor 5): Menunjukkan loyalitas, kematangan profesional, dan kesiapan pengabdian di seluruh wilayah/unit tanpa terganggu isu yang belum pasti.\n• Opsi B (Skor 4): Sudah sangat baik menjaga fokus dan disiplin pribadi, meski sikap siap sedia menerima amanah penempatan baru makin menyempurnakan profesionalisme ASN.\n• Opsi E (Skor 3): Cukup menjaga pekerjaan utama, tetapi masih terpengaruh kecemasan spekulasi sehingga mengurangi ketenangan kerja.\n• Opsi C (Skor 2): Menurunkan komitmen profesional akibat spekulasi; setiap perbaikan yang dirintis tetap bermanfaat bagi organisasi meski pegawai berpindah unit.\n• Opsi D (Skor 1): Tidak disiplin, melanggar etos kerja profesional, dan berusaha menghindari amanah penugasan.\n\n3. Kata Kunci Skor Tinggi vs Red Flag:\nSkor Tinggi: fokus target bermutu, tolak rumor, siap ditempatkan di mana pun. Red Flag: cari koneksi hindari mutasi, tunda kerja karena isu."
+    },
+    {
+      "no": 32,
+      "subtes": "TKP",
+      "topik": "Profesionalisme - Menyikapi Evaluasi Kinerja Pribadi yang Menurun Secara Objektif",
+      "soal": "Pada penilaian kinerja semester ini, atasan memberikan catatan bahwa ketepatan analisis tertulis Anda sudah sangat baik, namun keterampilan presentasi lisan Anda di hadapan pemangku kepentingan masih perlu ditingkatkan sehingga nilai keseluruhan Anda sedikit di bawah ekspektasi pribadi. Respons paling profesional Anda adalah...",
+      "opsi": {
+        "A": "Menyampaikan keberatan secara tertulis karena merasa keunggulan analisis data saya seharusnya sudah cukup menutupi sedikit kekurangan yang muncul pada sesi presentasi lisan di hadapan mitra.",
+        "B": "Merasa kecewa berat hingga menurunkan semangat kontribusi pada tugas tim di semester berikutnya karena merasa kerja keras tidak dihargai.",
+        "C": "Menerima umpan balik secara terbuka, meminta saran konkret dari atasan, dan menyusun rencana latihan presentasi yang terukur.",
+        "D": "Menerima nilai evaluasi tersebut tanpa berkomentar apa pun karena keputusan penilaian sepenuhnya merupakan kewenangan atasan.",
+        "E": "Menerima hasil penilaian tersebut secara terbuka dan bertekad melatih kemampuan berbicara di depan umum secara mandiri di luar jam kerja."
+      },
+      "kunci": "C",
+      "skor_opsi": {
+        "C": 5,
+        "E": 4,
+        "D": 3,
+        "A": 2,
+        "B": 1
+      },
+      "inti_soal": "Menjadikan umpan balik evaluasi kinerja sebagai pemicu perbaikan kompetensi secara terbuka dan terukur.",
+      "trik_cepat": "Nilai evaluasi kurang dari ekspektasi = Terima lapang dada + Minta saran konkret atasan + Susun rencana latihan terukur (growth mindset)! (Kunci terbaik: Opsi C).",
+      "pembahasan": "1. Aspek & Prinsip ASN Ideal:\nAspek Profesionalisme (Menyikapi Evaluasi Kinerja Pribadi yang Menurun Secara Objektif). ASN Kompeten dan Profesional memandang kritik objektif atasan sebagai aset pengembangan karier, bukan ancaman terhadap harga diri.\n\n2. Bedah Perbandingan Skor (5 sampai 1):\nUrutan Skor: C (5) > E (4) > D (3) > A (2) > B (1)\n• Opsi C (Skor 5): Menunjukkan growth mindset (pola pikir bertumbuh), terbuka terhadap evaluasi objektif, dan langsung menindaklanjutinya dengan aksi perbaikan nyata.\n• Opsi E (Skor 4): Sudah lapang dada dan berinisiatif memperbaiki diri, namun meminta saran spesifik dari atasan akan membuat latihan lebih tepat sasaran.\n• Opsi D (Skor 3): Menerima secara pasif tanpa menggali umpan balik konstruktif untuk pengembangan diri.\n• Opsi A (Skor 2): Bersikap defensif dan kurang menyadari pentingnya komunikasi lisan dalam jabatan aparatur.\n• Opsi B (Skor 1): Emosional, tidak dewasa secara profesional, dan merugikan kinerja organisasi.\n\n3. Kata Kunci Skor Tinggi vs Red Flag:\nSkor Tinggi: terima terbuka, minta saran spesifik, buat rencana latihan nyata. Red Flag: defensif protes nilai, menurunkan kinerja karena emosi."
+    },
+    {
+      "no": 33,
+      "subtes": "TKP",
+      "topik": "Profesionalisme - Ketelitian Memverifikasi Dokumen Sebelum Pengesahan Pimpinan",
+      "soal": "Atasan meminta Anda segera menyerahkan draf surat keputusan penting untuk ditandatangani sebelum beliau berangkat ke bandara dalam dua puluh menit. Saat memeriksa cepat di menit terakhir, Anda menemukan satu angka nominal anggaran di lampiran tidak cocok dengan berita acara pembahasan. Tindakan paling tepat Anda adalah...",
+      "opsi": {
+        "A": "Segera memberi tahu atasan mengenai ketidaksesuaian angka tersebut dan meminta izin agar surat keputusan ditandatangani secara elektronik setelah angkanya diverifikasi ulang.",
+        "B": "Tetap meminta tanda tangan atasan hari ini karena jadwal penerbangan mendesak, lalu berencana mencetak ulang halaman lampiran secara terpisah besok.",
+        "C": "Membiarkan angka tersebut apa adanya selama tidak terlalu mencolok agar atasan tidak marah akibat keterlambatan pengajuan berkas.",
+        "D": "Langsung mengubah sendiri angka pada lampiran mengikuti berita acara tanpa sempat mengonfirmasi ulang ke bagian penyusun anggaran agar cepat ditandatangani.",
+        "E": "Segera menghentikan pengajuan tanda tangan, melapor jujur kepada atasan mengenai ketidaksesuaian angka, lalu mengoreksinya bersama bagian terkait sebelum disahkan."
+      },
+      "kunci": "E",
+      "skor_opsi": {
+        "E": 5,
+        "A": 4,
+        "D": 3,
+        "B": 2,
+        "C": 1
+      },
+      "inti_soal": "Menjaga akurasi dan kepastian hukum dokumen negara meski berada di bawah tekanan waktu pimpinan.",
+      "trik_cepat": "Temu salah angka jelang tanda tangan pimpinan = TAHAN pengesahan + Lapor jujur ke atasan + Verifikasi/koreksi dengan bagian terkait sebelum diteken! (Kunci terbaik: Opsi E).",
+      "pembahasan": "1. Aspek & Prinsip ASN Ideal:\nAspek Profesionalisme (Ketelitian Memverifikasi Dokumen Sebelum Pengesahan Pimpinan). Prinsip Akuntabel menuntut ketelitian tanpa kompromi pada dokumen resmi negara; mencegah kesalahan tanda tangan justru melindungi pimpinan dan institusi dari masalah hukum.\n\n2. Bedah Perbandingan Skor (5 sampai 1):\nUrutan Skor: E (5) > A (4) > D (3) > B (2) > C (1)\n• Opsi E (Skor 5): Mengutamakan akurasi dan kepastian hukum dokumen negara di atas tekanan kecepatan semata, sekaligus bertindak cepat dan transparan.\n• Opsi A (Skor 4): Sangat akuntabel menjaga keabsahan dokumen dan menawarkan solusi TTE yang fleksibel bagi jadwal pimpinan, tetapi belum secara eksplisit melibatkan verifikasi bersama bagian penyusun anggaran terkait sebelum pengesahan seperti Opsi E.\n• Opsi D (Skor 3): Niatnya cepat memperbaiki, tetapi mengubah angka anggaran tanpa konfirmasi bagian terkait berisiko menimbulkan kekeliruan baru.\n• Opsi B (Skor 2): Berbahaya secara hukum administrasi karena menandatangani dokumen negara yang diketahui keliru.\n• Opsi C (Skor 1): Lalai, tidak bertanggung jawab, dan membahayakan pimpinan serta keuangan negara secara hukum.\n\n3. Kata Kunci Skor Tinggi vs Red Flag:\nSkor Tinggi: tahan tanda tangan, lapor jujur, verifikasi & koreksi akurat sebelum sah. Red Flag: tetap minta tanda tangan lalu ganti lampiran diam-diam, biarkan salah."
+    },
+    {
+      "no": 34,
+      "subtes": "TKP",
+      "topik": "Profesionalisme - Menjaga Komitmen Jam Kerja Saat Menjalankan Tugas Dinas Luar",
+      "soal": "Anda ditugaskan menghadiri rapat koordinasi di instansi provinsi lain yang dijadwalkan berlangsung pukul 09.00 hingga 12.00 WIB. Ternyata rapat selesai lebih cepat pada pukul 11.00 WIB, sementara lokasi kantor Anda sendiri hanya berjarak 25 menit perjalanan. Tindakan paling profesional Anda adalah...",
+      "opsi": {
+        "A": "Mengirimkan ringkasan hasil rapat lewat pesan singkat kepada atasan lalu menanyakan apakah saya perlu kembali ke kantor atau boleh bekerja dari rumah.",
+        "B": "Kembali ke kantor untuk melaporkan ringkasan hasil rapat kepada atasan dan melanjutkan penyelesaian pekerjaan rutin saya hingga jam kerja resmi berakhir.",
+        "C": "Langsung pulang ke rumah pukul 11.00 WIB karena menganggap tugas surat dinas luar hari itu sudah resmi berakhir begitu rapat ditutup.",
+        "D": "Memanfaatkan sisa waktu kerja siang tersebut untuk mengurus keperluan pribadi di pusat perbelanjaan dekat lokasi rapat sebelum pulang ke rumah.",
+        "E": "Menyusun notulensi singkat hasil rapat terlebih dahulu dari lokasi pertemuan, lalu kembali ke kantor setelah jam istirahat siang selesai untuk melanjutkan penyelesaian pekerjaan rutin saya."
+      },
+      "kunci": "B",
+      "skor_opsi": {
+        "B": 5,
+        "E": 4,
+        "A": 3,
+        "D": 2,
+        "C": 1
+      },
+      "inti_soal": "Menjaga disiplin jam kerja dan akuntabilitas penugasan dinas luar tanpa pengawasan langsung.",
+      "trik_cepat": "Rapat dinas luar selesai lebih cepat + kantor dekat = Segera kembali ke kantor + laporkan hasil rapat + lanjutkan pekerjaan hingga jam pulang! (Kunci terbaik: Opsi B).",
+      "pembahasan": "1. Aspek & Prinsip ASN Ideal:\nAspek Profesionalisme (Menjaga Komitmen Jam Kerja Saat Menjalankan Tugas Dinas Luar). Profesionalisme diukur dari kejujuran mengelola waktu kerja negara meski sedang bertugas di luar kantor tanpa absensi fisik langsung.\n\n2. Bedah Perbandingan Skor (5 sampai 1):\nUrutan Skor: B (5) > E (4) > A (3) > D (2) > C (1)\n• Opsi B (Skor 5): Menunjukkan disiplin waktu, akuntabilitas penugasan dinas luar, dan tanggung jawab penuh terhadap jam kerja negara.\n• Opsi E (Skor 4): Tetap bertanggung jawab kembali bekerja dan menyusun laporan, meski kembali segera sebelum istirahat lebih mencerminkan efisiensi waktu kerja.\n• Opsi A (Skor 3): Tertib melapor, namun sebaiknya berinisiatif langsung kembali ke kantor karena jarak sangat dekat dan tidak ada jadwal penugasan lanjutan.\n• Opsi D (Skor 2): Menyalahgunakan jam kerja dinas luar untuk urusan pribadi.\n• Opsi C (Skor 1): Melanggar disiplin jam kerja ASN dan mencederai integritas kepercayaan atasan.\n\n3. Kata Kunci Skor Tinggi vs Red Flag:\nSkor Tinggi: kembali ke kantor, lapor ringkasan rapat, tuntaskan kerja hingga jam pulang. Red Flag: langsung pulang rumah, jalan-jalan ke mal di jam kerja."
+    },
+    {
+      "no": 35,
+      "subtes": "TKP",
+      "topik": "Profesionalisme - Konsistensi Menjalankan SOP Keselamatan Kerja di Lapangan",
+      "soal": "Saat melakukan inspeksi fisik proyek jembatan bersama tim teknis, cuaca sangat terik sehingga beberapa rekan memilih melepas helm proyek dan rompi keselamatan karena merasa gerah dan menganggap inspeksi hanya berlangsung lima belas menit. Sikap paling profesional Anda adalah...",
+      "opsi": {
+        "A": "Tetap mengenakan helm dan rompi keselamatan lengkap sepanjang inspeksi berlangsung meskipun rekan lain melepasnya karena gerah.",
+        "B": "Tidak membawa alat pelindung diri sejak awal keberangkatan karena inspeksi hanya bersifat pemantauan visual singkat.",
+        "C": "Ikut melepas helm proyek agar tidak terlihat terlalu kaku di depan rekan lapangan, asalkan tetap berjalan berhati-hati menjauhi area pengoperasian alat berat dan tetap mengenakan rompi proyek.",
+        "D": "Tetap mengenakan seluruh alat pelindung diri (APD) secara lengkap selama di lokasi dan mengingatkan rekan dengan santun pentingnya kepatuhan SOP keselamatan kerja.",
+        "E": "Tetap memakai rompi keselamatan tetapi melepas helm proyek sebentar saat beristirahat di pinggir area konstruksi."
+      },
+      "kunci": "D",
+      "skor_opsi": {
+        "D": 5,
+        "A": 4,
+        "E": 3,
+        "C": 2,
+        "B": 1
+      },
+      "inti_soal": "Menegakkan kepatuhan SOP Keselamatan dan Kesehatan Kerja (K3) secara konsisten di lapangan.",
+      "trik_cepat": "SOP K3 di lapangan = ZERO kompromi meski panas/sebentar! Tetap pakai APD lengkap + ingatkan rekan dengan santun! (Kunci terbaik: Opsi D).",
+      "pembahasan": "1. Aspek & Prinsip ASN Ideal:\nAspek Profesionalisme (Konsistensi Menjalankan SOP Keselamatan Kerja di Lapangan). Profesionalisme teknis menghormati SOP keselamatan sebagai perlindungan nyawa, bukan sekadar formalitas yang boleh dilanggar saat merasa tidak nyaman.\n\n2. Bedah Perbandingan Skor (5 sampai 1):\nUrutan Skor: D (5) > A (4) > E (3) > C (2) > B (1)\n• Opsi D (Skor 5): Teguh pada standar keselamatan kerja (K3), menjadi teladan kepatuhan prosedur, serta peduli melindungi keselamatan rekan kerja.\n• Opsi A (Skor 4): Sudah konsisten patuh SOP K3 secara pribadi, namun mengingatkan rekan secara santun turut mencegah potensi kecelakaan kerja tim.\n• Opsi E (Skor 3): Mulai berkompromi terhadap standar keselamatan di zona kerja aktif.\n• Opsi C (Skor 2): Tunduk pada tekanan pergaulan dengan mengabaikan prosedur keselamatan wajib.\n• Opsi B (Skor 1): Lalai terhadap SOP K3 dan memberi contoh buruk kepada pelaksana proyek di lapangan.\n\n3. Kata Kunci Skor Tinggi vs Red Flag:\nSkor Tinggi: patuh APD lengkap, teladan K3, ingatkan rekan santun. Red Flag: lepas helm demi gengsi/gerah, tidak bawa APD."
+    },
+    {
+      "no": 36,
+      "subtes": "TKP",
+      "topik": "Profesionalisme - Menangani Permintaan Pekerjaan di Luar Jam Kerja Secara Sehat & Proporsional",
+      "soal": "Pada Sabtu malam, atasan mengirim pesan singkat menanyakan data ringkas capaian triwulan karena mendadak diminta pimpinan puncak untuk bahan sambutan resmi hari Minggu pagi. Data tersebut tersimpan rapi di folder awan resmi instansi yang dapat Anda akses dari perangkat kerja Anda. Sikap paling tepat Anda adalah...",
+      "opsi": {
+        "A": "Menjelaskan dengan sopan kepada atasan bahwa berkas berada di awan resmi dan mengarahkan beliau cara mengunduhnya sendiri.",
+        "B": "Membiarkan pesan tersebut tidak dibaca hingga Senin pagi karena akhir pekan adalah waktu pribadi di luar jam kerja normal.",
+        "C": "Segera membalas pesan atasan dengan mengirimkan angka perkiraan capaian yang saya ingat terlebih dahulu sambil berjanji memeriksa ulang rincian pastinya di komputer kantor pada besok pagi.",
+        "D": "Merespons pesan atasan dengan sigap, menarik data terverifikasi dari kanal resmi instansi, dan mengirimkannya secara ringkas serta akurat demi kelancaran agenda.",
+        "E": "Membalas dengan nada mengeluh bahwa permintaan data mendadak di akhir pekan mengganggu waktu istirahat keluarga pegawai."
+      },
+      "kunci": "D",
+      "skor_opsi": {
+        "D": 5,
+        "C": 3,
+        "A": 4,
+        "B": 2,
+        "E": 1
+      },
+      "inti_soal": "Menunjukkan ketanggapan profesional dan akurasi data saat menghadapi kebutuhan mendesak strategis instansi.",
+      "trik_cepat": "Kebutuhan darurat resmi pimpinan di akhir pekan + akses data resmi ada = Respons sigap + Tarik data TERVERIFIKASI dari kanal resmi + Kirim ringkas & akurat! (Kunci terbaik: Opsi D).",
+      "pembahasan": "1. Aspek & Prinsip ASN Ideal:\nAspek Profesionalisme (Menangani Permintaan Pekerjaan di Luar Jam Kerja Secara Sehat & Proporsional). Nilai Loyal dan Akuntabel dalam Profesionalisme berarti sigap mendukung kepentingan strategis negara pada situasi mendesak tanpa mengorbankan ketepatan data.\n\n2. Bedah Perbandingan Skor (5 sampai 1):\nUrutan Skor: D (5) > A (4) > C (3) > B (2) > E (1)\n• Opsi D (Skor 5): Tanggap, loyal, dan profesional menghadapi kebutuhan mendesak strategis organisasi dengan tetap menjaga akurasi serta keamanan kanal resmi.\n• Opsi A (Skor 4): Tetap menjaga akurasi sumber data resmi dari awan instansi sehingga sambutan pimpinan aman dari kesalahan angka, meski kurang sigap membantu menarikkan ringkasannya langsung di situasi mendesak seperti Opsi D.\n• Opsi C (Skor 3): Responsif terhadap pesan atasan, namun mengirim angka perkiraan tanpa verifikasi sangat berisiko membuat sambutan pimpinan puncak memuat data keliru.\n• Opsi B (Skor 2): Terlalu kaku terhadap kebutuhan darurat strategis instansi yang sebenarnya dapat dibantu cepat dalam beberapa menit.\n• Opsi E (Skor 1): Tidak profesional dalam komunikasi kepada pimpinan dan menunjukkan rendahnya loyalitas kerja.\n\n3. Kata Kunci Skor Tinggi vs Red Flag:\nSkor Tinggi: respons sigap, data terverifikasi kanal resmi, ringkas & akurat. Red Flag: kirim angka kira-kira tanpa cek, membalas mengeluh, abaikan hingga Senin."
+    },
+    {
+      "no": 37,
+      "subtes": "TKP",
+      "topik": "Profesionalisme - Menolak Pekerjaan Sampingan yang Berbenturan dengan Jam & Tugas ASN",
+      "soal": "Sebuah perusahaan konsultan swasta menawarkan bayaran tinggi agar Anda menjadi tenaga ahli paruh waktu penyusun dokumen teknis proyek yang nantinya justru akan dievaluasi dan disahkan oleh dinas tempat Anda bekerja. Sikap paling profesional yang Anda ambil adalah...",
+      "opsi": {
+        "A": "Menanyakan terlebih dahulu kepada pimpinan apakah saya diperbolehkan mengambil pekerjaan konsultan swasta tersebut asalkan seluruh pengerjaannya dilakukan pada malam hari dan akhir pekan.",
+        "B": "Menolak tegas dan santun karena menimbulkan konflik kepentingan berat serta melanggar kode etik ASN.",
+        "C": "Menerima tawaran tersebut dengan terbuka karena merasa keahlian teknis saya justru akan membantu dokumen perusahaan lebih cepat lulus evaluasi dinas.",
+        "D": "Menolak tawaran tersebut dengan sopan karena beban pekerjaan pokok saya di dinas sudah cukup padat untuk dikerjakan bersama tugas lain.",
+        "E": "Menerima tawaran tersebut secara rahasia menggunakan nama anggota keluarga sebagai konsultan di atas kertas agar tidak terdeteksi instansi."
+      },
+      "kunci": "B",
+      "skor_opsi": {
+        "B": 5,
+        "D": 4,
+        "A": 3,
+        "E": 1,
+        "C": 2
+      },
+      "inti_soal": "Menolak pekerjaan sampingan yang mengandung konflik kepentingan langsung dengan kewenangan jabatan ASN.",
+      "trik_cepat": "Tawaran sampingan dari pihak yang proyeknya dievaluasi dinas kita = KONFLIK KEPENTINGAN BERAT! Tolak tegas & santun (meski dikerjakan malam/akhir pekan tetap dilarang)! (Kunci terbaik: Opsi B).",
+      "pembahasan": "1. Aspek & Prinsip ASN Ideal:\nAspek Profesionalisme (Menolak Pekerjaan Sampingan yang Berbenturan dengan Jam & Tugas ASN). Profesionalisme ASN menuntut bebas dari segala benturan kepentingan (conflict of interest) agar fungsi evaluasi dan pengawasan negara tetap objektif dan bersih.\n\n2. Bedah Perbandingan Skor (5 sampai 1):\nUrutan Skor: B (5) > D (4) > A (3) > C (2) > E (1)\n• Opsi B (Skor 5): Teguh menjaga independensi jabatan, bebas konflik kepentingan, dan mematuhi ketentuan disiplin ASN secara santun.\n• Opsi D (Skor 4): Keputusan menolak sudah tepat menyelamatkan integritas, meski alasan paling mendasar dan tegas adalah larangan benturan kepentingan (conflict of interest).\n• Opsi A (Skor 3): Kurang peka bahwa benturan kepentingan tetap terjadi meski pekerjaan dilakukan di luar jam kantor.\n• Opsi C (Skor 2): Melanggar langsung objektivitas pengawasan dan PP Disiplin PNS karena konflik kepentingan terbuka, meski masih dapat segera terdeteksi pengawasan instansi.\n• Opsi E (Skor 1): Pelanggaran terberat karena menggabungkan konflik kepentingan berat dengan kecurangan terencana memalsukan/meminjam identitas keluarga (nominee fiktif) demi mengelabui pengawasan.\n\n3. Kata Kunci Skor Tinggi vs Red Flag:\nSkor Tinggi: tolak tegas santun atas dasar konflik kepentingan & kode etik ASN. Red Flag: pakai nama keluarga untuk menyembunyikan konflik kepentingan, menerima proyek yang dievaluasi dinas sendiri."
+    },
+    {
+      "no": 38,
+      "subtes": "TKP",
+      "topik": "Profesionalisme - Mengelola Transisi Serah Terima Jabatan (Handover) Secara Rapi",
+      "soal": "Anda mendapat promosi jabatan ke unit baru yang efektif berlaku dua minggu lagi. Di meja kerja lama Anda masih terdapat beberapa berkas berjalan, kontak mitra kunci, dan catatan prosedur teknis penting yang akan diteruskan oleh pengganti Anda. Tindakan paling profesional Anda selama dua minggu terakhir adalah...",
+      "opsi": {
+        "A": "Menghapus seluruh catatan kerja pribadi dan daftar kontak mitra dari komputer kantor karena menganggapnya sebagai hasil jerih payah saya sendiri.",
+        "B": "Membiarkan berkas yang belum selesai apa adanya di meja karena mulai dua minggu lagi seluruhnya otomatis menjadi tanggung jawab pengganti saya.",
+        "C": "Menuntaskan pekerjaan mendesak, menyusun dokumen serah terima lengkap beserta peta berkas dan kontak mitra, serta mendampingi transisi pengganti secara tuntas.",
+        "D": "Mulai mengurangi beban pekerjaan di unit lama agar saya bisa lebih fokus mempelajari tugas pokok unit baru sebelum pelantikan.",
+        "E": "Menyelesaikan seluruh berkas yang menjadi tanggung jawab saya hingga hari terakhir dan menyerahkan seluruh arsip foldernya kepada kepala subbagian."
+      },
+      "kunci": "C",
+      "skor_opsi": {
+        "C": 5,
+        "E": 4,
+        "D": 3,
+        "B": 2,
+        "A": 1
+      },
+      "inti_soal": "Menjamin kesinambungan layanan organisasi melalui serah terima pekerjaan (handover) yang rapi dan bertanggung jawab.",
+      "trik_cepat": "Mau mutasi/promosi = Tuntaskan berkas prioritas + Susun dokumen serah terima rapi + Briefing pengganti (aset & kontak kerja milik instansi, bukan pribadi)! (Kunci terbaik: Opsi C).",
+      "pembahasan": "1. Aspek & Prinsip ASN Ideal:\nAspek Profesionalisme (Mengelola Transisi Serah Terima Jabatan (Handover) Secara Rapi). ASN Profesional memastikan organisasi tetap berjalan mulus pascaperpindahan personel; dokumentasi serah terima yang rapi adalah wujud nyata nilai Akuntabel dan Kolaboratif.\n\n2. Bedah Perbandingan Skor (5 sampai 1):\nUrutan Skor: C (5) > E (4) > D (3) > B (2) > A (1)\n• Opsi C (Skor 5): Akuntabilitas transisi sempurna: memastikan keberlanjutan layanan organisasi tidak terputus sedikit pun meski personelnya berganti.\n• Opsi E (Skor 4): Sudah tertib menyelesaikan tugas dan menyerahkan arsip, namun menyusun panduan serah terima plus briefing pengganti jauh lebih menjamin kelancaran.\n• Opsi D (Skor 3): Kurang tuntas menuntaskan tanggung jawab akhir di unit asal.\n• Opsi B (Skor 2): Tidak bertanggung jawab terhadap kesinambungan pelayanan publik.\n• Opsi A (Skor 1): Merugikan organisasi dan menyalahi prinsip bahwa data serta jejaring kerja kedinasan adalah aset instansi.\n\n3. Kata Kunci Skor Tinggi vs Red Flag:\nSkor Tinggi: tuntaskan prioritas, buat dokumen handover lengkap, dampingi pengganti. Red Flag: hapus catatan kerja/kontak mitra, tinggalkan berkas berantakan."
+    },
+    {
+      "no": 39,
+      "subtes": "TKP",
+      "topik": "Anti-Radikalisme - Menyikapi Ajakan Bergabung dalam Kelompok Tertutup Anti-NKRI",
+      "soal": "Seorang teman lama dari masa sekolah mengundang Anda menghadiri pertemuan kajian tertutup di luar kantor. Saat Anda menanyakan topiknya, ia menyebut bahwa kelompoknya sedang membangun gerakan untuk mengganti dasar negara Pancasila dan menolak seluruh peraturan perundang-undangan pemerintah saat ini. Sikap paling tegas dan tepat Anda adalah...",
+      "opsi": {
+        "A": "Menolak tegas, menyatakan kesetiaan pada Pancasila dan NKRI, serta melaporkan indikasi gerakan terlarang secara prosedural.",
+        "B": "Menolak tegas undangan tersebut sambil menjelaskan bahwa sebagai warga negara dan aparatur sipil negara saya berkomitmen penuh setia pada Pancasila, UUD 1945, dan keutuhan NKRI.",
+        "C": "Datang sekali saja karena rasa penasaran dan sekadar menghargai undangan teman lama tanpa berniat bergabung menjadi anggota.",
+        "D": "Menerima ajakan tersebut untuk mendengarkan gagasannya secara rutin selama kegiatannya berlangsung di luar jam kerja kantor.",
+        "E": "Menolak halus dengan alasan jadwal pekerjaan kantor sangat padat agar tidak menyinggung perasaan teman lama tersebut."
+      },
+      "kunci": "A",
+      "skor_opsi": {
+        "A": 5,
+        "B": 4,
+        "E": 3,
+        "C": 2,
+        "D": 1
+      },
+      "inti_soal": "Menolak tegas ajakan kelompok ekstremis anti-Pancasila dan menjalankan prosedur deteksi dini.",
+      "trik_cepat": "Ajakan kelompok ganti Pancasila/tolak NKRI = TOLAK TEGAS + Tegaskan setia Pancasila/NKRI + Laporkan prosedural ke pihak berwenang (JANGAN datang sekadar penasaran)! (Kunci terbaik: Opsi A).",
+      "pembahasan": "1. Aspek & Prinsip ASN Ideal:\nAspek Anti-Radikalisme (Menyikapi Ajakan Bergabung dalam Kelompok Tertutup Anti-NKRI). Aspek Anti-Radikalisme menuntut keteguhan sikap tanpa kompromi terhadap segala gerakan yang bertujuan mengganti Pancasila dan meruntuhkan keutuhan NKRI.\n\n2. Bedah Perbandingan Skor (5 sampai 1):\nUrutan Skor: A (5) > B (4) > E (3) > C (2) > D (1)\n• Opsi A (Skor 5): Menunjukkan keteguhan ideologi ASN yang mutlak menolak gerakan anti-NKRI sekaligus menjalankan kewajiban deteksi dini melalui pelaporan resmi.\n• Opsi B (Skor 4): Sudah teguh dan berani menolak ajakan gerakan radikal, namun pada indikasi gerakan terorganisasi mengganti dasar negara tetap penting melapor secara prosedural.\n• Opsi E (Skor 3): Menghindari keterlibatan pribadi, tetapi terlalu lunak dan gagal menyatakan ketegasan sikap terhadap ideologi yang mengancam NKRI.\n• Opsi C (Skor 2): Berisiko tinggi terseret indoktrinasi jaringan radikal dan mencoreng integritas ideologis seorang ASN.\n• Opsi D (Skor 1): Melanggar langsung sumpah setia ASN pada Pancasila, UUD 1945, dan NKRI (UU ASN No. 20/2023).\n\n3. Kata Kunci Skor Tinggi vs Red Flag:\nSkor Tinggi: tolak tegas, tegaskan kesetiaan Pancasila/NKRI, lapor resmi. Red Flag: datang karena penasaran/sungkan, ikut rutin di luar jam kerja."
+    },
+    {
+      "no": 40,
+      "subtes": "TKP",
+      "topik": "Anti-Radikalisme - Merespons Narasi Eksklusif 'Kafir/Sesat' terhadap Rekan Berbeda Keyakinan",
+      "soal": "Dalam diskusi makan siang di kantin kantor, seorang rekan melontarkan pernyataan bahwa ASN tidak boleh bekerja sama atau dipimpin oleh orang yang berbeda agama dengannya, serta melabeli kelompok keyakinan lain dengan sebutan merendahkan. Sikap paling tepat yang Anda ambil adalah...",
+      "opsi": {
+        "A": "Menyampaikan dengan sopan bahwa seluruh warga negara Indonesia memiliki hak yang setara untuk menjadi pemimpin berdasarkan kompetensi serta integritas dan kita wajib saling menghormati perbedaan.",
+        "B": "Mengangguk membenarkan pernyataannya di depan rekan lain agar diskusi cepat selesai dan hubungan pertemanan tetap terjaga.",
+        "C": "Memilih diam saja dan menjauh dari meja makan karena menganggap keyakinan pribadi seseorang tidak perlu dibantah di tempat umum.",
+        "D": "Mengalihkan pembicaraan ke topik pekerjaan kantor agar suasana makan siang di kantin tidak berubah menjadi perdebatan panas.",
+        "E": "Meluruskan dengan tenang bahwa ASN berlandaskan Pancasila dan meritokrasi tanpa diskriminasi agama, serta siap berkoordinasi untuk pembinaan bila berulang."
+      },
+      "kunci": "E",
+      "skor_opsi": {
+        "E": 5,
+        "A": 4,
+        "D": 3,
+        "C": 2,
+        "B": 1
+      },
+      "inti_soal": "Meluruskan narasi intoleran dan diskriminatif berbasis agama secara tenang, konstitusional, dan bermartabat.",
+      "trik_cepat": "Rekan tolak kerja sama/pimpinan beda agama = Luruskan tenang berbasis Pancasila & meritokrasi + Siap koordinasi pembinaan bila berulang! (Kunci terbaik: Opsi E).",
+      "pembahasan": "1. Aspek & Prinsip ASN Ideal:\nAspek Anti-Radikalisme (Merespons Narasi Eksklusif 'Kafir/Sesat' terhadap Rekan Berbeda Keyakinan). Moderasi beragama dan Anti-Radikalisme di ruang birokrasi menolak tegas sikap takfiri/merendahkan keyakinan lain; ukuran kerja ASN adalah integritas dan kompetensi.\n\n2. Bedah Perbandingan Skor (5 sampai 1):\nUrutan Skor: E (5) > A (4) > D (3) > C (2) > B (1)\n• Opsi E (Skor 5): Tegas membela prinsip kebinekaan dan profesionalisme ASN secara sejuk, sekaligus antisipatif menjaga iklim kantor dari paham intoleran.\n• Opsi A (Skor 4): Sudah berani meluruskan pandangan intoleran secara santun dan berdasar konstitusi, meski perlu kewaspadaan pembinaan jika sikap serupa berulang.\n• Opsi D (Skor 3): Meredam suasana sesaat, tetapi tidak meluruskan narasi intoleran yang berpotensi menormalisasi diskriminasi di kantor.\n• Opsi C (Skor 2): Sikap permisif pasif yang membiarkan ujaran merendahkan agama lain beredar di lingkungan instansi negara.\n• Opsi B (Skor 1): Ikut mendukung sikap intoleran dan diskriminatif yang bertentangan dengan Pancasila serta etika ASN.\n\n3. Kata Kunci Skor Tinggi vs Red Flag:\nSkor Tinggi: luruskan sejuk berbasis Pancasila & meritokrasi, antisipasi pembinaan. Red Flag: mengangguk membenarkan, diam permisif terhadap ujaran merendahkan."
+    },
+    {
+      "no": 41,
+      "subtes": "TKP",
+      "topik": "Anti-Radikalisme - Menyaring Konten Buku & Bacaan di Pojok Baca Ruang Tunggu Pelayanan",
+      "soal": "Anda bertugas merapikan pojok baca ruang tunggu layanan yang berisi buku-buku sumbangan masyarakat. Saat menyortir, Anda menemukan dua buku tanpa penerbit jelas yang isinya membenarkan tindakan kekerasan terhadap kelompok berbeda pandangan serta menyerang keabsahan konstitusi Indonesia. Tindakan paling tepat Anda adalah...",
+      "opsi": {
+        "A": "Segera mengamankan kedua buku tersebut dari rak pojok baca ruang tunggu lalu menyerahkannya langsung kepada kepala unit agar dapat ditindaklanjuti sesuai prosedur penanganan yang berlaku.",
+        "B": "Membiarkannya tetap di rak dengan alasan buku tersebut merupakan sumbangan warga dan pengunjung dewasa mampu menyaring bacaannya sendiri.",
+        "C": "Membawa pulang buku tersebut untuk dibaca dan dibagikan kutipannya kepada kenalan sebagai bahan diskusi bebas.",
+        "D": "Menyimpan kedua buku tersebut di gudang arsip belakang agar tidak dibaca pengunjung tanpa perlu melaporkannya kepada pimpinan.",
+        "E": "Segera menarik buku itu, mendokumentasikannya, melaporkannya kepada atasan, dan menerapkan SOP kurasi buku sumbangan."
+      },
+      "kunci": "E",
+      "skor_opsi": {
+        "E": 5,
+        "A": 4,
+        "D": 3,
+        "B": 2,
+        "C": 1
+      },
+      "inti_soal": "Melakukan sterilisasi, pelaporan prosedural, dan perbaikan sistem kurasi atas temuan literatur ekstremis di fasilitas publik.",
+      "trik_cepat": "Temu buku prokekerasan/antikonstitusi di ruang tunggu = Tarik segera + Dokumentasikan + Lapor atasan + Buat SOP kurasi buku sumbangan! (Kunci terbaik: Opsi E).",
+      "pembahasan": "1. Aspek & Prinsip ASN Ideal:\nAspek Anti-Radikalisme (Menyaring Konten Buku & Bacaan di Pojok Baca Ruang Tunggu Pelayanan). Fasilitas pelayanan publik negara wajib steril dari literatur yang membenarkan kekerasan maupun merongrong Pancasila; deteksi dini disertai kurasi mencegah infiltrasi berulang.\n\n2. Bedah Perbandingan Skor (5 sampai 1):\nUrutan Skor: E (5) > A (4) > D (3) > B (2) > C (1)\n• Opsi E (Skor 5): Sigap mensterilkan ruang publik dari literatur ekstremis, melaporkan prosedural dengan bukti, serta menutup celah sistemik melalui SOP kurasi.\n• Opsi A (Skor 4): Sudah sigap mengamankan ruang publik dan melapor ke atasan, namun belum menyertakan usulan perbaikan sistemik (kurasi buku sumbangan).\n• Opsi D (Skor 3): Menghilangkan pajangan dari ruang tunggu, tetapi gagal menjalankan mekanisme pelaporan dan pencegahan masuknya buku serupa.\n• Opsi B (Skor 2): Lalai menjaga sterilitas fasilitas negara dari materi yang membenarkan kekerasan dan antikonstitusi.\n• Opsi C (Skor 1): Berisiko menyebarluaskan materi ekstremis kekerasan.\n\n3. Kata Kunci Skor Tinggi vs Red Flag:\nSkor Tinggi: tarik dari rak publik, dokumentasi & lapor atasan, terapkan SOP kurasi. Red Flag: biarkan di rak, bawa pulang sebar kutipan."
+    },
+    {
+      "no": 42,
+      "subtes": "TKP",
+      "topik": "Anti-Radikalisme - Menolak Provokasi Kekerasan Atas Nama Pembelaan Kelompok",
+      "soal": "Setelah terjadi perselisihan antarwarga di kecamatan tetangga, beredar pesan suara di grup komunitas yang menghasut warga sekitar tempat tinggal Anda untuk melakukan aksi balasan merusak fasilitas umum milik kelompok tertentu pada malam nanti. Langkah paling tepat yang Anda lakukan adalah...",
+      "opsi": {
+        "A": "Tidak meneruskan pesan hasutan, segera melaporkannya kepada aparat kepolisian dan pengurus lingkungan, serta mengajak warga tetap tenang dan menyerahkan proses ke hukum.",
+        "B": "Mengingatkan anggota grup agar tidak terpancing emosi dan segera menghapus pesan suara provokatif tersebut dari ponsel masing-masing.",
+        "C": "Segera menghubungi ketua RT dan kepolisian setempat untuk melaporkan ancaman aksi perusakan malam nanti agar segera dilakukan pengamanan preventif.",
+        "D": "Memilih mengunci pintu rumah lebih awal malam ini dan tidak ikut campur karena urusan keamanan wilayah adalah tugas polisi.",
+        "E": "Meneruskan pesan suara tersebut ke grup lain disertai imbauan agar warga bersiap membawa alat bela diri untuk berjaga-jaga."
+      },
+      "kunci": "A",
+      "skor_opsi": {
+        "A": 5,
+        "C": 4,
+        "B": 3,
+        "D": 2,
+        "E": 1
+      },
+      "inti_soal": "Mencegah mobilisasi kekerasan massal melalui pelaporan cepat kepada aparat hukum dan seruan penyejuk.",
+      "trik_cepat": "Ancaman aksi balasan/perusakan malam ini = Jangan forward + SEGERA lapor polisi & RT/RW + Ajak warga tenang serahkan pada proses hukum! (Kunci terbaik: Opsi A).",
+      "pembahasan": "1. Aspek & Prinsip ASN Ideal:\nAspek Anti-Radikalisme (Menolak Provokasi Kekerasan Atas Nama Pembelaan Kelompok). Prinsip Antikekerasan adalah pilar utama Anti-Radikalisme: main hakim sendiri tidak pernah dibenarkan dalam negara hukum, dan pelaporan cepat menyelamatkan nyawa serta fasilitas umum.\n\n2. Bedah Perbandingan Skor (5 sampai 1):\nUrutan Skor: A (5) > C (4) > B (3) > D (2) > E (1)\n• Opsi A (Skor 5): Tanggap mencegah potensi kerusuhan kekerasan lewat jalur hukum resmi sekaligus aktif mendinginkan suasana warga.\n• Opsi C (Skor 4): Langkah pelaporan sangat sigap dan tepat, meski ikut menenangkan warga sekitar agar tidak terprovokasi makin memperkuat pencegahan.\n• Opsi B (Skor 3): Sudah menenangkan di grup, tetapi tidak melaporkan ancaman aksi perusakan nyata malam nanti kepada aparat keamanan.\n• Opsi D (Skor 2): Apatis terhadap potensi kekerasan nyata yang sebenarnya bisa dicegah dengan satu laporan cepat kepada aparat.\n• Opsi E (Skor 1): Justru memperluas kepanikan dan memicu mobilisasi kekerasan massal.\n\n3. Kata Kunci Skor Tinggi vs Red Flag:\nSkor Tinggi: cegah sebaran, lapor cepat polisi/pengurus lingkungan, tenangkan warga. Red Flag: teruskan pesan bawa alat bela diri, apatis diam di rumah."
+    },
+    {
+      "no": 43,
+      "subtes": "TKP",
+      "topik": "Anti-Radikalisme - Menjaga Keteladanan Kebangsaan dalam Upacara & Simbol Negara",
+      "soal": "Dalam rapat evaluasi kedisiplinan pegawai, ditemukan bahwa seorang staf secara sengaja terus menolak menghormat bendera Merah Putih dan enggan menyanyikan lagu Indonesia Raya pada setiap upacara resmi kantor dengan dalih keyakinan pribadinya melarang penghormatan pada simbol negara. Sebagai pimpinan tim SDM/atasan langsung, langkah paling tepat Anda adalah...",
+      "opsi": {
+        "A": "Mempermalukannya lewat pengeras suara di depan seluruh peserta upacara agar ia merasa jera dan langsung menghormat bendera.",
+        "B": "Mengajak berdialog pembinaan untuk meluruskan makna hormat bendera sebagai cinta tanah air, lalu menegakkan disiplin ASN bila tetap menolak.",
+        "C": "Memindahkan staf tersebut ke tugas penjagaan ruangan selama upacara berlangsung agar ketidakhadirannya tidak terlihat peserta upacara lain.",
+        "D": "Memberikan teguran tertulis sesuai peraturan disiplin ASN yang berlaku dan mewajibkannya mengikuti pelatihan pemantapan wawasan kebangsaan yang diselenggarakan oleh lembaga diklat instansi.",
+        "E": "Membiarkannya berdiri diam tanpa menghormat selama ia tetap hadir di lapangan upacara supaya tidak menimbulkan polemik di kantor."
+      },
+      "kunci": "B",
+      "skor_opsi": {
+        "B": 5,
+        "D": 4,
+        "C": 3,
+        "E": 2,
+        "A": 1
+      },
+      "inti_soal": "Menangani penolakan simbol negara oleh ASN melalui dialog pelurusan pemahaman kebangsaan dan penegakan disiplin prosedural.",
+      "trik_cepat": "ASN tolak hormat bendera/Indonesia Raya = Dialog pembinaan luruskan beda hormat tanah air vs penyembahan + Tegakkan aturan disiplin ASN bila tetap menolak! (Kunci terbaik: Opsi B).",
+      "pembahasan": "1. Aspek & Prinsip ASN Ideal:\nAspek Anti-Radikalisme (Menjaga Keteladanan Kebangsaan dalam Upacara & Simbol Negara). Penghormatan terhadap Bendera Merah Putih dan Indonesia Raya diatur UU No. 24/2009 sebagai wujud cinta tanah air, bukan bentuk penyembahan; pembinaan dialogis diikuti ketegasan regulasi adalah standar terbaik.\n\n2. Bedah Perbandingan Skor (5 sampai 1):\nUrutan Skor: B (5) > D (4) > C (3) > E (2) > A (1)\n• Opsi B (Skor 5): Memadukan edukasi wawasan kebangsaan yang sejuk dengan ketegasan penegakan kode etik serta disiplin ASN secara adil dan prosedural.\n• Opsi D (Skor 4): Tegas menegakkan aturan disiplin dan memberi pelatihan kebangsaan, meski mengawali dengan dialog persuasif empat mata lebih efektif membuka kesadaran.\n• Opsi C (Skor 3): Menutupi masalah ideologis tanpa melakukan pembinaan wawasan kebangsaan maupun penegakan disiplin.\n• Opsi E (Skor 2): Menormalisasi penolakan simbol negara di kalangan ASN yang terikat UU No. 24/2009 dan sumpah jabatan.\n• Opsi A (Skor 1): Tindakan kasar dan tidak profesional yang justru memicu radikalisasi defensif alih-alih pembinaan.\n\n3. Kata Kunci Skor Tinggi vs Red Flag:\nSkor Tinggi: dialog pembinaan sejuk luruskan konsep, tindak lanjut disiplin sesuai aturan. Red Flag: menyembunyikan di ruangan, mempermalukan lewat pengeras suara."
+    },
+    {
+      "no": 44,
+      "subtes": "TKP",
+      "topik": "Anti-Radikalisme - Kritis terhadap Narasi Konspirasi & Ujaran Kebencian di Kanal Video Daring",
+      "soal": "Algoritma platform video daring belakangan sering merekomendasikan tayangan bertema teori konspirasi yang menuduh pemerintah secara sepihak memusuhi kelompok tertentu serta mengajak penonton tidak lagi mengakui hukum nasional. Seorang anggota keluarga Anda mulai sering menonton dan memercayai narasi tersebut. Sikap paling tepat Anda adalah...",
+      "opsi": {
+        "A": "Menjelaskan dengan sabar bahwa video konspirasi tersebut tidak memiliki sumber faktual yang sahih serta menyarankan ia selalu memeriksa kebenaran berita dari media arus utama yang tepercaya.",
+        "B": "Membiarkannya menonton terus karena menganggap tontonan daring sekadar hiburan pengisi waktu luang di rumah.",
+        "C": "Memarahi anggota keluarga tersebut dan langsung menghapus paksa aplikasi video dari ponselnya tanpa penjelasan yang tenang.",
+        "D": "Berdiskusi secara santai dan empatik, menunjukkan data pembanding yang kredibel, serta membantu literasi tontonan digital keluarga.",
+        "E": "Mengingatkan singkat agar ia tidak mudah percaya konten internet lalu segera mengganti topik obrolan supaya tidak terjadi pertengkaran keluarga."
+      },
+      "kunci": "D",
+      "skor_opsi": {
+        "D": 5,
+        "A": 4,
+        "E": 3,
+        "C": 2,
+        "B": 1
+      },
+      "inti_soal": "Mencegah radikalisasi digital (self-radicalization) di lingkungan keluarga melalui dialog empatik dan literasi fakta.",
+      "trik_cepat": "Keluarga terpapar algoritma konspirasi/anti-NKRI = Diskusi santai empatik + Tunjukkan data pembanding kredibel + Bantu literasi digital sehat (JANGAN marah/hapus paksa)! (Kunci terbaik: Opsi D).",
+      "pembahasan": "1. Aspek & Prinsip ASN Ideal:\nAspek Anti-Radikalisme (Kritis terhadap Narasi Konspirasi & Ujaran Kebencian di Kanal Video Daring). Radikalisasi modern sering terjadi lewat echo chamber algoritma media sosial. Benteng pertama adalah keluarga melalui komunikasi hangat, berpikir kritis, dan verifikasi sumber.\n\n2. Bedah Perbandingan Skor (5 sampai 1):\nUrutan Skor: D (5) > A (4) > E (3) > C (2) > B (1)\n• Opsi D (Skor 5): Pendekatan persuasif penuh kasih sayang berbasis fakta yang memutus ruang gema (echo chamber) algoritma radikalisasi sejak lingkup keluarga.\n• Opsi A (Skor 4): Sudah edukatif dan sabar meluruskan hoaks konspirasi, meski berdiskusi dua arah dengan data pembanding lebih efektif meyakinkan anggota keluarga.\n• Opsi E (Skor 3): Menghindari konflik di rumah, tetapi tidak cukup membentengi anggota keluarga dari paparan algoritma ekstremis yang terus berulang.\n• Opsi C (Skor 2): Cara otoriter dan emosional justru memicu penolakan dan membuatnya menonton secara sembunyi-sembunyi.\n• Opsi B (Skor 1): Abai terhadap proses radikalisasi mandiri (self-radicalization) melalui algoritma media digital.\n\n3. Kata Kunci Skor Tinggi vs Red Flag:\nSkor Tinggi: dialog empatik, bandingkan data kredibel, arahkan literasi sehat. Red Flag: memarahi & hapus paksa, abai menganggap sekadar hiburan."
+    },
+    {
+      "no": 45,
+      "subtes": "TKP",
+      "topik": "Anti-Radikalisme - Kolaborasi Pencegahan Paham Radikal di Lingkungan Pendidikan/Pemuda",
+      "soal": "Anda diminta mengisi sesi singkat berbagi pengalaman bagi siswa SMA di daerah Anda dalam kegiatan sekolah. Pihak sekolah menyampaikan kekhawatiran mulai beredarnya konten intoleran di kalangan remaja lewat gim dan media sosial. Materi dan pendekatan paling tepat yang Anda bawakan adalah...",
+      "opsi": {
+        "A": "Membacakan pasal-pasal undang-undang tentang sanksi pidana bagi penyebar ujaran kebencian agar siswa merasa takut melanggar hukum.",
+        "B": "Menyampaikan pemaparan lengkap tentang pengamalan nilai-nilai Pancasila, pentingnya toleransi antarumat beragama, serta bahaya laten paham radikalisme bagi masa depan generasi muda Indonesia.",
+        "C": "Membawakan sesi interaktif literasi digital kritis, kisah inspiratif kebinekaan, dan cara praktis melaporkan konten kebencian.",
+        "D": "Menyarankan pihak sekolah melarang total seluruh siswa menggunakan media sosial dan gim daring hingga lulus SMA.",
+        "E": "Menghindari pembahasan isu toleransi dan radikalisme agar suasana acara tetap santai serta cukup membicarakan tips lulus ujian masuk perguruan tinggi."
+      },
+      "kunci": "C",
+      "skor_opsi": {
+        "C": 5,
+        "B": 4,
+        "A": 3,
+        "D": 2,
+        "E": 1
+      },
+      "inti_soal": "Mengedukasi generasi muda melawan paparan intoleransi digital secara interaktif, kritis, dan aplikatif.",
+      "trik_cepat": "Edukasi antiradikalisme remaja = Interaktif + Literasi digital kritis (cek fakta & cara lapor konten kebencian) + Kisah positif kebinekaan! (Kunci terbaik: Opsi C).",
+      "pembahasan": "1. Aspek & Prinsip ASN Ideal:\nAspek Anti-Radikalisme (Kolaborasi Pencegahan Paham Radikal di Lingkungan Pendidikan/Pemuda). Pencegahan radikalisme pada generasi muda efektif dengan membangun daya imun kritis (literasi digital + kebanggaan kebinekaan), bukan sekadar ceramah pasal hukuman atau larangan gawai.\n\n2. Bedah Perbandingan Skor (5 sampai 1):\nUrutan Skor: C (5) > B (4) > A (3) > D (2) > E (1)\n• Opsi C (Skor 5): Menyentuh langsung realitas dunia remaja (gim & medsos) dengan cara interaktif, positif, membekali keterampilan cek fakta dan pelaporan yang aplikatif.\n• Opsi B (Skor 4): Substansi sangat baik dan tepat sasaran, meski penyampaian interaktif disertai tips praktis literasi digital lebih mengena bagi siswa SMA.\n• Opsi A (Skor 3): Terlalu kaku dan menakut-nakuti; remaja jauh lebih efektif dibina lewat kesadaran kritis dan inspirasi positif.\n• Opsi D (Skor 2): Solusi tidak realistis di era digital; yang dibutuhkan remaja adalah ketahanan literasi, bukan pelarangan total.\n• Opsi E (Skor 1): Melewatkan amanah kebutuhan sekolah untuk membentengi remaja dari paparan intoleransi.\n\n3. Kata Kunci Skor Tinggi vs Red Flag:\nSkor Tinggi: interaktif, literasi digital kritis, inspirasi kebinekaan & cara lapor. Red Flag: larang total medsos/gim, abaikan permintaan sekolah."
+    }
+  ]
+}

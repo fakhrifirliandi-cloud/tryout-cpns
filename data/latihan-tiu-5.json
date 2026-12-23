@@ -1,0 +1,690 @@
+{
+  "id": "latihan-tiu-5",
+  "judul": "Latihan Bab TIU - Paket 5 (35 Soal)",
+  "kategori": "latihan_bab",
+  "deskripsi": "Latihan fokus 35 soal TIU HOTS pemantapan Kisi-Kisi KepmenPANRB No. 674/2026 Edisi 5: Silogisme Kontraposisi, Penalaran Induktif, Analitis, Deret Tabel Kuadrat, Kuantitatif 3 Data, Kecukupan Data, dan 10 Figural ber-opsi_svg.",
+  "durasi_menit": 35,
+  "jumlah_soal": 35,
+  "soal": [
+    {
+      "no": 1,
+      "subtes": "TIU",
+      "topik": "Kemampuan Verbal - Silogisme 3 Premis Berkuantor",
+      "soal": "Perhatikan tiga premis berikut:\n(1) Semua pegawai baru yang ditempatkan di unit pelayanan wajib mengikuti pelatihan bahasa isyarat dasar.\n(2) Sebagian peserta pelatihan bahasa isyarat dasar memperoleh piagam relawan inklusi.\n(3) Semua penerima piagam relawan inklusi menjadi duta layanan ramah disabilitas.\n\nSimpulan yang PASTI BENAR berdasarkan ketiga premis tersebut adalah...",
+      "opsi": {
+        "A": "Semua pegawai baru di unit pelayanan menjadi duta layanan ramah disabilitas.",
+        "B": "Sebagian pegawai baru di unit pelayanan pasti memperoleh piagam relawan inklusi.",
+        "C": "Sebagian peserta pelatihan bahasa isyarat dasar menjadi duta layanan ramah disabilitas.",
+        "D": "Semua duta layanan ramah disabilitas adalah pegawai baru unit pelayanan.",
+        "E": "Tidak ada peserta pelatihan bahasa isyarat dasar yang menjadi duta layanan."
+      },
+      "kunci": "C",
+      "inti_soal": "Menarik simpulan valid dari silogisme 3 premis berkuantor gabungan 'semua' dan 'sebagian'.",
+      "trik_cepat": "Trik Coret Tengah: Premis (2) 'Sebagian P adalah [I]' + Premis (3) 'Semua [I] adalah D' -> coret [I] -> PASTI 'Sebagian P adalah D' (Opsi C)! Hati-hati jebakan Opsi B karena 'sebagian P' bisa di luar pegawai baru!",
+      "pembahasan": "1. Inti Soal:\nSoal silogisme tiga premis ini menguji batas penarikan kesimpulan yang sahih pada himpunan berkuantor partikular.\n\n2. Alur Nalar Langkah demi Langkah:\n• Notasi: B = pegawai baru unit pelayanan, P = peserta pelatihan bahasa isyarat dasar, I = penerima piagam relawan inklusi, D = duta layanan ramah disabilitas.\n• Premis (1): Semua B ⊂ P.\n• Premis (2): Sebagian P ∈ I.\n• Premis (3): Semua I ⊂ D.\n• Gabungan Premis (2) dan (3) menghasilkan simpulan mutlak: 'Sebagian peserta pelatihan bahasa isyarat dasar (P) menjadi duta layanan ramah disabilitas (D)' -> Opsi C.\n\n3. Jebakan Umum:\nJebakan utamanya adalah Opsi B: peserta kerap mengira irisan 'Sebagian P' otomatis mengenai B, padahal peserta pelatihan bahasa isyarat (P) bisa mencakup pegawai lama juga.\n\n4. Kunci Pola (<30 Detik):\nCoret [piagam relawan inklusi] di Premis (2) & (3) -> langsung ketemu Opsi C!"
+    },
+    {
+      "no": 2,
+      "subtes": "TIU",
+      "topik": "Kemampuan Verbal - Silogisme Rantai & Modus Tollens",
+      "soal": "Diketahui pernyataan-pernyataan berikut:\n• Jika jaringan serat optik antarkecamatan rampung dipasang, maka pengesahan dokumen kependudukan selesai di hari yang sama.\n• Jika pengesahan dokumen kependudukan selesai di hari yang sama, maka warga tidak perlu menginap di ibu kota kabupaten.\n• Pada kenyataannya, warga dari kecamatan terpencil masih harus menginap di ibu kota kabupaten.\n\nSimpulan yang paling tepat adalah...",
+      "opsi": {
+        "A": "Jaringan serat optik antarkecamatan belum rampung dipasang dan pengesahan dokumen belum selesai di hari yang sama.",
+        "B": "Jaringan serat optik sudah rampung dipasang, tetapi listrik di kecamatan sedang padam.",
+        "C": "Pengesahan dokumen selesai di hari yang sama meski warga tetap memilih menginap.",
+        "D": "Jika jaringan serat optik belum rampung, maka kantor layanan kependudukan ditutup.",
+        "E": "Warga menginap di ibu kota kabupaten untuk mengurus keperluan pribadi lainnya."
+      },
+      "kunci": "A",
+      "inti_soal": "Menerapkan silogisme hipotetik berantai dan Modus Tollens ganda.",
+      "trik_cepat": "Rantai: A -> B -> C (warga tak perlu menginap). Fakta: ~C (warga masih harus menginap). Tarik mundur Modus Tollens: ~C => ~B => ~A! Jadi keduanya gagal -> Opsi A!",
+      "pembahasan": "1. Inti Soal:\nSoal ini menguji penalaran deduktif mundur (Modus Tollens) tanpa boleh menambah asumsi luar premis.\n\n2. Alur Nalar Langkah demi Langkah:\n• Notasi: A = jaringan serat optik rampung; B = pengesahan selesai di hari yang sama; C = warga tidak perlu menginap.\n• Premis 1 & 2: A → B dan B → C.\n• Fakta Premis 3: ~C (warga masih harus menginap).\n• Modus Tollens pada B → C dan ~C menghasilkan ~B (pengesahan dokumen belum selesai di hari yang sama).\n• Modus Tollens pada A → B dan ~B menghasilkan ~A (jaringan serat optik antarkecamatan belum rampung dipasang).\n• Jadi simpulan yang pasti benar adalah ~A dan ~B (Opsi A).\n\n3. Jebakan Umum:\nOpsi B dan E menambahkan cerita luar premis ('listrik padam', 'keperluan pribadi') yang tidak sah dalam logika deduktif.\n\n4. Kunci Pola (<30 Detik):\nA → B → C lalu fakta ~C -> balikkan panah -> ~A dan ~B (Opsi A)!"
+    },
+    {
+      "no": 3,
+      "subtes": "TIU",
+      "topik": "Kemampuan Verbal - Ekuivalensi Kontraposisi & Hukum De Morgan",
+      "soal": "Peraturan layanan menyatakan: \"Jika pemohon melampirkan berkas lengkap dan membayar retribusi tepat waktu, maka sertifikat diterbitkan dalam dua hari kerja.\"\n\nPernyataan yang SECARA LOGIKA EKUIVALEN dengan peraturan tersebut adalah...",
+      "opsi": {
+        "A": "Jika pemohon tidak melampirkan berkas lengkap atau tidak membayar retribusi tepat waktu, maka sertifikat tidak diterbitkan dalam dua hari kerja.",
+        "B": "Jika sertifikat diterbitkan dalam dua hari kerja, maka pemohon melampirkan berkas lengkap dan membayar retribusi tepat waktu.",
+        "C": "Jika sertifikat tidak diterbitkan dalam dua hari kerja, maka pemohon tidak melampirkan berkas lengkap dan tidak membayar retribusi tepat waktu.",
+        "D": "Jika sertifikat tidak diterbitkan dalam dua hari kerja, maka pemohon tidak melampirkan berkas lengkap atau tidak membayar retribusi tepat waktu.",
+        "E": "Pemohon melampirkan berkas lengkap dan membayar retribusi tepat waktu, tetapi sertifikat tidak diterbitkan dalam dua hari kerja."
+      },
+      "kunci": "D",
+      "inti_soal": "Menentukan pernyataan ekuivalen menggunakan Kontraposisi (P ∧ Q) → R ≡ ~R → (~P ∨ ~Q).",
+      "trik_cepat": "Rumus Kontraposisi + De Morgan (Al Faiz): (P ∧ Q) → R ≡ ~R → (~P ∨ ~Q)! Balik posisi & negasikan kedua sisi, lalu ubah 'DAN' menjadi 'ATAU' -> Opsi D!",
+      "pembahasan": "1. Inti Soal:\nSoal HOTS logika formal ini menguji perbedaan krusial antara pernyataan EKUIVALEN (kontraposisi) dengan NEGASI serta invers/konvers yang keliru.\n\n2. Alur Nalar Langkah demi Langkah:\n• Pernyataan asal: (P ∧ Q) → R, dengan P = berkas lengkap, Q = bayar retribusi tepat waktu, R = sertifikat terbit dalam 2 hari kerja.\n• Hukum Kontraposisi: X → Y ≡ ~Y → ~X.\n• Terapkan pada (P ∧ Q) → R ⇒ ~R → ~(P ∧ Q).\n• Urai ~(P ∧ Q) memakai Hukum De Morgan: ~P ∨ ~Q ('tidak melampirkan berkas lengkap ATAU tidak membayar retribusi tepat waktu').\n• Hasil ekuivalen: 'Jika sertifikat tidak diterbitkan dalam dua hari kerja, maka pemohon tidak melampirkan berkas lengkap atau tidak membayar retribusi tepat waktu' -> Opsi D.\n\n3. Jebakan Umum:\nEmpat jebakan maut: Opsi A adalah INVERS (~X → ~Y, tidak ekuivalen!), Opsi B adalah KONVERS (Y → X, tidak ekuivalen!), Opsi C lupa mengubah 'dan' jadi 'atau', dan Opsi E adalah NEGASI (bukan ekuivalen!).\n\n4. Kunci Pola (<30 Detik):\nIngat: EKUIVALEN = Kontraposisi (balik + negasi + 'dan' jadi 'atau') -> Opsi D! (Beda dari soal 'negasi' yang membuang kata Jika-maka!)"
+    },
+    {
+      "no": 4,
+      "subtes": "TIU",
+      "topik": "Kemampuan Verbal - Silogisme Disjungtif Kompleks",
+      "soal": "Diketahui ketentuan penugasan inspeksi:\n(1) Tim pengawas meninjau proyek jembatan atau memeriksa laporan keuangan kecamatan pekan ini.\n(2) Jika tim pengawas meninjau proyek jembatan, maka mereka tidak berada di kantor dinas.\n(3) Pada pekan ini, tim pengawas berada di kantor dinas.\n\nSimpulan yang PASTI BENAR adalah...",
+      "opsi": {
+        "A": "Tim pengawas meninjau proyek jembatan secara daring dari kantor dinas.",
+        "B": "Tim pengawas memeriksa laporan keuangan kecamatan pekan ini.",
+        "C": "Tim pengawas membatalkan kedua jadwal tugas pada pekan ini.",
+        "D": "Tim pengawas meninjau proyek jembatan sekaligus memeriksa laporan keuangan.",
+        "E": "Proyek jembatan telah selesai sehingga tidak perlu ditinjau lagi."
+      },
+      "kunci": "B",
+      "inti_soal": "Menggabungkan Modus Tollens dari akibat negatif dengan Silogisme Disjungtif.",
+      "trik_cepat": "Fakta: di kantor dinas (C = ingkaran 'tidak di kantor' ~C). Dari A -> ~C dan C => ~A (tidak meninjau jembatan). Dari (A atau B) dan ~A => PASTI B (memeriksa laporan keuangan) -> Opsi B!",
+      "pembahasan": "1. Inti Soal:\nSoal ini melatih penarikan kesimpulan dua tahap yang jernih tanpa terpengaruh asumsi teknis di luar premis.\n\n2. Alur Nalar Langkah demi Langkah:\n• Notasi: A = meninjau proyek jembatan; B = memeriksa laporan keuangan kecamatan; ~C = tidak berada di kantor dinas (maka C = berada di kantor dinas).\n• Dari Premis (2) (A → ~C) dan Premis (3) (C), dengan Modus Tollens diperoleh ~A (tim tidak meninjau proyek jembatan).\n• Dari Premis (1) (A ∨ B) dan ~A, dengan Silogisme Disjungtif diperoleh B: tim pengawas memeriksa laporan keuangan kecamatan pekan ini (Opsi B).\n\n3. Jebakan Umum:\nOpsi A ('meninjau secara daring') dan Opsi E ('proyek sudah selesai') adalah asumsi imajinatif yang tidak didukung premis.\n\n4. Kunci Pola (<30 Detik):\nC membatalkan A (dari A → ~C) -> pada 'A atau B' langsung tersisa B (Opsi B)!"
+    },
+    {
+      "no": 5,
+      "subtes": "TIU",
+      "topik": "Kemampuan Verbal - Penalaran Induktif (Generalisasi Pola Kasus) [BARU 2026]",
+      "soal": "Empat sekolah menengah kejuruan (SMK) dievaluasi tingkat serapan lulusannya ke dunia kerja dalam 6 bulan setelah lulus:\n• SMK 1: Kurikulum disusun bersama industri, laboratorium standar, program magang terstruktur 6 bulan -> serapan 88%.\n• SMK 2: Kurikulum standar, laboratorium baru, program magang terstruktur 6 bulan -> serapan 85%.\n• SMK 3: Kurikulum standar, laboratorium standar, program magang terstruktur 6 bulan -> serapan 84%.\n• SMK 4: Kurikulum disusun bersama industri, laboratorium baru, tanpa program magang terstruktur -> serapan hanya 46%.\n\nGeneralisasi induktif yang PALING KUAT berdasarkan data tersebut adalah...",
+      "opsi": {
+        "A": "Program magang terstruktur 6 bulan merupakan faktor paling dominan yang berkorelasi kuat dengan tingginya serapan kerja lulusan.",
+        "B": "Penyusunan kurikulum bersama industri merupakan satu-satunya syarat agar lulusan SMK terserap kerja.",
+        "C": "Keberadaan laboratorium baru justru menurunkan kesiapan lulusan SMK memasuki dunia kerja.",
+        "D": "Seluruh SMK yang tidak memiliki laboratorium baru dipastikan mencapai serapan lulusan tepat 84%.",
+        "E": "Tanpa penyusunan kurikulum bersama industri, tidak ada satu pun lulusan SMK yang diterima bekerja."
+      },
+      "kunci": "A",
+      "inti_soal": "Mengidentifikasi faktor pembeda utama pada Penalaran Induktif berbasis 4 studi kasus.",
+      "trik_cepat": "Bandingkan SMK 3 vs SMK 4: SMK 3 cuma punya magang 6 bulan -> serapan 84%! SMK 4 punya kurikulum industri + lab baru TANPA magang -> cuma 46%! Faktor kunci jelas magang terstruktur -> Opsi A!",
+      "pembahasan": "1. Inti Soal:\nPenalaran Induktif metode perbandingan kasus menuntut peserta mengidentifikasi faktor yang konsisten hadir pada capaian tinggi dan absen pada capaian rendah.\n\n2. Alur Nalar Langkah demi Langkah:\n• SMK 1, 2, dan 3 seluruhnya menjalankan program magang terstruktur 6 bulan dan meraih serapan tinggi (84%–88%), bahkan SMK 3 tanpa lab baru maupun kurikulum bersama industri tetap mencapai 84%.\n• Sebaliknya, SMK 4 yang unggul di kurikulum industri dan lab baru tetapi tanpa magang terstruktur hanya mencapai 46%.\n• Maka generalisasi induktif yang paling kuat dan proporsional adalah Opsi A.\n\n3. Jebakan Umum:\nHindari pernyataan ekstrem seperti 'satu-satunya syarat' (Opsi B), 'dipastikan tepat 84%' (Opsi D), atau 'tidak ada satu pun lulusan diterima' (Opsi E — faktanya SMK 2 dan SMK 3 yang memakai kurikulum standar tetap meraih serapan 85% dan 84%).\n\n4. Kunci Pola (<30 Detik):\nFaktor ada di 84–88% & hilang di 46% = Magang terstruktur 6 bulan -> Opsi A!"
+    },
+    {
+      "no": 6,
+      "subtes": "TIU",
+      "topik": "Kemampuan Verbal - Penalaran Induktif (Memperkuat Argumen) [BARU 2026]",
+      "soal": "Sebuah badan transportasi menyimpulkan bahwa integrasi pembayaran satu kartu elektronik antarmoda (bus kota dan kereta komuter) secara efektif meningkatkan jumlah penumpang angkutan umum harian di kawasan metropolitan.\n\nBukti tambahan manakah yang PALING MEMPERKUAT simpulan tersebut?",
+      "opsi": {
+        "A": "Desain kartu elektronik terintegrasi tersebut memenangkan penghargaan desain grafis tingkat nasional.",
+        "B": "Data survei perjalanan menunjukkan 64% pengguna baru berpindah dari kendaraan pribadi karena kemudahan pindah moda tanpa membeli tiket ulang, sementara tarif dan rute tidak berubah.",
+        "C": "Bank mitra penerbit kartu mencatat peningkatan jumlah gerai penjualan kartu di minimarket sekitar stasiun.",
+        "D": "Harga bahan bakar kendaraan pribadi di negara tetangga mengalami kenaikan pada kuartal yang sama.",
+        "E": "Sebagian besar pengemudi bus kota telah mengikuti pelatihan pengoperasian mesin pembaca kartu baru."
+      },
+      "kunci": "B",
+      "inti_soal": "Menentukan bukti empiris paling relevan yang memperkuat hubungan sebab-akibat pada argumen kebijakan.",
+      "trik_cepat": "Klaim: 'integrasi satu kartu MENINGKATKAN jumlah penumpang'! Cari bukti langsung alasan penumpang naik + tak ada faktor pengganggu (tarif & rute tetap) -> Opsi B!",
+      "pembahasan": "1. Inti Soal:\nUntuk memperkuat argumen kausalitas, bukti terbaik adalah bukti yang langsung menghubungkan penyebab (integrasi kartu) dengan akibat (penumpang baru bertambah) sambil mengontrol variabel lain.\n\n2. Alur Nalar Langkah demi Langkah:\n• Klaim utama: integrasi kartu elektronik antarmoda menyebabkan kenaikan jumlah penumpang angkutan umum harian.\n• Opsi B langsung membuktikan mekanisme sebab-akibatnya: 64% pengguna baru berpindah dari kendaraan pribadi secara spesifik karena kemudahan integrasi satu kartu, sekaligus menyingkirkan faktor lain (tarif dan rute tetap sama).\n• Jadi Opsi B paling kuat menyokong simpulan.\n\n3. Jebakan Umum:\nOpsi A (menang desain), C (gerai jual kartu), D (BBM negara tetangga), dan E (pelatihan sopir) tidak membuktikan apakah jumlah penumpang benar-benar naik akibat integrasi kartu.\n\n4. Kunci Pola (<30 Detik):\nTrik Memperkuat Argumen: Cari bukti yang menghubungkan langsung penyebab → akibat + menyingkirkan faktor pengganggu ('tarif dan rute tetap') -> Opsi B!"
+    },
+    {
+      "no": 7,
+      "subtes": "TIU",
+      "topik": "Kemampuan Verbal - Penalaran Induktif (Melemahkan Argumen) [BARU 2026]",
+      "soal": "Sebuah kota wisata melaporkan bahwa dalam enam bulan setelah memasang lampu hias tematik di sepanjang kawasan kuliner malam, omzet rata-rata pedagang meningkat 40%. Pengelola kawasan menyimpulkan bahwa pemasangan lampu hias tematik adalah faktor utama lonjakan omzet pedagang.\n\nInformasi manakah yang PALING MELEMAHKAN simpulan pengelola tersebut?",
+      "opsi": {
+        "A": "Sebagian lampu hias tematik tersebut dibeli menggunakan dana tanggung jawab sosial perusahaan swasta lokal.",
+        "B": "Beberapa pedagang menginginkan warna lampu hias diganti setiap hari besar nasional.",
+        "C": "Biaya tagihan listrik bulanan pengelola kawasan naik sebesar 8% setelah pemasangan lampu hias.",
+        "D": "Pada enam bulan yang sama, rute kereta cepat baru dibuka dengan stasiun tepat di dekat kawasan tersebut sehingga jumlah wisatawan akhir pekan melonjak dua kali lipat.",
+        "E": "Pemasangan lampu hias tematik tersebut turut membantu penerangan jalan bagi pejalan kaki di malam hari."
+      },
+      "kunci": "D",
+      "inti_soal": "Mengidentifikasi penyebab alternatif utama (lonjakan wisatawan akibat kereta cepat) yang melemahkan klaim kausalitas.",
+      "trik_cepat": "Lawan klaim 'lampu hias = penyebab utama omzet naik 40%': cari peristiwa besar lain di 6 bulan yang sama! Rute kereta cepat baru buka tepat di dekat kawasan -> wisatawan naik 2× lipat -> Opsi D!",
+      "pembahasan": "1. Inti Soal:\nSoal melemahkan argumen melatih peserta menemukan faktor pengganggu dominan yang jauh lebih masuk akal menjelaskan lonjakan hasil.\n\n2. Alur Nalar Langkah demi Langkah:\n• Simpulan yang diuji: lampu hias tematik adalah faktor utama omzet naik 40% selama 6 bulan tersebut.\n• Opsi D mengungkap bahwa pada periode 6 bulan yang sama, dibuka rute kereta cepat dengan stasiun tepat di dekat kawasan kuliner sehingga arus wisatawan akhir pekan melonjak 2× lipat.\n• Hadirnya lonjakan aksesibilitas dan volume wisatawan sebesar itu langsung melemahkan klaim bahwa lampu hias adalah penyebab utamanya -> Opsi D.\n\n3. Jebakan Umum:\nOpsi A, B, C, dan E membahas sumber dana, selera warna, biaya listrik, dan manfaat tambahan yang tidak melemahkan kaitan lampu hias dengan kenaikan omzet.\n\n4. Kunci Pola (<30 Detik):\nRumus Melemahkan: Cari 'Penyebab Alternatif Raksasa' pada periode waktu yang sama -> stasiun kereta cepat baru = Opsi D!"
+    },
+    {
+      "no": 8,
+      "subtes": "TIU",
+      "topik": "Kemampuan Verbal - Penalaran Analitis (Pemeringkatan 6 Unit Layanan)",
+      "soal": "Enam unit layanan publik—J, K, L, M, N, dan O—memperoleh skor indeks kepuasan masyarakat yang seluruhnya berbeda dengan rincian berikut:\n• Skor J lebih tinggi daripada K, tetapi lebih rendah daripada L.\n• Skor M lebih tinggi daripada N, tetapi lebih rendah daripada O.\n• Skor K lebih tinggi daripada O.\n\nUnit layanan yang menempati peringkat ke-4 tertinggi adalah...",
+      "opsi": {
+        "A": "J",
+        "B": "K",
+        "C": "M",
+        "D": "N",
+        "E": "O"
+      },
+      "kunci": "E",
+      "inti_soal": "Merangkai dua sub-urutan skor menjadi urutan total 6 unit untuk menentukan peringkat ke-4.",
+      "trik_cepat": "Rantai 1: L > J > K. Rantai 2: O > M > N. Jembatan: K > O! Gabung: L(1) > J(2) > K(3) > O(4) > M(5) > N(6). Peringkat ke-4 = O -> Opsi E!",
+      "pembahasan": "1. Inti Soal:\nSoal pemeringkatan analitis menguji kecepatan mengonversi perbandingan teks ke rantai pertidaksamaan '>' yang konsisten.\n\n2. Alur Nalar Langkah demi Langkah:\n• Kalimat 1: J > K dan J < L ⇒ L > J > K.\n• Kalimat 2: M > N dan M < O ⇒ O > M > N.\n• Kalimat 3: K > O (menghubungkan ekor rantai 1 dengan kepala rantai 2).\n• Urutan total dari peringkat 1 ke 6: L(1) > J(2) > K(3) > O(4) > M(5) > N(6).\n• Jadi peringkat ke-4 tertinggi adalah O (Opsi E).\n\n3. Jebakan Umum:\nKesalahan umum terjadi saat menghitung dari peringkat terendah atau keliru membalik 'M lebih rendah daripada O' menjadi M > O.\n\n4. Kunci Pola (<30 Detik):\nTulis selalu besar → kecil: L > J > K > O > M > N -> tunjuk ke-4 = O (Opsi E)!"
+    },
+    {
+      "no": 9,
+      "subtes": "TIU",
+      "topik": "Kemampuan Verbal - Penalaran Analitis (Meja Bundar 6 Orang)",
+      "soal": "Enam perwakilan instansi—A, B, C, D, E, dan F—duduk melingkari sebuah meja bundar dengan jarak kursi sama:\n• A duduk tepat berhadapan dengan E.\n• B duduk tepat di antara A dan C (bersebelahan langsung dengan A dan C).\n• D tidak duduk bersebelahan dengan A maupun C.\n\nSiapakah yang PASTI duduk tepat berhadapan dengan C?",
+      "opsi": {
+        "A": "B",
+        "B": "D",
+        "C": "E",
+        "D": "F",
+        "E": "A"
+      },
+      "kunci": "D",
+      "inti_soal": "Menentukan posisi berhadapan pada meja bundar 6 kursi melalui eliminasi kursi tetangga yang simetris.",
+      "trik_cepat": "Pasang kursi 1–6: A=1, E=4. Taruh B=2, C=3. Sisa kursi 5 & 6: D tak boleh dekat A(1) -> D tak bisa di 6 -> D=5, F=6! Berhadapan dengan C(3) adalah kursi 6 = F -> Opsi D!",
+      "pembahasan": "1. Inti Soal:\nSoal meja bundar 6 kursi ini memiliki jawaban tunggal yang invarian terhadap pencerminan searah/berlawanan jarum jam.\n\n2. Alur Nalar Langkah demi Langkah:\n• Beri nomor kursi 1 sampai 6 melingkar (pasangan berhadapan: 1↔4, 2↔5, 3↔6).\n• Kunci A = 1 ⇒ E = 4.\n• B di antara A dan C ⇒ ambil B = 2, C = 3 (bila dicerminkan B = 6, C = 5, hasil pasangan berhadapannya tetap sama).\n• Sisa kursi 5 dan 6 untuk D dan F. Karena D tidak boleh bersebelahan dengan A(1), maka D ≠ 6 ⇒ PASTI D = 5 (tetangganya E=4 dan F=6, aman!) dan F = 6.\n• Kursi yang berhadapan dengan C(3) adalah kursi 6, yaitu F (cek pencerminan: B=6, C=5 ⇒ kursi 2 bersebelahan A(1) jadi D=3, F=2 ⇒ berhadapan dengan C(5) tetap kursi 2 = F!).\n• Jadi jawaban pasti adalah F (Opsi D).\n\n3. Jebakan Umum:\nPeserta sering tertukar antara yang berhadapan dengan B (yaitu D) dan yang berhadapan dengan C (yaitu F)! Selalu cek ulang huruf yang ditanyakan di kalimat akhir.\n\n4. Kunci Pola (<30 Detik):\nA=1, E=4, B=2, C=3 -> D menjauh dari A(1) jadi D=5 -> F=6 -> seberang C(3) adalah 6 = F (Opsi D)!"
+    },
+    {
+      "no": 10,
+      "subtes": "TIU",
+      "topik": "Kemampuan Verbal - Penalaran Analitis (Penempatan 5 Lantai Gedung)",
+      "soal": "Lima divisi instansi—Keuangan, Hukum, Humas, IT, dan SDM—menempati lantai 1 (terbawah) hingga lantai 5 (teratas) pada sebuah gedung, masing-masing satu lantai, dengan ketentuan:\n• Divisi IT berada di lantai 3.\n• Divisi Keuangan berada tepat satu lantai di atas Divisi Hukum.\n• Divisi SDM berada di lantai paling bawah (1) atau paling atas (5).\n• Divisi Humas berada lebih rendah daripada Divisi Hukum.\n\nDivisi yang menempati lantai 2 adalah...",
+      "opsi": {
+        "A": "Keuangan",
+        "B": "Hukum",
+        "C": "Humas",
+        "D": "IT",
+        "E": "SDM"
+      },
+      "kunci": "C",
+      "inti_soal": "Menentukan susunan unik 5 lantai gedung menggunakan blok vertikal (Hukum–Keuangan) dan syarat batas.",
+      "trik_cepat": "Lantai 3 = IT. Blok nempel (Hukum, Keuangan) hanya bisa lantai (1,2) atau (4,5). Karena Humas < Hukum, Hukum tak bisa lantai 1! Jadi Hukum=4, Keuangan=5 -> SDM (1 atau 5) wajib lantai 1 -> sisa lantai 2 = Humas -> Opsi C!",
+      "pembahasan": "1. Inti Soal:\nSoal penempatan lantai bertingkat ini menguji eliminasi cepat dua kemungkinan blok berurutan.\n\n2. Alur Nalar Langkah demi Langkah:\n• Slot lantai dari bawah ke atas: 1, 2, 3, 4, 5.\n• Aturan 1: IT = lantai 3.\n• Aturan 2: Keuangan tepat di atas Hukum (Keuangan = Hukum + 1). Karena lantai 3 terisi IT, pasangan (Hukum, Keuangan) hanya bisa (1, 2) atau (4, 5).\n• Aturan 4: Humas lebih rendah daripada Hukum (Humas < Hukum). Jika Hukum = 1, tidak ada lantai di bawah lantai 1. Maka PASTI Hukum = 4 dan Keuangan = 5.\n• Aturan 3: SDM di lantai 1 atau 5; karena lantai 5 sudah diisi Keuangan, maka PASTI SDM = 1.\n• Satu-satunya lantai kosong tersisa adalah lantai 2 yang ditempati Humas (memenuhi Humas(2) < Hukum(4)).\n• Jadi lantai 2 ditempati Divisi Humas (Opsi C).\n\n3. Jebakan Umum:\nKesalahan umum adalah meletakkan Keuangan di bawah Hukum (salah baca 'tepat di atas'), atau lupa bahwa lantai 5 sudah dipakai sehingga SDM wajib di lantai 1.\n\n4. Kunci Pola (<30 Detik):\nIT=3 -> blok (Hukum, Keuangan)=(4,5) karena Humas di bawah Hukum -> SDM=1 -> otomatis lantai 2 = Humas (Opsi C)!"
+    },
+    {
+      "no": 11,
+      "subtes": "TIU",
+      "topik": "Kemampuan Numerik - Berhitung Cepat (Pecahan Istimewa)",
+      "soal": "Nilai dari 87,5% × 240 + 60% × 150 − (1/6) × 180 adalah...",
+      "opsi": {
+        "A": "240",
+        "B": "250",
+        "C": "260",
+        "D": "290",
+        "E": "270"
+      },
+      "kunci": "E",
+      "inti_soal": "Menghitung cepat operasi campuran persen istimewa (87,5% = 7/8 dan 60% = 3/5).",
+      "trik_cepat": "Hafalan Pecahan Istimewa: 87,5% = 7/8 dan 60% = 3/5! Hitung: (7/8)×240 = 7×30 = 210; (3/5)×150 = 3×30 = 90; (1/6)×180 = 30. Jadi 210 + 90 − 30 = 270 -> Opsi E!",
+      "pembahasan": "1. Inti Soal:\nSoal ini melatih refleks mengubah 87,5% menjadi 7/8 sehingga angka 240 langsung terbagi habis oleh 8.\n\n2. Alur Nalar Langkah demi Langkah:\n• Ubah terlebih dahulu persentase istimewa ke pecahan sederhana agar bisa langsung mencoret penyebut: 87,5% = 7/8 dan 60% = 3/5.\n• Hitung masing-masing suku secara terpisah:\n  - Suku 1: (7/8) × 240 = 7 × (240 / 8) = 7 × 30 = 210.\n  - Suku 2: (3/5) × 150 = 3 × (150 / 5) = 3 × 30 = 90.\n  - Suku 3: (1/6) × 180 = 30.\n• Gabungkan sesuai tanda operasi: 210 + 90 − 30 = 300 − 30 = 270 (Opsi E).\n\n3. Jebakan Umum:\nKesalahan umum terjadi saat mengalikan desimal 0,875 × 240 secara manual atau lupa mengurangkan suku terakhir 30.\n\n4. Kunci Pola (<30 Detik):\n87,5% = 7/8! 210 + 90 − 30 = 270 (Opsi E)!"
+    },
+    {
+      "no": 12,
+      "subtes": "TIU",
+      "topik": "Kemampuan Numerik - Berhitung Cepat (Selisih Dua Kuadrat)",
+      "soal": "Hasil dari (162² − 38²) / (124 × 25) adalah...",
+      "opsi": {
+        "A": "8",
+        "B": "6",
+        "C": "4",
+        "D": "10",
+        "E": "12"
+      },
+      "kunci": "A",
+      "inti_soal": "Menyederhanakan pecahan bilangan kuadrat besar menggunakan identitas (a + b)(a − b).",
+      "trik_cepat": "Jangan dikuadratkan! (162+38)(162−38) / (124×25) = (200 × 124) / (124 × 25) -> coret 124 -> 200/25 = 8 -> Opsi A!",
+      "pembahasan": "1. Inti Soal:\nPola selisih dua kuadrat selalu menyembunyikan faktor pembatal yang sama persis dengan penyebut.\n\n2. Alur Nalar Langkah demi Langkah:\n• Gunakan identitas aljabar selisih dua kuadrat: a² − b² = (a + b)(a − b) dengan a = 162 dan b = 38.\n• Hitung penjumlahan dan pengurangannya terlebih dahulu:\n  - a + b = 162 + 38 = 200 (bilangan bulat sangat mudah dibagi 25).\n  - a − b = 162 − 38 = 124 (sama persis dengan faktor 124 di penyebut).\n• Substitusi ke pecahan: (200 × 124) / (124 × 25).\n• Coret faktor kembar 124 di pembilang dan penyebut, tersisa 200 / 25 = 8 (Opsi A).\n\n3. Jebakan Umum:\nPeserta yang menghitung kuadrat manual rawan salah hitung digit dan kehilangan 1–2 menit waktu ujian.\n\n4. Kunci Pola (<30 Detik):\n162+38 = 200, 162−38 = 124 -> coret 124 -> 200 / 25 = 8 (Opsi A)!"
+    },
+    {
+      "no": 13,
+      "subtes": "TIU",
+      "topik": "Kemampuan Numerik - Berhitung Cepat (Faktorisasi Eksponen)",
+      "soal": "Hasil dari (5⁸ + 5⁸ + 5⁸ + 5⁸ + 5⁸) / 5⁶ adalah...",
+      "opsi": {
+        "A": "25",
+        "B": "50",
+        "C": "75",
+        "D": "125",
+        "E": "625"
+      },
+      "kunci": "D",
+      "inti_soal": "Menyederhanakan penjumlahan 5 suku berpangkat identik berbasis 5.",
+      "trik_cepat": "5 kali 5⁸ = 5¹ × 5⁸ = 5⁹. Dibagi 5⁶ = 5^(9−6) = 5³ = 125 -> Opsi D! (Atau bagi langsung tiap suku: 25×5 = 125!)",
+      "pembahasan": "1. Inti Soal:\nSoal eksponen ini melatih perubahan penjumlahan berulang 5 suku menjadi perkalian 5¹.\n\n2. Alur Nalar Langkah demi Langkah:\n• Pembilang memiliki 5 suku berpangkat yang persis sama: 5⁸ + 5⁸ + 5⁸ + 5⁸ + 5⁸ = 5 × 5⁸ = 5¹ × 5⁸ = 5^(1+8) = 5⁹.\n• Bagi dengan penyebut 5⁶ memakai sifat a^m / a^n = a^(m−n): 5⁹ / 5⁶ = 5^(9−6) = 5³ = 125.\n• Cara alternatif super cepat: langsung bagi tiap suku pembilang dengan 5⁶ ⇒ 5² + 5² + 5² + 5² + 5² = 5 × 25 = 125 (Opsi D).\n\n3. Jebakan Umum:\nJebakan umum: menjawab 5² = 25 (Opsi A) karena lupa menghitung banyaknya 5 suku, atau menjumlahkan pangkat menjadi 5⁴⁰.\n\n4. Kunci Pola (<30 Detik):\nBagi langsung tiap suku: 5 × 5² = 5 × 25 = 125 (Opsi D)!"
+    },
+    {
+      "no": 14,
+      "subtes": "TIU",
+      "topik": "Kemampuan Numerik - Deret Angka (Dua Larik & Bilangan Negatif)",
+      "soal": "Tentukan dua bilangan berikutnya untuk melengkapi deret berikut:\n−10, 30, −5, 26, 2, 22, 11, 18, ..., ...",
+      "opsi": {
+        "A": "20, 14",
+        "B": "22, 14",
+        "C": "22, 15",
+        "D": "24, 14",
+        "E": "24, 16"
+      },
+      "kunci": "B",
+      "inti_soal": "Mengidentifikasi deret dua larik berselang-seling dengan bilangan negatif dan beda bertingkat.",
+      "trik_cepat": "Pisah loncat 1! Ganjil: −10, −5, 2, 11 -> beda +5, +7, +9 -> berikut +11 = 22. Genap: 30, 26, 22, 18 -> beda −4 -> berikut 18−4 = 14. Jadi 22, 14 -> Opsi B!",
+      "pembahasan": "1. Inti Soal:\nDeret dua larik mudah dikenali dari pola angka yang melonjak bolak-balik negatif-positif.\n\n2. Alur Nalar Langkah demi Langkah:\n• Larik ganjil (suku 1, 3, 5, 7, 9): −10 → −5 (+5) → 2 (+7) → 11 (+9). Beda naik +2 tiap langkah (+5, +7, +9, +11) ⇒ 11 + 11 = 22.\n• Larik genap (suku 2, 4, 6, 8, 10): 30 → 26 (−4) → 22 (−4) → 18 (−4) ⇒ 18 − 4 = 14.\n• Jadi dua bilangan berikutnya adalah 22, 14 (Opsi B).\n\n3. Jebakan Umum:\nPeserta kerap salah hitung jarak −5 ke 2 (dikira +3 padahal +7) atau lupa menaikkan beda +9 menjadi +11 (menjawab 20, Opsi A).\n\n4. Kunci Pola (<30 Detik):\nLoncat 1: Ganjil (+5, +7, +9, +11 ⇒ 22), Genap (−4 ⇒ 14) -> 22, 14 (Opsi B)!"
+    },
+    {
+      "no": 15,
+      "subtes": "TIU",
+      "topik": "Kemampuan Numerik - Deret Angka (Bertingkat Kelipatan 3)",
+      "soal": "Bilangan yang tepat untuk melanjutkan deret berikut adalah:\n5, 8, 14, 23, 35, 50, ...",
+      "opsi": {
+        "A": "65",
+        "B": "66",
+        "C": "68",
+        "D": "70",
+        "E": "71"
+      },
+      "kunci": "C",
+      "inti_soal": "Menentukan suku berikut pada deret bertingkat dengan beda kelipatan 3 (+3, +6, +9, +12, +15, +18).",
+      "trik_cepat": "Cek selisih: +3, +6, +9, +12, +15 -> kelipatan 3! Berikutnya +18 -> 50 + 18 = 68 -> Opsi C!",
+      "pembahasan": "1. Inti Soal:\nDeret bertingkat ini memiliki selisih tingkat pertama berupa barisan kelipatan 3 yang sangat teratur.\n\n2. Alur Nalar Langkah demi Langkah:\n• Mulai dari nol dengan menghitung selisih (beda) antara dua suku berurutan (lapis ke-1):\n  8 − 5 = +3; 14 − 8 = +6; 23 − 14 = +9; 35 − 23 = +12; 50 − 35 = +15.\n• Periksa selisih tingkat kedua: 6 − 3 = +3, 9 − 6 = +3, 12 − 9 = +3, 15 − 12 = +3 (selalu naik +3 tiap langkah).\n• Maka selisih berikutnya adalah 15 + 3 = +18, sehingga suku berikutnya = 50 + 18 = 68 (Opsi C).\n\n3. Jebakan Umum:\nPeserta yang kurang teliti sering mengulang beda +15 sehingga mendapat 65 (Opsi A).\n\n4. Kunci Pola (<30 Detik):\nBeda kelipatan 3: +3, +6, +9, +12, +15, +18 -> 50 + 18 = 68 (Opsi C)!"
+    },
+    {
+      "no": 16,
+      "subtes": "TIU",
+      "topik": "Kemampuan Numerik - Deret Angka dalam Tabel 3×3 [BARU 2026]",
+      "soal": "Perhatikan tabel angka 3×3 berikut. Setiap baris mengikuti pola operasi bilangan yang sama. Bilangan yang tepat mengisi '?' adalah...",
+      "opsi": {
+        "A": "48",
+        "B": "52",
+        "C": "60",
+        "D": "56",
+        "E": "54"
+      },
+      "kunci": "E",
+      "inti_soal": "Menemukan pola kuadrat bilangan (Kolom 1² + Kolom 2 = Kolom 3) pada Deret Tabel 3×3 tanpa header.",
+      "trik_cepat": "Uji pola (Kolom 1)² + Kolom 2 = Kolom 3! Baris 1: 4² + 9 = 16 + 9 = 25 (cocok!). Baris 2: 6² + 3 = 36 + 3 = 39 (cocok!). Baris 3: 7² + 5 = 49 + 5 = 54 -> Opsi E!",
+      "pembahasan": "1. Inti Soal:\nVariasi HOTS Deret Tabel 3×3 ini melibatkan operasi kuadrat bilangan pada kolom pertama yang tidak bisa diselesaikan hanya dengan perkalian biasa.\n\n2. Alur Nalar Langkah demi Langkah:\n• Cek hubungan Kolom 1 dan Kolom 2 terhadap Kolom 3:\n  - Baris 1: 4 × 9 = 36 (terlalu besar), coba kuadratkan Kolom 1: 4² + 9 = 16 + 9 = 25 (tepat!).\n  - Verifikasi Baris 2: 6² + 3 = 36 + 3 = 39 (tepat 100%!).\n• Terapkan pada Baris 3: 7² + 5 = 49 + 5 = 54 (Opsi E).\n\n3. Jebakan Umum:\nPeserta yang hanya mencoba perkalian biasa (4×9=36, 6×3=18) akan buntu; ingat selalu untuk menguji pangkat dua (a² ± b) pada Deret Tabel HOTS 2026!\n\n4. Kunci Pola (<30 Detik):\nJika a×b tidak berpola, langsung uji a² + b! 4²+9=25, 6²+3=39 -> 7²+5 = 49 + 5 = 54 (Opsi E)!",
+      "svg": "<svg viewBox=\"0 0 289 130\" class=\"w-full max-w-sm mx-auto my-2\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"285\" height=\"126\" rx=\"8\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><text x=\"49.5\" y=\"28.0\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#0f172a\" font-family=\"sans-serif\">4</text><text x=\"144.5\" y=\"28.0\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#0f172a\" font-family=\"sans-serif\">9</text><text x=\"239.5\" y=\"28.0\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#0f172a\" font-family=\"sans-serif\">25</text><line x1=\"2\" y1=\"44\" x2=\"287\" y2=\"44\" stroke=\"#e2e8f0\" stroke-width=\"1.2\"/><text x=\"49.5\" y=\"70.0\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#0f172a\" font-family=\"sans-serif\">6</text><text x=\"144.5\" y=\"70.0\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#0f172a\" font-family=\"sans-serif\">3</text><text x=\"239.5\" y=\"70.0\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#0f172a\" font-family=\"sans-serif\">39</text><line x1=\"2\" y1=\"86\" x2=\"287\" y2=\"86\" stroke=\"#e2e8f0\" stroke-width=\"1.2\"/><text x=\"49.5\" y=\"112.0\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#0f172a\" font-family=\"sans-serif\">7</text><text x=\"144.5\" y=\"112.0\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#0f172a\" font-family=\"sans-serif\">5</text><text x=\"239.5\" y=\"112.0\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"800\" fill=\"#2563eb\" font-family=\"sans-serif\">?</text><line x1=\"97\" y1=\"2\" x2=\"97\" y2=\"128\" stroke=\"#cbd5e1\" stroke-width=\"1.2\"/><line x1=\"192\" y1=\"2\" x2=\"192\" y2=\"128\" stroke=\"#cbd5e1\" stroke-width=\"1.2\"/></svg>"
+    },
+    {
+      "no": 17,
+      "subtes": "TIU",
+      "topik": "Kemampuan Numerik - Deret Angka dalam Matriks 3×4 [BARU 2026]",
+      "soal": "Perhatikan matriks angka 3×4 berikut. Setiap baris dibentuk oleh aturan operasi bilangan yang konsisten. Bilangan yang tepat menggantikan '?' adalah...",
+      "opsi": {
+        "A": "49",
+        "B": "47",
+        "C": "45",
+        "D": "51",
+        "E": "54"
+      },
+      "kunci": "A",
+      "inti_soal": "Mengidentifikasi pola kombinasi perkalian dan penjumlahan (Col1 × Col2 + Col3 = Col4) pada matriks 3×4.",
+      "trik_cepat": "Cek Col1 × Col2 + Col3 = Col4! Baris 1: 5×4 + 7 = 27. Baris 2: 6×7 + 8 = 50. Baris 3: 8×5 + 9 = 40 + 9 = 49 -> Opsi A!",
+      "pembahasan": "1. Inti Soal:\nMatriks 3×4 ini menguji pengenalan pola hasil kali dua kolom pertama ditambah kolom ketiga.\n\n2. Alur Nalar Langkah demi Langkah:\n• Amati hubungan Kolom 1, Kolom 2, dan Kolom 3 terhadap hasil di Kolom 4 pada Baris 1 dan Baris 2:\n  - Baris 1: hasil kali dua kolom pertama 5 × 4 = 20, lalu ditambah Kolom 3 (7) menghasilkan 20 + 7 = 27 (tepat!).\n  - Verifikasi pola (Kolom 1 × Kolom 2) + Kolom 3 pada Baris 2: (6 × 7) + 8 = 42 + 8 = 50 (tepat 100%!).\n• Terapkan aturan yang sama pada Baris 3: (8 × 5) + 9 = 40 + 9 = 49 (Opsi A).\n\n3. Jebakan Umum:\nKesalahan umum terjadi saat mengabaikan urutan operasi sehingga menghitung 8 × (5 + 9) atau salah mengurangkan 9.\n\n4. Kunci Pola (<30 Detik):\nCek (Col1 × Col2) + Col3 -> 8×5 + 9 = 49 (Opsi A)!",
+      "svg": "<svg viewBox=\"0 0 314 124\" class=\"w-full max-w-sm mx-auto my-2\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"310\" height=\"120\" rx=\"8\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><text x=\"39.5\" y=\"27.0\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#0f172a\" font-family=\"sans-serif\">5</text><text x=\"114.5\" y=\"27.0\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#0f172a\" font-family=\"sans-serif\">4</text><text x=\"189.5\" y=\"27.0\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#0f172a\" font-family=\"sans-serif\">7</text><text x=\"269.5\" y=\"27.0\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#0f172a\" font-family=\"sans-serif\">27</text><line x1=\"2\" y1=\"42\" x2=\"312\" y2=\"42\" stroke=\"#e2e8f0\" stroke-width=\"1.2\"/><text x=\"39.5\" y=\"67.0\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#0f172a\" font-family=\"sans-serif\">6</text><text x=\"114.5\" y=\"67.0\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#0f172a\" font-family=\"sans-serif\">7</text><text x=\"189.5\" y=\"67.0\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#0f172a\" font-family=\"sans-serif\">8</text><text x=\"269.5\" y=\"67.0\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#0f172a\" font-family=\"sans-serif\">50</text><line x1=\"2\" y1=\"82\" x2=\"312\" y2=\"82\" stroke=\"#e2e8f0\" stroke-width=\"1.2\"/><text x=\"39.5\" y=\"107.0\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#0f172a\" font-family=\"sans-serif\">8</text><text x=\"114.5\" y=\"107.0\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#0f172a\" font-family=\"sans-serif\">5</text><text x=\"189.5\" y=\"107.0\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#0f172a\" font-family=\"sans-serif\">9</text><text x=\"269.5\" y=\"107.0\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"800\" fill=\"#2563eb\" font-family=\"sans-serif\">?</text><line x1=\"77\" y1=\"2\" x2=\"77\" y2=\"122\" stroke=\"#cbd5e1\" stroke-width=\"1.2\"/><line x1=\"152\" y1=\"2\" x2=\"152\" y2=\"122\" stroke=\"#cbd5e1\" stroke-width=\"1.2\"/><line x1=\"227\" y1=\"2\" x2=\"227\" y2=\"122\" stroke=\"#cbd5e1\" stroke-width=\"1.2\"/></svg>"
+    },
+    {
+      "no": 18,
+      "subtes": "TIU",
+      "topik": "Kemampuan Numerik - Perbandingan Kuantitatif (P | Q)",
+      "soal": "Diketahui m dan n adalah bilangan bulat positif yang memenuhi 4m − n = 23 dan m + 2n = 17.\nBerdasarkan tabel berikut, manakah hubungan yang tepat antara kuantitas P dan Q?",
+      "opsi": {
+        "A": "P > Q",
+        "B": "Q > P",
+        "C": "P = Q",
+        "D": "2P = Q",
+        "E": "Informasi tidak cukup untuk menentukan hubungan P dan Q"
+      },
+      "kunci": "C",
+      "inti_soal": "Menyelesaikan SPLDV lalu membandingkan nilai kuantitas P dan Q secara akurat.",
+      "trik_cepat": "Dari 4m − n = 23 -> n = 4m − 23. Masuk ke m + 2(4m−23) = 17 -> 9m = 63 -> m = 7, n = 5! Cek: P = 2(7)+5 = 19; Q = 3(7)−2 = 19 -> P = Q = Opsi C!",
+      "pembahasan": "1. Inti Soal:\nSoal perbandingan P | Q ini melatih substitusi SPLDV yang presisi tanpa menebak besar kecil variabel.\n\n2. Alur Nalar Langkah demi Langkah:\n• Dari persamaan pertama: n = 4m − 23.\n• Substitusi ke persamaan kedua: m + 2(4m − 23) = 17 ⇒ 9m − 46 = 17 ⇒ 9m = 63 ⇒ m = 7.\n• Maka n = 4(7) − 23 = 28 − 23 = 5.\n• Hitung nilai P dan Q:\n  - P = 2m + n = 2(7) + 5 = 19.\n  - Q = 3m − 2 = 3(7) − 2 = 19.\n• Karena P = Q = 19, jawabannya adalah Opsi C.\n\n3. Jebakan Umum:\nPeserta yang hanya melihat bentuk '3m − 2' sering terburu-buru mengira Q lebih besar daripada 2m + n (Opsi B) tanpa menghitung nilai n.\n\n4. Kunci Pola (<30 Detik):\n9m = 63 -> m=7, n=5 -> P=19 dan Q=19 -> P = Q (Opsi C)!",
+      "svg": "<svg viewBox=\"0 0 304 84\" class=\"w-full max-w-sm mx-auto my-2\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"300\" height=\"80\" rx=\"8\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><rect x=\"2\" y=\"2\" width=\"300\" height=\"36\" rx=\"8\" fill=\"#eff6ff\"/><rect x=\"2\" y=\"30\" width=\"300\" height=\"8\" fill=\"#eff6ff\"/><text x=\"77.0\" y=\"25.0\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#1e3a8a\" font-family=\"sans-serif\">P</text><text x=\"227.0\" y=\"25.0\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#1e3a8a\" font-family=\"sans-serif\">Q</text><line x1=\"2\" y1=\"38\" x2=\"302\" y2=\"38\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><text x=\"77.0\" y=\"65.0\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#0f172a\" font-family=\"sans-serif\">2m + n</text><text x=\"227.0\" y=\"65.0\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#0f172a\" font-family=\"sans-serif\">3m − 2</text><line x1=\"152\" y1=\"2\" x2=\"152\" y2=\"82\" stroke=\"#cbd5e1\" stroke-width=\"1.2\"/></svg>"
+    },
+    {
+      "no": 19,
+      "subtes": "TIU",
+      "topik": "Kemampuan Numerik - Perbandingan Kuantitatif 3 Variabel (P | Q | R) [BARU 2026]",
+      "soal": "Perhatikan nilai ketiga kuantitas P, Q, dan R pada tabel berikut. Manakah hubungan urutan yang paling tepat?",
+      "opsi": {
+        "A": "P < Q < R",
+        "B": "Q < P < R",
+        "C": "Q < R < P",
+        "D": "R < P < Q",
+        "E": "P = R > Q"
+      },
+      "kunci": "B",
+      "inti_soal": "Menghitung cepat tiga kuantitas pecahan/persen dan mengurutkannya dari terkecil ke terbesar.",
+      "trik_cepat": "Hitung kilat: P = (7/9)×180 = 7×20 = 140; Q = 65%×200 = 130; R = (3/4)×192 = 3×48 = 144. Urutkan: 130 < 140 < 144 -> Q < P < R = Opsi B!",
+      "pembahasan": "1. Inti Soal:\nFormat Kuantitatif 3 Data (P | Q | R) menguji kecepatan hitung pecahan sederhana yang hasilnya berdekatan.\n\n2. Alur Nalar Langkah demi Langkah:\n• Hitung nilai masing-masing variabel secara langsung dengan menyederhanakan penyebutnya terlebih dahulu:\n  - P = (7/9) × 180 = 7 × (180 / 9) = 7 × 20 = 140.\n  - Q = 65% × 200 = (65 / 100) × 200 = 65 × 2 = 130.\n  - R = (3/4) × 192 = 3 × (192 / 4) = 3 × 48 = 144.\n• Bandingkan ketiganya dari nilai terkecil ke nilai terbesar: 130 < 140 < 144 ⇒ Q < P < R (Opsi B).\n\n3. Jebakan Umum:\nKesalahan umum terjadi saat membagi 192 / 4 (dikira 46 menjadi 138 sehingga salah menempatkan R di bawah P).\n\n4. Kunci Pola (<30 Detik):\n180/9=20 (P=140), 65×2=130 (Q=130), 192/4=48 (R=144) -> Q < P < R (Opsi B)!",
+      "svg": "<svg viewBox=\"0 0 349 84\" class=\"w-full max-w-sm mx-auto my-2\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"345\" height=\"80\" rx=\"8\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><rect x=\"2\" y=\"2\" width=\"345\" height=\"36\" rx=\"8\" fill=\"#eff6ff\"/><rect x=\"2\" y=\"30\" width=\"345\" height=\"8\" fill=\"#eff6ff\"/><text x=\"59.5\" y=\"25.0\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#1e3a8a\" font-family=\"sans-serif\">P</text><text x=\"174.5\" y=\"25.0\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#1e3a8a\" font-family=\"sans-serif\">Q</text><text x=\"289.5\" y=\"25.0\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#1e3a8a\" font-family=\"sans-serif\">R</text><line x1=\"2\" y1=\"38\" x2=\"347\" y2=\"38\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><text x=\"59.5\" y=\"65.0\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#0f172a\" font-family=\"sans-serif\">7/9 dari 180</text><text x=\"174.5\" y=\"65.0\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#0f172a\" font-family=\"sans-serif\">65% dari 200</text><text x=\"289.5\" y=\"65.0\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#0f172a\" font-family=\"sans-serif\">3/4 dari 192</text><line x1=\"117\" y1=\"2\" x2=\"117\" y2=\"82\" stroke=\"#cbd5e1\" stroke-width=\"1.2\"/><line x1=\"232\" y1=\"2\" x2=\"232\" y2=\"82\" stroke=\"#cbd5e1\" stroke-width=\"1.2\"/></svg>"
+    },
+    {
+      "no": 20,
+      "subtes": "TIU",
+      "topik": "Kemampuan Numerik - Kecukupan Data Bilangan (Keterbagian) [BARU 2026]",
+      "soal": "Diketahui n adalah suatu bilangan bulat. Apakah n habis dibagi 6?\nPutuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.\n(1) n habis dibagi 2.\n(2) n habis dibagi 3.",
+      "opsi": {
+        "A": "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.",
+        "B": "Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.",
+        "C": "DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.",
+        "D": "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.",
+        "E": "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan."
+      },
+      "kunci": "C",
+      "inti_soal": "Menguji aturan keterbagian 6 (harus habis dibagi 2 sekaligus 3 karena FPB(2,3) = 1).",
+      "trik_cepat": "Uji (1) saja: n=4 (habis bagi 2, tak habis bagi 6) vs n=6 (Ya) -> tak cukup! Uji (2) saja: n=9 (tak habis bagi 6) vs n=6 (Ya) -> tak cukup! Gabung (1)+(2): karena KPK(2,3)=6 -> n PASTI habis dibagi 6! -> Opsi C!",
+      "pembahasan": "1. Inti Soal:\nSoal Kecukupan Data Keterbagian ini menguji pemahaman sifat bilangan relatif prima (FPB(2,3)=1 ⇒ KPK(2,3)=6).\n\n2. Alur Nalar Langkah demi Langkah:\n• Uji Pernyataan (1) SAJA (n kelipatan 2): bisa n = 4 (tidak habis dibagi 6) atau n = 6 (habis dibagi 6) ⇒ TIDAK CUKUP.\n• Uji Pernyataan (2) SAJA (n kelipatan 3): bisa n = 9 (tidak habis dibagi 6) atau n = 6 (habis dibagi 6) ⇒ TIDAK CUKUP.\n• Uji (1) dan (2) BERSAMA-SAMA: karena 2 dan 3 saling prima (FPB = 1), setiap bilangan bulat yang habis dibagi 2 sekaligus habis dibagi 3 PASTI habis dibagi KPK(2, 3) = 6 (termasuk 0 dan kelipatan negatif 6) ⇒ CUKUP!\n• Maka DUA pernyataan BERSAMA-SAMA cukup, tetapi SATU pernyataan SAJA tidak cukup (Opsi C).\n\n3. Jebakan Umum:\nPeserta kadang bingung apakah bilangan 0 atau bilangan negatif membatalkan aturan ini — padahal 0, −6, −12 semuanya habis dibagi 2, 3, dan 6!\n\n4. Kunci Pola (<30 Detik):\nSyarat habis dibagi 6 = habis dibagi 2 DAN habis dibagi 3 -> wajib keduanya bersama-sama -> Opsi C!"
+    },
+    {
+      "no": 21,
+      "subtes": "TIU",
+      "topik": "Kemampuan Numerik - Kecukupan Data Geometri (Lingkaran & Persegi) [BARU 2026]",
+      "soal": "Perhatikan gambar lingkaran berpusat di O dengan persegi ABCD di dalamnya (keempat titik sudut A, B, C, dan D tepat menyentuh keliling lingkaran). Berapakah luas daerah berwarna biru muda (di dalam lingkaran tetapi di luar persegi ABCD)?\nPutuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.\n(1) Panjang jari-jari lingkaran adalah 7 cm.\n(2) Panjang sisi persegi AB adalah 7√2 cm.",
+      "opsi": {
+        "A": "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.",
+        "B": "Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.",
+        "C": "DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.",
+        "D": "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.",
+        "E": "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan."
+      },
+      "kunci": "D",
+      "inti_soal": "Mengenali bahwa diagonal persegi dalam lingkaran sama dengan diameter lingkaran (s√2 = 2r) sehingga satu ukuran saja mengunci seluruh luas.",
+      "trik_cepat": "Kunci Geometri: Diagonal persegi = Diameter lingkaran (s√2 = 2r)! Dari (1) r=7 -> d=14 -> Luas sisa = πr² − d²/2 = 154 − 98 = 56 (CUKUP!). Dari (2) s=7√2 -> d=s√2=14 -> r=7 -> Luas sisa = 56 (CUKUP JUGA!) -> MASING-MASING CUKUP = Opsi D!",
+      "pembahasan": "1. Inti Soal:\nSoal Kecukupan Data Geometri ini melatih peserta untuk TIDAK asal memilih Opsi C — cek apakah pernyataan (1) dan (2) sebenarnya saling menentukan satu sama lain!\n\n2. Alur Nalar Langkah demi Langkah:\n• Pada persegi ABCD yang keempat titik sudutnya terletak pada keliling lingkaran berpusat di O, diagonal persegi tepat merupakan diameter lingkaran: d = 2r = s√2.\n• Uji Pernyataan (1) SAJA (r = 7 cm):\n  - Luas lingkaran = (22/7) × 7² = 154 cm².\n  - Diagonal persegi d = 2r = 14 cm ⇒ Luas persegi = d²/2 = 196/2 = 98 cm².\n  - Luas daerah biru muda = 154 − 98 = 56 cm² (tunggal & pasti ⇒ CUKUP!).\n• Uji Pernyataan (2) SAJA (s = AB = 7√2 cm):\n  - Luas persegi = (7√2)² = 98 cm².\n  - Diagonal d = s√2 = (7√2)(√2) = 14 cm ⇒ jari-jari r = 7 cm ⇒ Luas lingkaran = 154 cm².\n  - Luas daerah biru muda = 154 − 98 = 56 cm² (tunggal & pasti ⇒ CUKUP!).\n• Jadi Pernyataan (1) SAJA cukup dan Pernyataan (2) SAJA cukup (Opsi D).\n\n3. Jebakan Umum:\nMayoritas peserta terbiasa memilih Opsi C pada soal geometri dua informasi tanpa mengecek bahwa untuk bangun simetris (persegi dalam lingkaran), mengetahui r otomatis memberi s, dan mengetahui s otomatis memberi r!\n\n4. Kunci Pola (<30 Detik):\nIngat relasi simetri: persegi di dalam lingkaran hanya punya 1 derajat kebebasan (d = 2r = s√2) -> tahu salah satu saja PASTI cukup -> Opsi D!",
+      "svg": "<svg viewBox=\"0 0 220 190\" class=\"w-full max-w-[240px] mx-auto my-2\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"110\" cy=\"95\" r=\"72\" fill=\"#dbeafe\" stroke=\"#1e3a8a\" stroke-width=\"2.5\"/><rect x=\"59.1\" y=\"44.1\" width=\"101.8\" height=\"101.8\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"2.2\"/><circle cx=\"110\" cy=\"95\" r=\"3\" fill=\"#0f172a\"/><text x=\"117\" y=\"99\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" font-family=\"sans-serif\">O</text><text x=\"45\" y=\"42\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" font-family=\"sans-serif\">A</text><text x=\"165\" y=\"42\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" font-family=\"sans-serif\">B</text><text x=\"165\" y=\"158\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" font-family=\"sans-serif\">C</text><text x=\"45\" y=\"158\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" font-family=\"sans-serif\">D</text></svg>"
+    },
+    {
+      "no": 22,
+      "subtes": "TIU",
+      "topik": "Kemampuan Numerik - Soal Cerita (Proyek Terhenti)",
+      "soal": "Pembangunan gedung arsip direncanakan selesai dalam 42 hari oleh 20 orang pekerja. Setelah bekerja selama 12 hari, pekerjaan terhenti 6 hari karena kendala pasokan bahan bangunan. Agar pembangunan tetap selesai tepat pada hari ke-42, berapa pekerja TAMBAHAN yang dibutuhkan?",
+      "opsi": {
+        "A": "4 orang",
+        "B": "5 orang",
+        "C": "6 orang",
+        "D": "8 orang",
+        "E": "25 orang"
+      },
+      "kunci": "B",
+      "inti_soal": "Menghitung pekerja tambahan pada kasus proyek terhenti secara instan.",
+      "trik_cepat": "Rumus Sakti: Tambahan = (Pekerja Awal × Hari Libur) / Sisa Hari Aktif = (20 × 6) / (42 − 12 − 6) = 120 / 24 = 5 orang -> Opsi B!",
+      "pembahasan": "1. Inti Soal:\nSoal proyek terhenti melatih kecepatan menghitung sisa hari kerja efektif serta menghindari jebakan total pekerja (25 orang).\n\n2. Alur Nalar Langkah demi Langkah:\n• Data soal: Pekerja awal = 20 orang; Target rencana = 42 hari; Sudah berjalan = 12 hari; Terhenti = 6 hari.\n• Sisa beban kerja normal yang belum selesai = 20 orang × (42 − 12) hari = 20 × 30 = 600 orang-hari.\n• Sisa waktu kerja efektif setelah proyek terhenti = 42 − 12 − 6 = 24 hari.\n• Total pekerja yang dibutuhkan agar selesai tepat waktu = 600 / 24 = 25 orang.\n• Pekerja TAMBAHAN yang dibutuhkan = 25 − 20 = 5 orang (Opsi B).\n\n3. Jebakan Umum:\nPeserta yang berhenti di total pekerja baru akan terkecoh memilih 25 orang (Opsi E).\n\n4. Kunci Pola (<30 Detik):\nTambahan = (20 × 6) / 24 = 120 / 24 = 5 orang (Opsi B)!"
+    },
+    {
+      "no": 23,
+      "subtes": "TIU",
+      "topik": "Kemampuan Numerik - Soal Cerita (Kecepatan Berpapasan Beda Waktu)",
+      "soal": "Jarak antara Kota X dan Kota Y adalah 360 km. Bus A berangkat dari Kota X menuju Kota Y pukul 07.00 WIB dengan kecepatan rata-rata 60 km/jam. Satu jam kemudian (pukul 08.00 WIB), Bus B berangkat dari Kota Y menuju Kota X melalui jalur yang sama dengan kecepatan rata-rata 90 km/jam. Pukul berapakah kedua bus tersebut tepat berpapasan?",
+      "opsi": {
+        "A": "09.00 WIB",
+        "B": "09.30 WIB",
+        "C": "10.30 WIB",
+        "D": "10.24 WIB",
+        "E": "10.00 WIB"
+      },
+      "kunci": "E",
+      "inti_soal": "Menghitung jam berpapasan dua kendaraan dengan selisih keberangkatan 1 jam.",
+      "trik_cepat": "Samakan ke jam 08.00! Bus A sudah menempuh 1 × 60 = 60 km -> Sisa jarak = 360 − 60 = 300 km. t = 300 / (60+90) = 300/150 = 2 jam -> 08.00 + 2 jam = 10.00 WIB -> Opsi E!",
+      "pembahasan": "1. Inti Soal:\nSoal berpapasan beda waktu menuntut penyamaan titik waktu ke kendaraan yang berangkat belakangan sebelum membagi sisa jarak dengan jumlah kecepatan.\n\n2. Alur Nalar Langkah demi Langkah:\n• Pada pukul 08.00 WIB, Bus A telah melaju 1 jam × 60 km/jam = 60 km.\n• Sisa jarak pemisah tepat pukul 08.00 = 360 − 60 = 300 km.\n• Kecepatan gabungan (berlawanan arah) = 60 + 90 = 150 km/jam.\n• Waktu hingga berpapasan sejak pukul 08.00 = 300 / 150 = 2 jam.\n• Pukul berpapasan = 08.00 + 2 jam = 10.00 WIB (Opsi E).\n\n3. Jebakan Umum:\nJebakan klasik: lupa mengurangi 60 km sehingga menghitung 360 / 150 = 2,4 jam (2 jam 24 menit -> 10.24, Opsi D), atau menambahkan 2 jam ke 07.00 (menjadi 09.00, Opsi A).\n\n4. Kunci Pola (<30 Detik):\nKurangi jarak jalan duluan (360−60 = 300 km) -> bagi jumlah kecepatan (150) = 2 jam -> 08.00 + 2 = 10.00 WIB (Opsi E)!"
+    },
+    {
+      "no": 24,
+      "subtes": "TIU",
+      "topik": "Kemampuan Numerik - Soal Cerita (Diskon Bertingkat & Harga Modal)",
+      "soal": "Sebuah pemindai dokumen berharga label Rp500.000,00 dijual dengan diskon bertingkat 20% + 15%. Jika dari harga jual setelah diskon tersebut penjual masih memperoleh keuntungan sebesar 25% dari modal, berapakah harga modal pemindai dokumen tersebut?",
+      "opsi": {
+        "A": "Rp255.000,00",
+        "B": "Rp260.000,00",
+        "C": "Rp280.000,00",
+        "D": "Rp272.000,00",
+        "E": "Rp340.000,00"
+      },
+      "kunci": "D",
+      "inti_soal": "Menghitung harga modal dari harga label yang dikenai diskon bertingkat dan persentase keuntungan bersih.",
+      "trik_cepat": "Diskon 20% + 15% -> bayar 0,8 × 0,85 × 500.000 = 400.000 × 0,85 = Rp340.000! Untung 25% -> Jual = 125% = 5/4 Modal -> Modal = (4/5) × 340.000 = Rp272.000 -> Opsi D!",
+      "pembahasan": "1. Inti Soal:\nSoal aritmetika sosial dua tahap ini menguji perkalian faktor sisa diskon bertingkat dan pembagian balik faktor keuntungan (125% = 5/4).\n\n2. Alur Nalar Langkah demi Langkah:\n• Langkah 1 — Harga jual setelah diskon 20% + 15%:\n  - Setelah diskon 20%: 80% × Rp500.000 = Rp400.000.\n  - Setelah diskon 15% lagi: 85% × Rp400.000 = Rp340.000.\n• Langkah 2 — Cari modal jika untung 25%:\n  - Harga jual = 125% × Modal = (5/4) × Modal.\n  - Modal = (4/5) × Rp340.000 = 4 × Rp68.000 = Rp272.000 (Opsi D).\n\n3. Jebakan Umum:\nJebakan fatal: berhenti di harga jual Rp340.000 (Opsi E) atau mengalikan 0,75 × 340.000 = Rp255.000 (Opsi A — salah besar karena 25% untung dihitung dari modal, bukan dari harga jual!).\n\n4. Kunci Pola (<30 Detik):\nUntung 25% -> Modal = (4/5) × Harga Jual = (4/5) × 340.000 = Rp272.000 (Opsi D)!"
+    },
+    {
+      "no": 25,
+      "subtes": "TIU",
+      "topik": "Kemampuan Numerik - Soal Cerita (Produktivitas Staf, Berkas, & Hari)",
+      "soal": "Di sebuah kantor arsip, 15 orang staf mampu memverifikasi 180 berkas dalam waktu 6 hari kerja. Jika 5 orang staf sedang mengikuti diklat sehingga tersisa 10 orang staf yang bekerja selama 7 hari kerja dengan kecepatan kerja sama, berapa banyak berkas yang dapat diselesaikan?",
+      "opsi": {
+        "A": "140 berkas",
+        "B": "135 berkas",
+        "C": "120 berkas",
+        "D": "150 berkas",
+        "E": "160 berkas"
+      },
+      "kunci": "A",
+      "inti_soal": "Menghitung luaran kerja tiga variabel (Subjek–Objek–Waktu) menggunakan laju kerja per orang per hari.",
+      "trik_cepat": "Rumus Laju Kerja (Al Faiz): 180 berkas / (15 staf × 6 hari) = 180 / 90 = 2 berkas/staf/hari! Maka 10 staf × 7 hari × 2 = 140 berkas -> Opsi A!",
+      "pembahasan": "1. Inti Soal:\nSoal S–O–W (Subjek–Objek–Waktu) sangat cepat diselesaikan dengan mencari laju satuan per orang per hari.\n\n2. Alur Nalar Langkah demi Langkah:\n• Hitung produktivitas 1 staf per 1 hari:\n  180 / (15 × 6) = 180 / 90 = 2 berkas per staf per hari.\n• Hitung hasil 10 staf selama 7 hari:\n  10 × 7 × 2 = 140 berkas (Opsi A).\n• Cek dengan rumus O1/(S1×W1) = O2/(S2×W2): 180/90 = X/70 ⇒ X = 2 × 70 = 140 berkas.\n\n3. Jebakan Umum:\nPeserta kadang salah memakai 5 staf (yang sedang diklat) alih-alih 10 staf (yang tersisa bekerja).\n\n4. Kunci Pola (<30 Detik):\nLaju = 180 / (15×6) = 2 berkas/orang/hari -> 10 × 7 × 2 = 140 berkas (Opsi A)!"
+    },
+    {
+      "no": 26,
+      "subtes": "TIU",
+      "topik": "Kemampuan Figural - Serial Gambar HOTS (Rotasi Dua Jarum Berbeda Kecepatan)",
+      "soal": "Perhatikan pergerakan jarum panjang hitam dan jarum pendek biru pada gambar 1 -> 2 -> 3 berikut. Posisi kedua jarum yang paling tepat pada gambar ke-4 adalah...",
+      "opsi": {
+        "A": "Jarum panjang hitam menunjuk serong kanan-bawah (135°) dan jarum pendek biru menunjuk ke kanan (90°).",
+        "B": "Jarum panjang hitam menunjuk serong kanan-bawah (135°) dan jarum pendek biru menunjuk ke kiri (270°).",
+        "C": "Jarum panjang hitam menunjuk ke bawah (180°) dan jarum pendek biru menunjuk ke kiri (270°).",
+        "D": "Jarum panjang hitam menunjuk ke kiri (270°) dan jarum pendek biru menunjuk serong kanan-bawah (135°).",
+        "E": "Jarum panjang hitam menunjuk serong kanan-bawah (135°) dan jarum pendek biru menunjuk ke atas (0°)."
+      },
+      "kunci": "B",
+      "inti_soal": "Melacak dua kecepatan rotasi berbeda secara bersamaan (+45° CW untuk jarum panjang hitam dan +90° CW untuk jarum pendek biru).",
+      "trik_cepat": "Pisah 2 jarum! Jarum panjang hitam (+45° CW): 0° -> 45° -> 90° -> 135° (serong kanan-bawah). Jarum pendek biru (+90° CW): 0° -> 90° -> 180° -> 270° (kiri)! Gabung -> Opsi B!",
+      "pembahasan": "1. Inti Soal:\nSoal serial dua jarum ini menguji pelacakan independen dua kecepatan sudut searah jarum jam.\n\n2. Alur Nalar Langkah demi Langkah:\n• Jarum panjang hitam (+45° CW): 1=Atas (0°), 2=Kanan-Atas (45°), 3=Kanan (90°) ⇒ 4=Serong Kanan-Bawah (135°).\n• Jarum pendek biru (+90° CW): 1=Atas (0°), 2=Kanan (90°), 3=Bawah (180°) ⇒ 4=Kiri (270°).\n• Gambar yang tepat sesuai keduanya adalah Opsi B.\n\n3. Jebakan Umum:\nPengecoh Opsi D menukar posisi jarum panjang dan jarum pendek; pastikan warna dan panjang jarumnya tidak tertukar!\n\n4. Kunci Pola (<30 Detik):\nPanjang hitam = 135° (coret C, D); Pendek biru = 270° kiri (coret A, E) -> Opsi B!",
+      "svg": "<div class=\"flex flex-wrap items-center gap-2 justify-center py-2\"><svg viewBox=\"0 0 110 110\" class=\"w-24 h-24 border border-slate-300 rounded-xl bg-white p-1\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"55\" cy=\"55\" r=\"38\" fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"2\"/><g transform=\"rotate(0 55 55)\"><line x1=\"55\" y1=\"55\" x2=\"55\" y2=\"21\" stroke=\"#0f172a\" stroke-width=\"4\" stroke-linecap=\"round\"/></g><g transform=\"rotate(0 55 55)\"><line x1=\"55\" y1=\"55\" x2=\"55\" y2=\"33\" stroke=\"#2563eb\" stroke-width=\"5\" stroke-linecap=\"round\"/></g><circle cx=\"55\" cy=\"55\" r=\"4\" fill=\"#0f172a\"/><text x=\"7\" y=\"16\" font-size=\"11\" fill=\"#64748b\" font-weight=\"bold\">1</text></svg><span class=\"text-slate-400 font-bold\">→</span><svg viewBox=\"0 0 110 110\" class=\"w-24 h-24 border border-slate-300 rounded-xl bg-white p-1\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"55\" cy=\"55\" r=\"38\" fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"2\"/><g transform=\"rotate(45 55 55)\"><line x1=\"55\" y1=\"55\" x2=\"55\" y2=\"21\" stroke=\"#0f172a\" stroke-width=\"4\" stroke-linecap=\"round\"/></g><g transform=\"rotate(90 55 55)\"><line x1=\"55\" y1=\"55\" x2=\"55\" y2=\"33\" stroke=\"#2563eb\" stroke-width=\"5\" stroke-linecap=\"round\"/></g><circle cx=\"55\" cy=\"55\" r=\"4\" fill=\"#0f172a\"/><text x=\"7\" y=\"16\" font-size=\"11\" fill=\"#64748b\" font-weight=\"bold\">2</text></svg><span class=\"text-slate-400 font-bold\">→</span><svg viewBox=\"0 0 110 110\" class=\"w-24 h-24 border border-slate-300 rounded-xl bg-white p-1\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"55\" cy=\"55\" r=\"38\" fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"2\"/><g transform=\"rotate(90 55 55)\"><line x1=\"55\" y1=\"55\" x2=\"55\" y2=\"21\" stroke=\"#0f172a\" stroke-width=\"4\" stroke-linecap=\"round\"/></g><g transform=\"rotate(180 55 55)\"><line x1=\"55\" y1=\"55\" x2=\"55\" y2=\"33\" stroke=\"#2563eb\" stroke-width=\"5\" stroke-linecap=\"round\"/></g><circle cx=\"55\" cy=\"55\" r=\"4\" fill=\"#0f172a\"/><text x=\"7\" y=\"16\" font-size=\"11\" fill=\"#64748b\" font-weight=\"bold\">3</text></svg><span class=\"text-slate-400 font-bold\">→</span><svg viewBox=\"0 0 110 110\" class=\"w-24 h-24 border border-slate-300 rounded-xl bg-white p-1\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"20\" width=\"70\" height=\"70\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"2\" stroke-dasharray=\"4\"/><text x=\"55\" y=\"63\" text-anchor=\"middle\" font-size=\"24\" fill=\"#2563eb\" font-weight=\"bold\">?</text></svg></div>",
+      "opsi_svg": {
+        "A": "<svg viewBox=\"0 0 110 110\" class=\"w-full h-auto rounded-lg border border-slate-200 bg-white\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"55\" cy=\"55\" r=\"38\" fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"2\"/><g transform=\"rotate(135 55 55)\"><line x1=\"55\" y1=\"55\" x2=\"55\" y2=\"21\" stroke=\"#0f172a\" stroke-width=\"4\" stroke-linecap=\"round\"/></g><g transform=\"rotate(90 55 55)\"><line x1=\"55\" y1=\"55\" x2=\"55\" y2=\"33\" stroke=\"#2563eb\" stroke-width=\"5\" stroke-linecap=\"round\"/></g><circle cx=\"55\" cy=\"55\" r=\"4\" fill=\"#0f172a\"/></svg>",
+        "B": "<svg viewBox=\"0 0 110 110\" class=\"w-full h-auto rounded-lg border border-slate-200 bg-white\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"55\" cy=\"55\" r=\"38\" fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"2\"/><g transform=\"rotate(135 55 55)\"><line x1=\"55\" y1=\"55\" x2=\"55\" y2=\"21\" stroke=\"#0f172a\" stroke-width=\"4\" stroke-linecap=\"round\"/></g><g transform=\"rotate(270 55 55)\"><line x1=\"55\" y1=\"55\" x2=\"55\" y2=\"33\" stroke=\"#2563eb\" stroke-width=\"5\" stroke-linecap=\"round\"/></g><circle cx=\"55\" cy=\"55\" r=\"4\" fill=\"#0f172a\"/></svg>",
+        "C": "<svg viewBox=\"0 0 110 110\" class=\"w-full h-auto rounded-lg border border-slate-200 bg-white\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"55\" cy=\"55\" r=\"38\" fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"2\"/><g transform=\"rotate(180 55 55)\"><line x1=\"55\" y1=\"55\" x2=\"55\" y2=\"21\" stroke=\"#0f172a\" stroke-width=\"4\" stroke-linecap=\"round\"/></g><g transform=\"rotate(270 55 55)\"><line x1=\"55\" y1=\"55\" x2=\"55\" y2=\"33\" stroke=\"#2563eb\" stroke-width=\"5\" stroke-linecap=\"round\"/></g><circle cx=\"55\" cy=\"55\" r=\"4\" fill=\"#0f172a\"/></svg>",
+        "D": "<svg viewBox=\"0 0 110 110\" class=\"w-full h-auto rounded-lg border border-slate-200 bg-white\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"55\" cy=\"55\" r=\"38\" fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"2\"/><g transform=\"rotate(270 55 55)\"><line x1=\"55\" y1=\"55\" x2=\"55\" y2=\"21\" stroke=\"#0f172a\" stroke-width=\"4\" stroke-linecap=\"round\"/></g><g transform=\"rotate(135 55 55)\"><line x1=\"55\" y1=\"55\" x2=\"55\" y2=\"33\" stroke=\"#2563eb\" stroke-width=\"5\" stroke-linecap=\"round\"/></g><circle cx=\"55\" cy=\"55\" r=\"4\" fill=\"#0f172a\"/></svg>",
+        "E": "<svg viewBox=\"0 0 110 110\" class=\"w-full h-auto rounded-lg border border-slate-200 bg-white\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"55\" cy=\"55\" r=\"38\" fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"2\"/><g transform=\"rotate(135 55 55)\"><line x1=\"55\" y1=\"55\" x2=\"55\" y2=\"21\" stroke=\"#0f172a\" stroke-width=\"4\" stroke-linecap=\"round\"/></g><g transform=\"rotate(0 55 55)\"><line x1=\"55\" y1=\"55\" x2=\"55\" y2=\"33\" stroke=\"#2563eb\" stroke-width=\"5\" stroke-linecap=\"round\"/></g><circle cx=\"55\" cy=\"55\" r=\"4\" fill=\"#0f172a\"/></svg>"
+      }
+    },
+    {
+      "no": 27,
+      "subtes": "TIU",
+      "topik": "Kemampuan Figural - Serial Gambar Kisi 2×2 (Pergeseran Dua Elemen)",
+      "soal": "Amati pergeseran segitiga hitam dan lingkaran hijau pada kisi 2×2 dari gambar 1 -> 2 -> 3 berikut. Posisi keduanya pada gambar ke-4 adalah...",
+      "opsi": {
+        "A": "Segitiga hitam di kiri atas dan lingkaran hijau di kiri bawah.",
+        "B": "Segitiga hitam di kiri bawah dan lingkaran hijau di kanan atas.",
+        "C": "Segitiga hitam di kanan bawah dan lingkaran hijau di kiri atas.",
+        "D": "Segitiga hitam di kiri bawah dan lingkaran hijau di kanan bawah.",
+        "E": "Segitiga hitam di kiri bawah dan lingkaran hijau di kiri atas."
+      },
+      "kunci": "E",
+      "inti_soal": "Melacak pergeseran sinkron dua bentuk searah jarum jam pada kisi 2×2.",
+      "trik_cepat": "Keduanya geser 1 kotak CW! Segitiga hitam: TL -> TR -> BR -> KIRI-BAWAH. Lingkaran hijau: TR -> BR -> BL -> KIRI-ATAS! Gabung -> Opsi E!",
+      "pembahasan": "1. Inti Soal:\nSoal serial kisi 2×2 ini menguji ketelitian pelacakan pergeseran sudut searah jarum jam.\n\n2. Alur Nalar Langkah demi Langkah:\n• Segitiga hitam: Kiri-Atas (1) → Kanan-Atas (2) → Kanan-Bawah (3) → KIRI-BAWAH (4).\n• Lingkaran hijau (selalu 1 langkah di depan segitiga searah jarum jam): Kanan-Atas (1) → Kanan-Bawah (2) → Kiri-Bawah (3) → KIRI-ATAS (4).\n• Gabungan keduanya adalah Opsi E.\n\n3. Jebakan Umum:\nPengecoh Opsi A menukar posisi segitiga dan lingkaran, sedangkan Opsi B dan D memindahkan lingkaran ke kotak yang keliru.\n\n4. Kunci Pola (<30 Detik):\nSegitiga di kiri-bawah (coret A, C) + Lingkaran di kiri-atas (coret B, D) -> Opsi E!",
+      "svg": "<div class=\"flex flex-wrap items-center gap-2 justify-center py-2\"><svg viewBox=\"0 0 110 110\" class=\"w-24 h-24 border border-slate-300 rounded-xl bg-white p-1\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"19\" y=\"19\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2.5\"/><line x1=\"55\" y1=\"19\" x2=\"55\" y2=\"91\" stroke=\"#cbd5e1\" stroke-width=\"2\"/><line x1=\"19\" y1=\"55\" x2=\"91\" y2=\"55\" stroke=\"#cbd5e1\" stroke-width=\"2\"/><polygon points=\"37,26 48,47 26,47\" fill=\"#0f172a\"/><circle cx=\"73\" cy=\"37\" r=\"10\" fill=\"#059669\"/><text x=\"7\" y=\"16\" font-size=\"11\" fill=\"#64748b\" font-weight=\"bold\">1</text></svg><span class=\"text-slate-400 font-bold\">→</span><svg viewBox=\"0 0 110 110\" class=\"w-24 h-24 border border-slate-300 rounded-xl bg-white p-1\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"19\" y=\"19\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2.5\"/><line x1=\"55\" y1=\"19\" x2=\"55\" y2=\"91\" stroke=\"#cbd5e1\" stroke-width=\"2\"/><line x1=\"19\" y1=\"55\" x2=\"91\" y2=\"55\" stroke=\"#cbd5e1\" stroke-width=\"2\"/><polygon points=\"73,26 84,47 62,47\" fill=\"#0f172a\"/><circle cx=\"73\" cy=\"73\" r=\"10\" fill=\"#059669\"/><text x=\"7\" y=\"16\" font-size=\"11\" fill=\"#64748b\" font-weight=\"bold\">2</text></svg><span class=\"text-slate-400 font-bold\">→</span><svg viewBox=\"0 0 110 110\" class=\"w-24 h-24 border border-slate-300 rounded-xl bg-white p-1\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"19\" y=\"19\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2.5\"/><line x1=\"55\" y1=\"19\" x2=\"55\" y2=\"91\" stroke=\"#cbd5e1\" stroke-width=\"2\"/><line x1=\"19\" y1=\"55\" x2=\"91\" y2=\"55\" stroke=\"#cbd5e1\" stroke-width=\"2\"/><polygon points=\"73,62 84,83 62,83\" fill=\"#0f172a\"/><circle cx=\"37\" cy=\"73\" r=\"10\" fill=\"#059669\"/><text x=\"7\" y=\"16\" font-size=\"11\" fill=\"#64748b\" font-weight=\"bold\">3</text></svg><span class=\"text-slate-400 font-bold\">→</span><svg viewBox=\"0 0 110 110\" class=\"w-24 h-24 border border-slate-300 rounded-xl bg-white p-1\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"20\" width=\"70\" height=\"70\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"2\" stroke-dasharray=\"4\"/><text x=\"55\" y=\"63\" text-anchor=\"middle\" font-size=\"24\" fill=\"#2563eb\" font-weight=\"bold\">?</text></svg></div>",
+      "opsi_svg": {
+        "A": "<svg viewBox=\"0 0 110 110\" class=\"w-full h-auto rounded-lg border border-slate-200 bg-white\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"19\" y=\"19\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2.5\"/><line x1=\"55\" y1=\"19\" x2=\"55\" y2=\"91\" stroke=\"#cbd5e1\" stroke-width=\"2\"/><line x1=\"19\" y1=\"55\" x2=\"91\" y2=\"55\" stroke=\"#cbd5e1\" stroke-width=\"2\"/><polygon points=\"37,26 48,47 26,47\" fill=\"#0f172a\"/><circle cx=\"37\" cy=\"73\" r=\"10\" fill=\"#059669\"/></svg>",
+        "B": "<svg viewBox=\"0 0 110 110\" class=\"w-full h-auto rounded-lg border border-slate-200 bg-white\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"19\" y=\"19\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2.5\"/><line x1=\"55\" y1=\"19\" x2=\"55\" y2=\"91\" stroke=\"#cbd5e1\" stroke-width=\"2\"/><line x1=\"19\" y1=\"55\" x2=\"91\" y2=\"55\" stroke=\"#cbd5e1\" stroke-width=\"2\"/><polygon points=\"37,62 48,83 26,83\" fill=\"#0f172a\"/><circle cx=\"73\" cy=\"37\" r=\"10\" fill=\"#059669\"/></svg>",
+        "C": "<svg viewBox=\"0 0 110 110\" class=\"w-full h-auto rounded-lg border border-slate-200 bg-white\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"19\" y=\"19\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2.5\"/><line x1=\"55\" y1=\"19\" x2=\"55\" y2=\"91\" stroke=\"#cbd5e1\" stroke-width=\"2\"/><line x1=\"19\" y1=\"55\" x2=\"91\" y2=\"55\" stroke=\"#cbd5e1\" stroke-width=\"2\"/><polygon points=\"73,62 84,83 62,83\" fill=\"#0f172a\"/><circle cx=\"37\" cy=\"37\" r=\"10\" fill=\"#059669\"/></svg>",
+        "D": "<svg viewBox=\"0 0 110 110\" class=\"w-full h-auto rounded-lg border border-slate-200 bg-white\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"19\" y=\"19\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2.5\"/><line x1=\"55\" y1=\"19\" x2=\"55\" y2=\"91\" stroke=\"#cbd5e1\" stroke-width=\"2\"/><line x1=\"19\" y1=\"55\" x2=\"91\" y2=\"55\" stroke=\"#cbd5e1\" stroke-width=\"2\"/><polygon points=\"37,62 48,83 26,83\" fill=\"#0f172a\"/><circle cx=\"73\" cy=\"73\" r=\"10\" fill=\"#059669\"/></svg>",
+        "E": "<svg viewBox=\"0 0 110 110\" class=\"w-full h-auto rounded-lg border border-slate-200 bg-white\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"19\" y=\"19\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2.5\"/><line x1=\"55\" y1=\"19\" x2=\"55\" y2=\"91\" stroke=\"#cbd5e1\" stroke-width=\"2\"/><line x1=\"19\" y1=\"55\" x2=\"91\" y2=\"55\" stroke=\"#cbd5e1\" stroke-width=\"2\"/><polygon points=\"37,62 48,83 26,83\" fill=\"#0f172a\"/><circle cx=\"37\" cy=\"37\" r=\"10\" fill=\"#059669\"/></svg>"
+      }
+    },
+    {
+      "no": 28,
+      "subtes": "TIU",
+      "topik": "Kemampuan Figural - Serial Gambar (Lapisan Persegi Konsentris & Warna Bergantian)",
+      "soal": "Perhatikan pertambahan jumlah lapisan persegi konsentris dan perubahan warna pada gambar 1 -> 2 -> 3 berikut. Gambar ke-4 yang tepat adalah...",
+      "opsi": {
+        "A": "Inti persegi hijau dikelilingi 3 bingkai persegi hijau (total 4 lapis).",
+        "B": "Inti persegi hitam dikelilingi 3 bingkai persegi hitam (total 4 lapis).",
+        "C": "Inti persegi hijau dikelilingi 2 bingkai persegi hijau (total 3 lapis).",
+        "D": "Inti persegi hijau dikelilingi 4 bingkai persegi hijau (total 5 lapis).",
+        "E": "Inti lingkaran hijau dikelilingi 3 cincin lingkaran hijau (total 4 lapis)."
+      },
+      "kunci": "A",
+      "inti_soal": "Mengidentifikasi penambahan lapisan konsentris (+1 lapis) disertai warna bergantian Hitam–Hijau.",
+      "trik_cepat": "Lapisan persegi: 1 -> 2 -> 3 -> 4 lapis (inti + 3 bingkai)! Warna: Hitam -> Hijau -> Hitam -> HIJAU! Bentuk tetap PERSEGI -> Opsi A!",
+      "pembahasan": "1. Inti Soal:\nSoal serial konsentris ini menguji ketelitian menghitung jumlah bingkai luar sekaligus menjaga bentuk dan pola warna.\n\n2. Alur Nalar Langkah demi Langkah:\n• Jumlah lapisan: Gambar 1 = 1 lapis, Gambar 2 = 2 lapis, Gambar 3 = 3 lapis ⇒ Gambar 4 = 4 lapis (1 inti padat + 3 bingkai garis).\n• Pola warna: Hitam → Hijau → Hitam → Hijau.\n• Bentuk tetap persegi konsentris ⇒ Opsi A.\n\n3. Jebakan Umum:\nPengecoh Opsi E memiliki 4 lapis hijau yang benar namun bentuknya berubah jadi lingkaran, dan Opsi B salah warna hitam.\n\n4. Kunci Pola (<30 Detik):\nHijau (coret B) + Persegi (coret E) + 4 lapis (coret C, D) -> Opsi A!",
+      "svg": "<div class=\"flex flex-wrap items-center gap-2 justify-center py-2\"><svg viewBox=\"0 0 110 110\" class=\"w-24 h-24 border border-slate-300 rounded-xl bg-white p-1\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"42\" y=\"42\" width=\"26\" height=\"26\" fill=\"#0f172a\"/><text x=\"7\" y=\"16\" font-size=\"11\" fill=\"#64748b\" font-weight=\"bold\">1</text></svg><span class=\"text-slate-400 font-bold\">→</span><svg viewBox=\"0 0 110 110\" class=\"w-24 h-24 border border-slate-300 rounded-xl bg-white p-1\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"30\" y=\"30\" width=\"50\" height=\"50\" fill=\"none\" stroke=\"#059669\" stroke-width=\"3\"/><rect x=\"44\" y=\"44\" width=\"22\" height=\"22\" fill=\"#059669\"/><text x=\"7\" y=\"16\" font-size=\"11\" fill=\"#64748b\" font-weight=\"bold\">2</text></svg><span class=\"text-slate-400 font-bold\">→</span><svg viewBox=\"0 0 110 110\" class=\"w-24 h-24 border border-slate-300 rounded-xl bg-white p-1\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"20\" width=\"70\" height=\"70\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"3\"/><rect x=\"32\" y=\"32\" width=\"46\" height=\"46\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"3\"/><rect x=\"45\" y=\"45\" width=\"20\" height=\"20\" fill=\"#0f172a\"/><text x=\"7\" y=\"16\" font-size=\"11\" fill=\"#64748b\" font-weight=\"bold\">3</text></svg><span class=\"text-slate-400 font-bold\">→</span><svg viewBox=\"0 0 110 110\" class=\"w-24 h-24 border border-slate-300 rounded-xl bg-white p-1\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"20\" width=\"70\" height=\"70\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"2\" stroke-dasharray=\"4\"/><text x=\"55\" y=\"63\" text-anchor=\"middle\" font-size=\"24\" fill=\"#2563eb\" font-weight=\"bold\">?</text></svg></div>",
+      "opsi_svg": {
+        "A": "<svg viewBox=\"0 0 110 110\" class=\"w-full h-auto rounded-lg border border-slate-200 bg-white\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"13\" y=\"13\" width=\"84\" height=\"84\" fill=\"none\" stroke=\"#059669\" stroke-width=\"3\"/><rect x=\"24\" y=\"24\" width=\"62\" height=\"62\" fill=\"none\" stroke=\"#059669\" stroke-width=\"3\"/><rect x=\"35\" y=\"35\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"#059669\" stroke-width=\"3\"/><rect x=\"46\" y=\"46\" width=\"18\" height=\"18\" fill=\"#059669\"/></svg>",
+        "B": "<svg viewBox=\"0 0 110 110\" class=\"w-full h-auto rounded-lg border border-slate-200 bg-white\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"13\" y=\"13\" width=\"84\" height=\"84\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"3\"/><rect x=\"24\" y=\"24\" width=\"62\" height=\"62\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"3\"/><rect x=\"35\" y=\"35\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"3\"/><rect x=\"46\" y=\"46\" width=\"18\" height=\"18\" fill=\"#0f172a\"/></svg>",
+        "C": "<svg viewBox=\"0 0 110 110\" class=\"w-full h-auto rounded-lg border border-slate-200 bg-white\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"20\" width=\"70\" height=\"70\" fill=\"none\" stroke=\"#059669\" stroke-width=\"3\"/><rect x=\"32\" y=\"32\" width=\"46\" height=\"46\" fill=\"none\" stroke=\"#059669\" stroke-width=\"3\"/><rect x=\"45\" y=\"45\" width=\"20\" height=\"20\" fill=\"#059669\"/></svg>",
+        "D": "<svg viewBox=\"0 0 110 110\" class=\"w-full h-auto rounded-lg border border-slate-200 bg-white\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"10\" y=\"10\" width=\"90\" height=\"90\" fill=\"none\" stroke=\"#059669\" stroke-width=\"2.5\"/><rect x=\"19\" y=\"19\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"#059669\" stroke-width=\"2.5\"/><rect x=\"28\" y=\"28\" width=\"54\" height=\"54\" fill=\"none\" stroke=\"#059669\" stroke-width=\"2.5\"/><rect x=\"37\" y=\"37\" width=\"36\" height=\"36\" fill=\"none\" stroke=\"#059669\" stroke-width=\"2.5\"/><rect x=\"47\" y=\"47\" width=\"16\" height=\"16\" fill=\"#059669\"/></svg>",
+        "E": "<svg viewBox=\"0 0 110 110\" class=\"w-full h-auto rounded-lg border border-slate-200 bg-white\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"55\" cy=\"55\" r=\"41\" fill=\"none\" stroke=\"#059669\" stroke-width=\"3\"/><circle cx=\"55\" cy=\"55\" r=\"30\" fill=\"none\" stroke=\"#059669\" stroke-width=\"3\"/><circle cx=\"55\" cy=\"55\" r=\"19\" fill=\"none\" stroke=\"#059669\" stroke-width=\"3\"/><circle cx=\"55\" cy=\"55\" r=\"9\" fill=\"#059669\"/></svg>"
+      }
+    },
+    {
+      "no": 29,
+      "subtes": "TIU",
+      "topik": "Kemampuan Figural - Analogi Gambar (Pengurangan Sisi & Inversi Isi)",
+      "soal": "Amati perubahan dari gambar pertama ke gambar kedua pada pasangan sebelah kiri. Terapkan pola yang sama pada persegi biru penuh di sebelah kanan untuk mengisi '?'!",
+      "opsi": {
+        "A": "Segitiga (3 sisi) berwarna biru penuh tanpa bingkai putih.",
+        "B": "Segilima (5 sisi) putih bergaris tepi biru.",
+        "C": "Segitiga (3 sisi) putih bergaris tepi biru.",
+        "D": "Segitiga (3 sisi) putih bergaris tepi hitam.",
+        "E": "Lingkaran putih bergaris tepi biru."
+      },
+      "kunci": "C",
+      "inti_soal": "Menerapkan analogi pengurangan 1 sisi poligon (−1) disertai perubahan bangun penuh menjadi bangun kosong bergaris tepi sewarna.",
+      "trik_cepat": "Pasangan kiri: 6 sisi hitam penuh -> 5 sisi (−1) putih bergaris tepi hitam! Terapkan ke 4 sisi biru penuh -> 3 sisi (SEGITIGA) putih bergaris tepi BIRU -> Opsi C!",
+      "pembahasan": "1. Inti Soal:\nSoal analogi ini menggabungkan pengurangan jumlah sisi (−1) dan perubahan isian penuh menjadi garis tepi dengan warna yang dipertahankan.\n\n2. Alur Nalar Langkah demi Langkah:\n• Pasangan kiri: Segienam (6 sisi) hitam pekat → Segilima (5 sisi) putih bergaris tepi hitam. Aturan: jumlah sisi berkurang 1, warna isi pekat berubah menjadi kosong bergaris tepi dengan warna sama.\n• Pasangan kanan: Persegi (4 sisi) biru pekat → 4 − 1 = 3 sisi (Segitiga) putih bergaris tepi biru.\n• Hasil akurat 100% adalah Opsi C.\n\n3. Jebakan Umum:\nPengecoh Opsi D mengganti warna tepi menjadi hitam seperti pasangan kiri, sedangkan Opsi B salah menambah sisi (+1 menjadi 5 sisi).\n\n4. Kunci Pola (<30 Detik):\n3 sisi (coret B, E) + Kosong bergaris tepi (coret A) + Warna biru tetap (coret D) -> Opsi C!",
+      "svg": "<div class=\"flex flex-wrap items-center gap-2 justify-center py-2\"><svg viewBox=\"0 0 110 110\" class=\"w-24 h-24 border border-slate-300 rounded-xl bg-white p-1\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"55.0,19.0 86.2,37.0 86.2,73.0 55.0,91.0 23.8,73.0 23.8,37.0\" fill=\"#0f172a\"/></svg><span class=\"text-slate-700 font-extrabold\">:</span><svg viewBox=\"0 0 110 110\" class=\"w-24 h-24 border border-slate-300 rounded-xl bg-white p-1\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"55.0,21.0 89.2,45.9 76.2,86.1 33.8,86.1 20.8,45.9\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"3.5\"/></svg><span class=\"text-blue-600 font-extrabold px-1\">::</span><svg viewBox=\"0 0 110 110\" class=\"w-24 h-24 border border-slate-300 rounded-xl bg-white p-1\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"23\" y=\"23\" width=\"64\" height=\"64\" fill=\"#2563eb\"/></svg><span class=\"text-slate-700 font-extrabold\">:</span><svg viewBox=\"0 0 110 110\" class=\"w-24 h-24 border border-slate-300 rounded-xl bg-white p-1\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"20\" width=\"70\" height=\"70\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"2\" stroke-dasharray=\"4\"/><text x=\"55\" y=\"63\" text-anchor=\"middle\" font-size=\"24\" fill=\"#2563eb\" font-weight=\"bold\">?</text></svg></div>",
+      "opsi_svg": {
+        "A": "<svg viewBox=\"0 0 110 110\" class=\"w-full h-auto rounded-lg border border-slate-200 bg-white\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"55.0,25.0 87.0,80.5 23.0,80.5\" fill=\"#2563eb\"/></svg>",
+        "B": "<svg viewBox=\"0 0 110 110\" class=\"w-full h-auto rounded-lg border border-slate-200 bg-white\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"55.0,21.0 89.2,45.9 76.2,86.1 33.8,86.1 20.8,45.9\" fill=\"#ffffff\" stroke=\"#2563eb\" stroke-width=\"3.5\"/></svg>",
+        "C": "<svg viewBox=\"0 0 110 110\" class=\"w-full h-auto rounded-lg border border-slate-200 bg-white\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"55.0,25.0 87.0,80.5 23.0,80.5\" fill=\"#ffffff\" stroke=\"#2563eb\" stroke-width=\"3.5\"/></svg>",
+        "D": "<svg viewBox=\"0 0 110 110\" class=\"w-full h-auto rounded-lg border border-slate-200 bg-white\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"55.0,25.0 87.0,80.5 23.0,80.5\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"3.5\"/></svg>",
+        "E": "<svg viewBox=\"0 0 110 110\" class=\"w-full h-auto rounded-lg border border-slate-200 bg-white\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"55\" cy=\"55\" r=\"33\" fill=\"#ffffff\" stroke=\"#2563eb\" stroke-width=\"3.5\"/></svg>"
+      }
+    },
+    {
+      "no": 30,
+      "subtes": "TIU",
+      "topik": "Kemampuan Figural - Analogi Gambar (Penambahan Garis Silang & Titik Pusat)",
+      "soal": "Perhatikan hubungan transformasi pada pasangan sebelah kiri. Jika aturan yang sama diterapkan pada belah ketupat kosong di sebelah kanan, hasilnya adalah...",
+      "opsi": {
+        "A": "Belah ketupat dibelah satu garis vertikal biru saja dengan titik merah di tengah.",
+        "B": "Belah ketupat dibelah garis silang (+) biru tanpa titik merah di tengah.",
+        "C": "Belah ketupat berisi titik merah di tengah tanpa garis pembelah biru.",
+        "D": "Lingkaran dibelah garis silang (+) biru dengan titik merah di tengah.",
+        "E": "Belah ketupat dibelah garis silang (+) biru (vertikal dan horizontal) dengan titik merah di pusatnya."
+      },
+      "kunci": "E",
+      "inti_soal": "Menerapkan penambahan garis pembelah vertikal-horizontal biru beserta titik merah pusat sambil mempertahankan bangun luar.",
+      "trik_cepat": "Pasangan kiri: bangun luar tetap + tambah garis vertikal & horizontal biru (+) + tambah titik merah di tengah! Terapkan ke belah ketupat -> Belah ketupat + silang biru (+) + titik merah pusat -> Opsi E!",
+      "pembahasan": "1. Inti Soal:\nSoal analogi penambahan elemen ini menguji kelengkapan ketiga komponen hasil tanpa kehilangan bangun luar asalnya.\n\n2. Alur Nalar Langkah demi Langkah:\n• Pasangan kiri: Persegi kosong → Persegi tetap + garis vertikal biru + garis horizontal biru + titik merah di pusat.\n• Pasangan kanan: Belah ketupat kosong → Belah ketupat tetap + garis vertikal biru + garis horizontal biru + titik merah di pusat.\n• Gambar yang memenuhi semua komponen adalah Opsi E.\n\n3. Jebakan Umum:\nPengecoh Opsi A hanya memberi garis vertikal dan Opsi B menghilangkan titik merah pusat.\n\n4. Kunci Pola (<30 Detik):\nBelah ketupat (coret D) + Silang vertikal & horizontal (coret A, C) + Titik merah (coret B) -> Opsi E!",
+      "svg": "<div class=\"flex flex-wrap items-center gap-2 justify-center py-2\"><svg viewBox=\"0 0 110 110\" class=\"w-24 h-24 border border-slate-300 rounded-xl bg-white p-1\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"22\" y=\"22\" width=\"66\" height=\"66\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"3\"/></svg><span class=\"text-slate-700 font-extrabold\">:</span><svg viewBox=\"0 0 110 110\" class=\"w-24 h-24 border border-slate-300 rounded-xl bg-white p-1\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"22\" y=\"22\" width=\"66\" height=\"66\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"3\"/><line x1=\"55\" y1=\"22\" x2=\"55\" y2=\"88\" stroke=\"#2563eb\" stroke-width=\"3\"/><line x1=\"22\" y1=\"55\" x2=\"88\" y2=\"55\" stroke=\"#2563eb\" stroke-width=\"3\"/><circle cx=\"55\" cy=\"55\" r=\"6\" fill=\"#dc2626\"/></svg><span class=\"text-blue-600 font-extrabold px-1\">::</span><svg viewBox=\"0 0 110 110\" class=\"w-24 h-24 border border-slate-300 rounded-xl bg-white p-1\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"55,16 94,55 55,94 16,55\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"3\"/></svg><span class=\"text-slate-700 font-extrabold\">:</span><svg viewBox=\"0 0 110 110\" class=\"w-24 h-24 border border-slate-300 rounded-xl bg-white p-1\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"20\" width=\"70\" height=\"70\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"2\" stroke-dasharray=\"4\"/><text x=\"55\" y=\"63\" text-anchor=\"middle\" font-size=\"24\" fill=\"#2563eb\" font-weight=\"bold\">?</text></svg></div>",
+      "opsi_svg": {
+        "A": "<svg viewBox=\"0 0 110 110\" class=\"w-full h-auto rounded-lg border border-slate-200 bg-white\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"55,16 94,55 55,94 16,55\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"3\"/><line x1=\"55\" y1=\"16\" x2=\"55\" y2=\"94\" stroke=\"#2563eb\" stroke-width=\"3\"/><circle cx=\"55\" cy=\"55\" r=\"6\" fill=\"#dc2626\"/></svg>",
+        "B": "<svg viewBox=\"0 0 110 110\" class=\"w-full h-auto rounded-lg border border-slate-200 bg-white\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"55,16 94,55 55,94 16,55\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"3\"/><line x1=\"55\" y1=\"16\" x2=\"55\" y2=\"94\" stroke=\"#2563eb\" stroke-width=\"3\"/><line x1=\"16\" y1=\"55\" x2=\"94\" y2=\"55\" stroke=\"#2563eb\" stroke-width=\"3\"/></svg>",
+        "C": "<svg viewBox=\"0 0 110 110\" class=\"w-full h-auto rounded-lg border border-slate-200 bg-white\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"55,16 94,55 55,94 16,55\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"3\"/><circle cx=\"55\" cy=\"55\" r=\"6\" fill=\"#dc2626\"/></svg>",
+        "D": "<svg viewBox=\"0 0 110 110\" class=\"w-full h-auto rounded-lg border border-slate-200 bg-white\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"55\" cy=\"55\" r=\"36\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"3\"/><line x1=\"55\" y1=\"19\" x2=\"55\" y2=\"91\" stroke=\"#2563eb\" stroke-width=\"3\"/><line x1=\"19\" y1=\"55\" x2=\"91\" y2=\"55\" stroke=\"#2563eb\" stroke-width=\"3\"/><circle cx=\"55\" cy=\"55\" r=\"6\" fill=\"#dc2626\"/></svg>",
+        "E": "<svg viewBox=\"0 0 110 110\" class=\"w-full h-auto rounded-lg border border-slate-200 bg-white\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"55,16 94,55 55,94 16,55\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"3\"/><line x1=\"55\" y1=\"16\" x2=\"55\" y2=\"94\" stroke=\"#2563eb\" stroke-width=\"3\"/><line x1=\"16\" y1=\"55\" x2=\"94\" y2=\"55\" stroke=\"#2563eb\" stroke-width=\"3\"/><circle cx=\"55\" cy=\"55\" r=\"6\" fill=\"#dc2626\"/></svg>"
+      }
+    },
+    {
+      "no": 31,
+      "subtes": "TIU",
+      "topik": "Kemampuan Figural - Analogi Gambar (Rotasi 180° & Inversi Warna)",
+      "soal": "Perhatikan transformasi pada pasangan sebelah kiri. Jika aturan perubahan yang sama diterapkan pada segitiga siku-siku hitam bertitik merah di sebelah kanan, gambar '?' yang tepat adalah...",
+      "opsi": {
+        "A": "Segitiga siku-siku hitam terbalik 180° (siku di kanan atas) dengan titik merah di kiri bawah.",
+        "B": "Segitiga siku-siku putih bergaris tepi hitam terbalik 180° (siku di kanan atas) dengan titik merah di kiri bawah.",
+        "C": "Segitiga siku-siku putih bergaris tepi hitam tetap di posisi asal (siku di kiri bawah) dengan titik merah di kanan atas.",
+        "D": "Segitiga siku-siku putih bergaris tepi hitam dengan siku di kanan bawah dan titik merah di kiri atas.",
+        "E": "Segitiga siku-siku putih bergaris tepi hitam terbalik 180° (siku di kanan atas) dengan titik merah di kanan bawah."
+      },
+      "kunci": "B",
+      "inti_soal": "Menerapkan rotasi 180° terhadap seluruh komposisi (bangun + titik) disertai inversi warna bangun hitam menjadi putih bergaris tepi.",
+      "trik_cepat": "Pasangan kiri: Putar 180° seluruh gambar (kiri-atas ↔ kanan-bawah) + Inversi bangun Hitam -> Putih bergaris tepi! Maka segitiga hitam siku kiri-bawah + titik kanan-atas -> segitiga PUTIH siku KANAN-ATAS + titik KIRI-BAWAH -> Opsi B!",
+      "pembahasan": "1. Inti Soal:\nSoal analogi rotasi 180° ini melatih pemetaan koordinat sudut berseberangan (kiri-bawah ↔ kanan-atas) secara presisi.\n\n2. Alur Nalar Langkah demi Langkah:\n• Analisis pasangan kiri: Panah hitam di kiri-atas + 2 titik biru di kanan-bawah diputar 180° sehingga panah menunjuk kanan-bawah, 2 titik pindah ke kiri-atas, dan warna kepala panah berubah Hitam → Putih bergaris tepi hitam.\n• Terapkan pada pasangan kanan (segitiga hitam siku di kiri-bawah + titik merah di kanan-atas):\n  1. Rotasi 180° ⇒ sudut siku berpindah dari kiri-bawah ke KANAN-ATAS; titik merah berpindah dari kanan-atas ke KIRI-BAWAH.\n  2. Inversi warna bangun ⇒ segitiga menjadi PUTIH bergaris tepi hitam.\n• Hasil yang 100% tepat adalah Opsi B.\n\n3. Jebakan Umum:\nPengecoh Opsi D hanyalah pencerminan horizontal (siku di kanan-bawah), bukan rotasi 180°, sedangkan Opsi E memindahkan titik merah ke sudut yang salah (kanan-bawah).\n\n4. Kunci Pola (<30 Detik):\nPutih (coret A) + Siku di kanan-atas (coret C, D) + Titik di kiri-bawah (coret E) -> Opsi B!",
+      "svg": "<div class=\"flex flex-wrap items-center gap-2 justify-center py-2\"><svg viewBox=\"0 0 110 110\" class=\"w-24 h-24 border border-slate-300 rounded-xl bg-white p-1\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"22,22 52,22 22,52\" fill=\"#0f172a\"/><line x1=\"34\" y1=\"34\" x2=\"72\" y2=\"72\" stroke=\"#0f172a\" stroke-width=\"6\"/><circle cx=\"84\" cy=\"64\" r=\"5\" fill=\"#2563eb\"/><circle cx=\"64\" cy=\"84\" r=\"5\" fill=\"#2563eb\"/></svg><span class=\"text-slate-700 font-extrabold\">:</span><svg viewBox=\"0 0 110 110\" class=\"w-24 h-24 border border-slate-300 rounded-xl bg-white p-1\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"73\" y1=\"73\" x2=\"38\" y2=\"38\" stroke=\"#0f172a\" stroke-width=\"6\"/><polygon points=\"88,88 58,88 88,58\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"3\"/><circle cx=\"26\" cy=\"46\" r=\"5\" fill=\"#2563eb\"/><circle cx=\"46\" cy=\"26\" r=\"5\" fill=\"#2563eb\"/></svg><span class=\"text-blue-600 font-extrabold px-1\">::</span><svg viewBox=\"0 0 110 110\" class=\"w-24 h-24 border border-slate-300 rounded-xl bg-white p-1\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"22,88 78,88 22,32\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"3\"/><circle cx=\"78\" cy=\"32\" r=\"7\" fill=\"#dc2626\"/></svg><span class=\"text-slate-700 font-extrabold\">:</span><svg viewBox=\"0 0 110 110\" class=\"w-24 h-24 border border-slate-300 rounded-xl bg-white p-1\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"20\" width=\"70\" height=\"70\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"2\" stroke-dasharray=\"4\"/><text x=\"55\" y=\"63\" text-anchor=\"middle\" font-size=\"24\" fill=\"#2563eb\" font-weight=\"bold\">?</text></svg></div>",
+      "opsi_svg": {
+        "A": "<svg viewBox=\"0 0 110 110\" class=\"w-full h-auto rounded-lg border border-slate-200 bg-white\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"88,22 32,22 88,78\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"3\"/><circle cx=\"32\" cy=\"78\" r=\"7\" fill=\"#dc2626\"/></svg>",
+        "B": "<svg viewBox=\"0 0 110 110\" class=\"w-full h-auto rounded-lg border border-slate-200 bg-white\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"88,22 32,22 88,78\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"3\"/><circle cx=\"32\" cy=\"78\" r=\"7\" fill=\"#dc2626\"/></svg>",
+        "C": "<svg viewBox=\"0 0 110 110\" class=\"w-full h-auto rounded-lg border border-slate-200 bg-white\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"22,88 78,88 22,32\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"3\"/><circle cx=\"78\" cy=\"32\" r=\"7\" fill=\"#dc2626\"/></svg>",
+        "D": "<svg viewBox=\"0 0 110 110\" class=\"w-full h-auto rounded-lg border border-slate-200 bg-white\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"88,88 32,88 88,32\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"3\"/><circle cx=\"32\" cy=\"32\" r=\"7\" fill=\"#dc2626\"/></svg>",
+        "E": "<svg viewBox=\"0 0 110 110\" class=\"w-full h-auto rounded-lg border border-slate-200 bg-white\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"88,22 32,22 88,78\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"3\"/><circle cx=\"72\" cy=\"88\" r=\"7\" fill=\"#dc2626\"/></svg>"
+      }
+    },
+    {
+      "no": 32,
+      "subtes": "TIU",
+      "topik": "Kemampuan Figural - Penalaran Matriks 3×3 (Komposisi Luar-Dalam) [BARU 2026]",
+      "soal": "Pada matriks 3×3 berikut, Kolom 3 merupakan gabungan bangun Kolom 1 (diletakkan di luar) dan bangun Kolom 2 (diletakkan di dalam dengan mempertahankan warnanya). Gambar manakah yang mengisi kotak '?'?",
+      "opsi": {
+        "A": "Segienam di luar dengan lingkaran kecil biru di dalamnya.",
+        "B": "Persegi di luar dengan lingkaran kecil hijau di dalamnya.",
+        "C": "Segienam di luar dengan segitiga kecil oranye di dalamnya.",
+        "D": "Segienam di luar dengan lingkaran kecil hijau di dalamnya.",
+        "E": "Lingkaran di luar dengan segienam kecil hijau di dalamnya."
+      },
+      "kunci": "D",
+      "inti_soal": "Menggabungkan bangun luar Kolom 1 dan bangun dalam berwarna dari Kolom 2 pada Penalaran Matriks 3×3.",
+      "trik_cepat": "Baris 3: Luar = Segienam (Kolom 1), Dalam = Lingkaran kecil HIJAU (Kolom 2) -> Segienam berisi lingkaran hijau -> Opsi D!",
+      "pembahasan": "1. Inti Soal:\nSoal matriks komposisi luar-dalam menguji ketelitian agar tidak menukar posisi luar-dalam maupun warna isi.\n\n2. Alur Nalar Langkah demi Langkah:\n• Verifikasi Baris 1 & 2:\n  - Baris 1: Persegi (luar) + Belah ketupat biru (dalam).\n  - Baris 2: Lingkaran (luar) + Segitiga oranye (dalam).\n• Terapkan pada Baris 3: Kolom 1 = Segienam (diletakkan di luar), Kolom 2 = Lingkaran kecil hijau (diletakkan di dalam).\n• Jadi jawaban yang tepat adalah Opsi D.\n\n3. Jebakan Umum:\nPengecoh Opsi E menukar luar-dalam menjadi lingkaran berisi segienam hijau, sedangkan Opsi A salah mengubah warna menjadi biru.\n\n4. Kunci Pola (<30 Detik):\nLuar Segienam (coret B, E) + Dalam Lingkaran Hijau (coret A, C) -> Opsi D!",
+      "svg": "<div class=\"grid grid-cols-3 gap-1.5 max-w-[260px] mx-auto py-2\"><svg viewBox=\"0 0 110 110\" class=\"w-20 h-20 border border-slate-300 rounded-xl bg-white p-1\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"19\" y=\"19\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"3\"/></svg><svg viewBox=\"0 0 110 110\" class=\"w-20 h-20 border border-slate-300 rounded-xl bg-white p-1\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"55,36 74,55 55,74 36,55\" fill=\"#2563eb\"/></svg><svg viewBox=\"0 0 110 110\" class=\"w-20 h-20 border border-slate-300 rounded-xl bg-white p-1\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"19\" y=\"19\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"3\"/><polygon points=\"55,36 74,55 55,74 36,55\" fill=\"#2563eb\"/></svg><svg viewBox=\"0 0 110 110\" class=\"w-20 h-20 border border-slate-300 rounded-xl bg-white p-1\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"55\" cy=\"55\" r=\"38\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"3\"/></svg><svg viewBox=\"0 0 110 110\" class=\"w-20 h-20 border border-slate-300 rounded-xl bg-white p-1\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"55,37 73,69 37,69\" fill=\"#f59e0b\"/></svg><svg viewBox=\"0 0 110 110\" class=\"w-20 h-20 border border-slate-300 rounded-xl bg-white p-1\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"55\" cy=\"55\" r=\"38\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"3\"/><polygon points=\"55,37 73,69 37,69\" fill=\"#f59e0b\"/></svg><svg viewBox=\"0 0 110 110\" class=\"w-20 h-20 border border-slate-300 rounded-xl bg-white p-1\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"55.0,16.0 88.8,35.5 88.8,74.5 55.0,94.0 21.2,74.5 21.2,35.5\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"3\"/></svg><svg viewBox=\"0 0 110 110\" class=\"w-20 h-20 border border-slate-300 rounded-xl bg-white p-1\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"55\" cy=\"55\" r=\"16\" fill=\"#059669\"/></svg><svg viewBox=\"0 0 110 110\" class=\"w-20 h-20 border border-slate-300 rounded-xl bg-white p-1\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"55\" y=\"64\" text-anchor=\"middle\" font-size=\"26\" fill=\"#475569\" font-weight=\"bold\">?</text></svg></div>",
+      "opsi_svg": {
+        "A": "<svg viewBox=\"0 0 110 110\" class=\"w-full h-auto rounded-lg border border-slate-200 bg-white\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"55.0,16.0 88.8,35.5 88.8,74.5 55.0,94.0 21.2,74.5 21.2,35.5\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"3\"/><circle cx=\"55\" cy=\"55\" r=\"16\" fill=\"#2563eb\"/></svg>",
+        "B": "<svg viewBox=\"0 0 110 110\" class=\"w-full h-auto rounded-lg border border-slate-200 bg-white\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"19\" y=\"19\" width=\"72\" height=\"72\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"3\"/><circle cx=\"55\" cy=\"55\" r=\"16\" fill=\"#059669\"/></svg>",
+        "C": "<svg viewBox=\"0 0 110 110\" class=\"w-full h-auto rounded-lg border border-slate-200 bg-white\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"55.0,16.0 88.8,35.5 88.8,74.5 55.0,94.0 21.2,74.5 21.2,35.5\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"3\"/><polygon points=\"55,37 73,69 37,69\" fill=\"#f59e0b\"/></svg>",
+        "D": "<svg viewBox=\"0 0 110 110\" class=\"w-full h-auto rounded-lg border border-slate-200 bg-white\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"55.0,16.0 88.8,35.5 88.8,74.5 55.0,94.0 21.2,74.5 21.2,35.5\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"3\"/><circle cx=\"55\" cy=\"55\" r=\"16\" fill=\"#059669\"/></svg>",
+        "E": "<svg viewBox=\"0 0 110 110\" class=\"w-full h-auto rounded-lg border border-slate-200 bg-white\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"55\" cy=\"55\" r=\"38\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"3\"/><polygon points=\"55.0,37.0 70.6,46.0 70.6,64.0 55.0,73.0 39.4,64.0 39.4,46.0\" fill=\"#059669\"/></svg>"
+      }
+    },
+    {
+      "no": 33,
+      "subtes": "TIU",
+      "topik": "Kemampuan Figural - Penalaran Matriks 3×3 (Operasi Garis XOR) [BARU 2026]",
+      "soal": "Pada matriks 3×3 berikut, Kolom 3 dibentuk dari Kolom 1 dan Kolom 2 dengan aturan XOR: garis yang muncul di KEDUA kolom akan hilang, sedangkan garis yang hanya muncul di salah satu kolom tetap bertahan. Gambar manakah yang mengisi kotak '?'?",
+      "opsi": {
+        "A": "Satu garis horizontal mendatar saja.",
+        "B": "Satu garis vertikal tegak saja.",
+        "C": "Bingkai persegi kosong tanpa garis di dalamnya.",
+        "D": "Bingkai persegi berisi satu garis horizontal mendatar.",
+        "E": "Garis horizontal dan garis vertikal bersilangan membentuk tanda tambah."
+      },
+      "kunci": "A",
+      "inti_soal": "Menerapkan logika garis XOR (beda simetris) pada Penalaran Matriks 3×3.",
+      "trik_cepat": "Baris 3: (Persegi + Horizontal + Vertikal) ⊕ (Persegi + Vertikal) -> Persegi & Vertikal kembar jadi HILANG -> tersisa GARIS HORIZONTAL saja -> Opsi A!",
+      "pembahasan": "1. Inti Soal:\nOperasi XOR pada matriks menuntut penghapusan seluruh unsur grafis yang muncul di kedua kolom input.\n\n2. Alur Nalar Langkah demi Langkah:\n• Verifikasi Baris 1: (Segienam + Vertikal) ⊕ (Segienam) = Vertikal.\n• Verifikasi Baris 2: (Lingkaran + Silang X) ⊕ (Silang X) = Lingkaran.\n• Terapkan pada Baris 3:\n  - Kolom 1 = Persegi + Garis Horizontal + Garis Vertikal.\n  - Kolom 2 = Persegi + Garis Vertikal.\n  - Unsur kembar (Persegi dan Garis Vertikal) saling menghapus.\n  - Tersisa satu Garis Horizontal mendatar saja (Opsi A).\n\n3. Jebakan Umum:\nPeserta yang lupa mencoret bingkai persegi sering terkecoh Opsi D, sedangkan yang keliru mencoret horizontal malah memilih Opsi B.\n\n4. Kunci Pola (<30 Detik):\nKEMBAR = CORET! Coret Persegi & Vertikal -> tinggal Garis Horizontal saja (Opsi A)!",
+      "svg": "<div class=\"grid grid-cols-3 gap-1.5 max-w-[260px] mx-auto py-2\"><svg viewBox=\"0 0 110 110\" class=\"w-20 h-20 border border-slate-300 rounded-xl bg-white p-1\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"55.0,19.0 86.2,37.0 86.2,73.0 55.0,91.0 23.8,73.0 23.8,37.0\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"4\"/><line x1=\"55\" y1=\"24\" x2=\"55\" y2=\"86\" stroke=\"#0f172a\" stroke-width=\"4\"/></svg><svg viewBox=\"0 0 110 110\" class=\"w-20 h-20 border border-slate-300 rounded-xl bg-white p-1\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"55.0,19.0 86.2,37.0 86.2,73.0 55.0,91.0 23.8,73.0 23.8,37.0\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"4\"/></svg><svg viewBox=\"0 0 110 110\" class=\"w-20 h-20 border border-slate-300 rounded-xl bg-white p-1\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"55\" y1=\"24\" x2=\"55\" y2=\"86\" stroke=\"#2563eb\" stroke-width=\"4\"/></svg><svg viewBox=\"0 0 110 110\" class=\"w-20 h-20 border border-slate-300 rounded-xl bg-white p-1\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"55\" cy=\"55\" r=\"34\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"4\"/><line x1=\"31\" y1=\"31\" x2=\"79\" y2=\"79\" stroke=\"#0f172a\" stroke-width=\"4\"/><line x1=\"79\" y1=\"31\" x2=\"31\" y2=\"79\" stroke=\"#0f172a\" stroke-width=\"4\"/></svg><svg viewBox=\"0 0 110 110\" class=\"w-20 h-20 border border-slate-300 rounded-xl bg-white p-1\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"31\" y1=\"31\" x2=\"79\" y2=\"79\" stroke=\"#0f172a\" stroke-width=\"4\"/><line x1=\"79\" y1=\"31\" x2=\"31\" y2=\"79\" stroke=\"#0f172a\" stroke-width=\"4\"/></svg><svg viewBox=\"0 0 110 110\" class=\"w-20 h-20 border border-slate-300 rounded-xl bg-white p-1\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"55\" cy=\"55\" r=\"34\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"4\"/></svg><svg viewBox=\"0 0 110 110\" class=\"w-20 h-20 border border-slate-300 rounded-xl bg-white p-1\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"24\" y=\"24\" width=\"62\" height=\"62\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"4\"/><line x1=\"24\" y1=\"55\" x2=\"86\" y2=\"55\" stroke=\"#0f172a\" stroke-width=\"4\"/><line x1=\"55\" y1=\"24\" x2=\"55\" y2=\"86\" stroke=\"#0f172a\" stroke-width=\"4\"/></svg><svg viewBox=\"0 0 110 110\" class=\"w-20 h-20 border border-slate-300 rounded-xl bg-white p-1\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"24\" y=\"24\" width=\"62\" height=\"62\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"4\"/><line x1=\"55\" y1=\"24\" x2=\"55\" y2=\"86\" stroke=\"#0f172a\" stroke-width=\"4\"/></svg><svg viewBox=\"0 0 110 110\" class=\"w-20 h-20 border border-slate-300 rounded-xl bg-white p-1\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"55\" y=\"64\" text-anchor=\"middle\" font-size=\"26\" fill=\"#475569\" font-weight=\"bold\">?</text></svg></div>",
+      "opsi_svg": {
+        "A": "<svg viewBox=\"0 0 110 110\" class=\"w-full h-auto rounded-lg border border-slate-200 bg-white\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"24\" y1=\"55\" x2=\"86\" y2=\"55\" stroke=\"#2563eb\" stroke-width=\"4\"/></svg>",
+        "B": "<svg viewBox=\"0 0 110 110\" class=\"w-full h-auto rounded-lg border border-slate-200 bg-white\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"55\" y1=\"24\" x2=\"55\" y2=\"86\" stroke=\"#2563eb\" stroke-width=\"4\"/></svg>",
+        "C": "<svg viewBox=\"0 0 110 110\" class=\"w-full h-auto rounded-lg border border-slate-200 bg-white\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"24\" y=\"24\" width=\"62\" height=\"62\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"4\"/></svg>",
+        "D": "<svg viewBox=\"0 0 110 110\" class=\"w-full h-auto rounded-lg border border-slate-200 bg-white\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"24\" y=\"24\" width=\"62\" height=\"62\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"4\"/><line x1=\"24\" y1=\"55\" x2=\"86\" y2=\"55\" stroke=\"#2563eb\" stroke-width=\"4\"/></svg>",
+        "E": "<svg viewBox=\"0 0 110 110\" class=\"w-full h-auto rounded-lg border border-slate-200 bg-white\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"24\" y1=\"55\" x2=\"86\" y2=\"55\" stroke=\"#2563eb\" stroke-width=\"4\"/><line x1=\"55\" y1=\"24\" x2=\"55\" y2=\"86\" stroke=\"#2563eb\" stroke-width=\"4\"/></svg>"
+      }
+    },
+    {
+      "no": 34,
+      "subtes": "TIU",
+      "topik": "Kemampuan Figural - Penalaran Matriks 3×3 (Distribusi 3 Atribut) [BARU 2026]",
+      "soal": "Perhatikan matriks gambar 3×3 berikut. Setiap baris dan setiap kolom memuat tepat tiga bentuk berbeda, tiga warna berbeda, dan tiga posisi titik putih berbeda (atas, tengah, bawah). Gambar manakah yang tepat mengisi kotak '?'?",
+      "opsi": {
+        "A": "Persegi biru dengan titik putih di bagian tengah.",
+        "B": "Persegi merah dengan titik putih di bagian atas.",
+        "C": "Persegi biru dengan titik putih di bagian atas.",
+        "D": "Lingkaran biru dengan titik putih di bagian atas.",
+        "E": "Persegi biru dengan titik putih di bagian bawah."
+      },
+      "kunci": "C",
+      "inti_soal": "Menyelesaikan matriks 3×3 Latin Square 3 atribut (bentuk, warna, dan posisi vertikal titik putih).",
+      "trik_cepat": "Cek Baris 3: Bentuk sudah ada Segitiga & Lingkaran -> kurang PERSEGI. Warna sudah ada Oranye & Merah -> kurang BIRU. Titik putih sudah ada Tengah & Bawah -> kurang ATAS! Gabung -> Persegi biru titik putih di ATAS = Opsi C!",
+      "pembahasan": "1. Inti Soal:\nMatriks Latin Square tiga atribut menguji ketelitian memeriksa kelengkapan tiap dimensi secara terpisah.\n\n2. Alur Nalar Langkah demi Langkah:\n• Cek Baris 3 (dan verifikasi di Kolom 3):\n  1. Bentuk (Lingkaran, Persegi, Segitiga): Baris 3 sudah punya Segitiga & Lingkaran ⇒ kurang PERSEGI.\n  2. Warna (Biru, Oranye, Merah): Baris 3 sudah punya Oranye & Merah ⇒ kurang BIRU.\n  3. Posisi titik putih (Atas, Tengah, Bawah): Baris 3 sudah punya Tengah & Bawah ⇒ kurang ATAS.\n• Gabungan ketiga syarat tepat ditunjukkan oleh Opsi C.\n\n3. Jebakan Umum:\nPengecoh Opsi A dan E sama-sama persegi biru namun posisi titik putihnya di tengah dan bawah.\n\n4. Kunci Pola (<30 Detik):\nPersegi (coret D) + Biru (coret B) + Titik putih ATAS (coret A, E) -> Opsi C!",
+      "svg": "<div class=\"grid grid-cols-3 gap-1.5 max-w-[260px] mx-auto py-2\"><svg viewBox=\"0 0 110 110\" class=\"w-20 h-20 border border-slate-300 rounded-xl bg-white p-1\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"55\" cy=\"55\" r=\"32\" fill=\"#2563eb\"/><circle cx=\"55\" cy=\"38\" r=\"6.5\" fill=\"#ffffff\"/></svg><svg viewBox=\"0 0 110 110\" class=\"w-20 h-20 border border-slate-300 rounded-xl bg-white p-1\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"24\" y=\"24\" width=\"62\" height=\"62\" fill=\"#f59e0b\"/><circle cx=\"55\" cy=\"55\" r=\"6.5\" fill=\"#ffffff\"/></svg><svg viewBox=\"0 0 110 110\" class=\"w-20 h-20 border border-slate-300 rounded-xl bg-white p-1\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"55,17 92,86 18,86\" fill=\"#dc2626\"/><circle cx=\"55\" cy=\"76\" r=\"6.5\" fill=\"#ffffff\"/></svg><svg viewBox=\"0 0 110 110\" class=\"w-20 h-20 border border-slate-300 rounded-xl bg-white p-1\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"24\" y=\"24\" width=\"62\" height=\"62\" fill=\"#dc2626\"/><circle cx=\"55\" cy=\"72\" r=\"6.5\" fill=\"#ffffff\"/></svg><svg viewBox=\"0 0 110 110\" class=\"w-20 h-20 border border-slate-300 rounded-xl bg-white p-1\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"55,17 92,86 18,86\" fill=\"#2563eb\"/><circle cx=\"55\" cy=\"43\" r=\"6.5\" fill=\"#ffffff\"/></svg><svg viewBox=\"0 0 110 110\" class=\"w-20 h-20 border border-slate-300 rounded-xl bg-white p-1\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"55\" cy=\"55\" r=\"32\" fill=\"#f59e0b\"/><circle cx=\"55\" cy=\"55\" r=\"6.5\" fill=\"#ffffff\"/></svg><svg viewBox=\"0 0 110 110\" class=\"w-20 h-20 border border-slate-300 rounded-xl bg-white p-1\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"55,17 92,86 18,86\" fill=\"#f59e0b\"/><circle cx=\"55\" cy=\"60\" r=\"6.5\" fill=\"#ffffff\"/></svg><svg viewBox=\"0 0 110 110\" class=\"w-20 h-20 border border-slate-300 rounded-xl bg-white p-1\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"55\" cy=\"55\" r=\"32\" fill=\"#dc2626\"/><circle cx=\"55\" cy=\"72\" r=\"6.5\" fill=\"#ffffff\"/></svg><svg viewBox=\"0 0 110 110\" class=\"w-20 h-20 border border-slate-300 rounded-xl bg-white p-1\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"55\" y=\"64\" text-anchor=\"middle\" font-size=\"26\" fill=\"#475569\" font-weight=\"bold\">?</text></svg></div>",
+      "opsi_svg": {
+        "A": "<svg viewBox=\"0 0 110 110\" class=\"w-full h-auto rounded-lg border border-slate-200 bg-white\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"24\" y=\"24\" width=\"62\" height=\"62\" fill=\"#2563eb\"/><circle cx=\"55\" cy=\"55\" r=\"6.5\" fill=\"#ffffff\"/></svg>",
+        "B": "<svg viewBox=\"0 0 110 110\" class=\"w-full h-auto rounded-lg border border-slate-200 bg-white\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"24\" y=\"24\" width=\"62\" height=\"62\" fill=\"#dc2626\"/><circle cx=\"55\" cy=\"38\" r=\"6.5\" fill=\"#ffffff\"/></svg>",
+        "C": "<svg viewBox=\"0 0 110 110\" class=\"w-full h-auto rounded-lg border border-slate-200 bg-white\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"24\" y=\"24\" width=\"62\" height=\"62\" fill=\"#2563eb\"/><circle cx=\"55\" cy=\"38\" r=\"6.5\" fill=\"#ffffff\"/></svg>",
+        "D": "<svg viewBox=\"0 0 110 110\" class=\"w-full h-auto rounded-lg border border-slate-200 bg-white\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"55\" cy=\"55\" r=\"32\" fill=\"#2563eb\"/><circle cx=\"55\" cy=\"38\" r=\"6.5\" fill=\"#ffffff\"/></svg>",
+        "E": "<svg viewBox=\"0 0 110 110\" class=\"w-full h-auto rounded-lg border border-slate-200 bg-white\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"24\" y=\"24\" width=\"62\" height=\"62\" fill=\"#2563eb\"/><circle cx=\"55\" cy=\"72\" r=\"6.5\" fill=\"#ffffff\"/></svg>"
+      }
+    },
+    {
+      "no": 35,
+      "subtes": "TIU",
+      "topik": "Kemampuan Figural - Penalaran Matriks 3×3 (Operasi Pengurangan Titik) [BARU 2026]",
+      "soal": "Pada matriks 3×3 berikut, jumlah titik pada Kolom 3 merupakan selisih (Kolom 1 dikurangi Kolom 2) dengan warna mengikuti warna barisnya. Gambar manakah yang mengisi kotak '?'?",
+      "opsi": {
+        "A": "4 titik biru.",
+        "B": "3 titik merah.",
+        "C": "2 titik biru.",
+        "D": "5 titik biru.",
+        "E": "3 titik biru."
+      },
+      "kunci": "E",
+      "inti_soal": "Mengidentifikasi pola pengurangan jumlah titik antar-kolom dengan pelestarian warna baris pada matriks 3×3.",
+      "trik_cepat": "Baris 1 (Hitam): 7 − 3 = 4. Baris 2 (Merah): 6 − 2 = 4. Baris 3 (Biru): 7 − 4 = 3 titik BIRU -> Opsi E!",
+      "pembahasan": "1. Inti Soal:\nSoal matriks pengurangan titik ini melatih hitung cepat sekaligus menjaga ketelitian warna baris.\n\n2. Alur Nalar Langkah demi Langkah:\n• Verifikasi aturan:\n  - Baris 1 (Hitam): 7 − 3 = 4 titik hitam.\n  - Baris 2 (Merah): 6 − 2 = 4 titik merah.\n• Terapkan pada Baris 3 (Biru):\n  - 7 − 4 = 3 titik berwarna biru (Opsi E).\n\n3. Jebakan Umum:\nPengecoh Opsi B memiliki 3 titik benar tetapi berwarna merah, sedangkan Opsi A (4 titik) mengecoh peserta yang mengira hasil kolom 3 selalu 4 seperti baris 1 dan 2!\n\n4. Kunci Pola (<30 Detik):\nJangan tertipu pola semu 'hasil selalu 4' di Baris 1 & 2! Cek selisih: 7 − 4 = 3 titik biru (Opsi E)!",
+      "svg": "<div class=\"grid grid-cols-3 gap-1.5 max-w-[260px] mx-auto py-2\"><svg viewBox=\"0 0 110 110\" class=\"w-20 h-20 border border-slate-300 rounded-xl bg-white p-1\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"33\" cy=\"30\" r=\"7\" fill=\"#0f172a\"/><circle cx=\"77\" cy=\"30\" r=\"7\" fill=\"#0f172a\"/><circle cx=\"33\" cy=\"55\" r=\"7\" fill=\"#0f172a\"/><circle cx=\"55\" cy=\"55\" r=\"7\" fill=\"#0f172a\"/><circle cx=\"77\" cy=\"55\" r=\"7\" fill=\"#0f172a\"/><circle cx=\"33\" cy=\"80\" r=\"7\" fill=\"#0f172a\"/><circle cx=\"77\" cy=\"80\" r=\"7\" fill=\"#0f172a\"/></svg><svg viewBox=\"0 0 110 110\" class=\"w-20 h-20 border border-slate-300 rounded-xl bg-white p-1\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"55\" cy=\"36\" r=\"7\" fill=\"#0f172a\"/><circle cx=\"37\" cy=\"70\" r=\"7\" fill=\"#0f172a\"/><circle cx=\"73\" cy=\"70\" r=\"7\" fill=\"#0f172a\"/></svg><svg viewBox=\"0 0 110 110\" class=\"w-20 h-20 border border-slate-300 rounded-xl bg-white p-1\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"37\" cy=\"37\" r=\"7\" fill=\"#0f172a\"/><circle cx=\"73\" cy=\"37\" r=\"7\" fill=\"#0f172a\"/><circle cx=\"37\" cy=\"73\" r=\"7\" fill=\"#0f172a\"/><circle cx=\"73\" cy=\"73\" r=\"7\" fill=\"#0f172a\"/></svg><svg viewBox=\"0 0 110 110\" class=\"w-20 h-20 border border-slate-300 rounded-xl bg-white p-1\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"35\" cy=\"32\" r=\"7\" fill=\"#dc2626\"/><circle cx=\"75\" cy=\"32\" r=\"7\" fill=\"#dc2626\"/><circle cx=\"35\" cy=\"55\" r=\"7\" fill=\"#dc2626\"/><circle cx=\"75\" cy=\"55\" r=\"7\" fill=\"#dc2626\"/><circle cx=\"35\" cy=\"78\" r=\"7\" fill=\"#dc2626\"/><circle cx=\"75\" cy=\"78\" r=\"7\" fill=\"#dc2626\"/></svg><svg viewBox=\"0 0 110 110\" class=\"w-20 h-20 border border-slate-300 rounded-xl bg-white p-1\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"38\" cy=\"55\" r=\"7\" fill=\"#dc2626\"/><circle cx=\"72\" cy=\"55\" r=\"7\" fill=\"#dc2626\"/></svg><svg viewBox=\"0 0 110 110\" class=\"w-20 h-20 border border-slate-300 rounded-xl bg-white p-1\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"37\" cy=\"37\" r=\"7\" fill=\"#dc2626\"/><circle cx=\"73\" cy=\"37\" r=\"7\" fill=\"#dc2626\"/><circle cx=\"37\" cy=\"73\" r=\"7\" fill=\"#dc2626\"/><circle cx=\"73\" cy=\"73\" r=\"7\" fill=\"#dc2626\"/></svg><svg viewBox=\"0 0 110 110\" class=\"w-20 h-20 border border-slate-300 rounded-xl bg-white p-1\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"33\" cy=\"30\" r=\"7\" fill=\"#2563eb\"/><circle cx=\"77\" cy=\"30\" r=\"7\" fill=\"#2563eb\"/><circle cx=\"33\" cy=\"55\" r=\"7\" fill=\"#2563eb\"/><circle cx=\"55\" cy=\"55\" r=\"7\" fill=\"#2563eb\"/><circle cx=\"77\" cy=\"55\" r=\"7\" fill=\"#2563eb\"/><circle cx=\"33\" cy=\"80\" r=\"7\" fill=\"#2563eb\"/><circle cx=\"77\" cy=\"80\" r=\"7\" fill=\"#2563eb\"/></svg><svg viewBox=\"0 0 110 110\" class=\"w-20 h-20 border border-slate-300 rounded-xl bg-white p-1\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"37\" cy=\"37\" r=\"7\" fill=\"#2563eb\"/><circle cx=\"73\" cy=\"37\" r=\"7\" fill=\"#2563eb\"/><circle cx=\"37\" cy=\"73\" r=\"7\" fill=\"#2563eb\"/><circle cx=\"73\" cy=\"73\" r=\"7\" fill=\"#2563eb\"/></svg><svg viewBox=\"0 0 110 110\" class=\"w-20 h-20 border border-slate-300 rounded-xl bg-white p-1\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"55\" y=\"64\" text-anchor=\"middle\" font-size=\"26\" fill=\"#475569\" font-weight=\"bold\">?</text></svg></div>",
+      "opsi_svg": {
+        "A": "<svg viewBox=\"0 0 110 110\" class=\"w-full h-auto rounded-lg border border-slate-200 bg-white\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"37\" cy=\"37\" r=\"7\" fill=\"#2563eb\"/><circle cx=\"73\" cy=\"37\" r=\"7\" fill=\"#2563eb\"/><circle cx=\"37\" cy=\"73\" r=\"7\" fill=\"#2563eb\"/><circle cx=\"73\" cy=\"73\" r=\"7\" fill=\"#2563eb\"/></svg>",
+        "B": "<svg viewBox=\"0 0 110 110\" class=\"w-full h-auto rounded-lg border border-slate-200 bg-white\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"55\" cy=\"36\" r=\"7\" fill=\"#dc2626\"/><circle cx=\"37\" cy=\"70\" r=\"7\" fill=\"#dc2626\"/><circle cx=\"73\" cy=\"70\" r=\"7\" fill=\"#dc2626\"/></svg>",
+        "C": "<svg viewBox=\"0 0 110 110\" class=\"w-full h-auto rounded-lg border border-slate-200 bg-white\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"38\" cy=\"55\" r=\"7\" fill=\"#2563eb\"/><circle cx=\"72\" cy=\"55\" r=\"7\" fill=\"#2563eb\"/></svg>",
+        "D": "<svg viewBox=\"0 0 110 110\" class=\"w-full h-auto rounded-lg border border-slate-200 bg-white\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"35\" cy=\"35\" r=\"7\" fill=\"#2563eb\"/><circle cx=\"75\" cy=\"35\" r=\"7\" fill=\"#2563eb\"/><circle cx=\"55\" cy=\"55\" r=\"7\" fill=\"#2563eb\"/><circle cx=\"35\" cy=\"75\" r=\"7\" fill=\"#2563eb\"/><circle cx=\"75\" cy=\"75\" r=\"7\" fill=\"#2563eb\"/></svg>",
+        "E": "<svg viewBox=\"0 0 110 110\" class=\"w-full h-auto rounded-lg border border-slate-200 bg-white\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"55\" cy=\"36\" r=\"7\" fill=\"#2563eb\"/><circle cx=\"37\" cy=\"70\" r=\"7\" fill=\"#2563eb\"/><circle cx=\"73\" cy=\"70\" r=\"7\" fill=\"#2563eb\"/></svg>"
+      }
+    }
+  ]
+}
