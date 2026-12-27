@@ -470,11 +470,14 @@
   <!-- ================= MEMBER PORTAL SHELL (SETELAH LOGIN) ================= -->
   <div id="memberPortalShell" class="hidden min-h-screen flex flex-col">
   <!-- ================= TOP ANNOUNCEMENT BAR (UPDATE SOAL MINGGUAN) ================= -->
-  <div id="topAnnouncementBar" class="bg-gradient-to-r from-red-600 via-rose-600 to-red-700 text-white px-4 py-3 shadow-md border-b border-red-400/40">
+  <div id="topAnnouncementBar" class="bg-gradient-to-r from-red-600 via-rose-600 to-red-700 text-white px-4 py-2.5 shadow-md border-b border-red-400/40">
     <div class="max-w-7xl mx-auto flex items-center justify-between gap-3">
-      <div class="flex items-center gap-3 text-sm sm:text-base font-bold leading-snug">
+      <div class="flex flex-wrap items-center gap-2.5 text-sm sm:text-base font-bold leading-snug">
         <span class="px-2.5 py-0.5 rounded-md bg-amber-300 text-slate-950 font-black text-xs uppercase tracking-wider flex-shrink-0 shadow-sm">UPDATE SOAL!</span>
-        <span id="topAnnouncementText">BARU! <strong>Paket 6 Try Out SKD (110 Soal — Edisi Update 2026/2027)</strong> kini sudah dibuka! Dilengkapi soal <strong>Analisis Tabel Data, Hitung Cepat Estimasi &amp; 3 Digit, Kuantitatif Negatif, 10 Figural ber-Opsi Gambar SVG, TWK HOTS, &amp; TKP BerAKHLAK Anti-Bias</strong>. Total 22 paket aktif + 7 slot paket lanjutan rilis berkala tiap minggu.</span>
+        <span id="topAnnouncementText">BARU! <strong>Paket Try Out 6</strong> Sudah Bisa Dikerjakan!</span>
+        <button id="btnAnnouncementCta" type="button" onclick="startPackageExam('tryout-skd-6')" class="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-white text-red-700 hover:bg-amber-300 hover:text-slate-950 font-extrabold text-xs sm:text-sm shadow-sm transition cursor-pointer flex-shrink-0">
+          Cek Di Sini →
+        </button>
       </div>
       <button id="btnCloseAnnouncementBar" type="button" aria-label="Tutup notifikasi update" class="p-1.5 rounded-lg hover:bg-white/20 text-red-100 hover:text-white transition flex-shrink-0 font-extrabold text-base leading-none">
         ✕
@@ -977,7 +980,7 @@
     const MEMBER_AUTH_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbw8tQsxlrv4rT8Qxd4fU15nKhLCYx6C9cotL40KQVYK6tBulTka9P2NKhI_5Q3kgMg/exec';
 
     // UBAH KODE VERSI INI SETIAP WEEKEND SAAT UPDATE SOAL AGAR BANNER MUNCUL LAGI KE SEMUA PESERTA
-    const ANNOUNCEMENT_VERSION = 'update-to6-28vid-des2026';
+    const ANNOUNCEMENT_VERSION = 'update-to6-cta-des2026';
 
     function updateAnnouncementBarVisibility(activeView) {
       const bar = document.getElementById('topAnnouncementBar');
