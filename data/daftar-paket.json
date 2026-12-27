@@ -117,9 +117,9 @@
     "id": "tryout-skd-6",
     "judul": "Paket 6 Try Out SKD (110 Soal)",
     "kategori": "tryout_utuh",
-    "subtes_label": "Simulasi Try Out • Update Mingguan",
-    "minggu_rilis": "🔒 Akan Update Minggu Selanjutnya",
-    "status": "upcoming",
+    "subtes_label": "Simulasi Try Out • Edisi Update 2026/2027",
+    "minggu_rilis": "BARU • 2026/2027",
+    "status": "ready",
     "durasi_menit": 100,
     "jumlah_soal": 110,
     "ambang_batas": {
@@ -128,8 +128,8 @@
       "TKP": 166,
       "total_maks": 550
     },
-    "rincian": "30 TWK • 35 TIU • 45 TKP (Segera Rilis)",
-    "deskripsi": "Slot Simulasi Try Out SKD Paket 6 edisi HOTS Kisi-Kisi 2026. Akan dibuka otomatis pada jadwal update mingguan berikutnya.",
+    "rincian": "30 TWK • 35 TIU (Analisis Tabel & Figural SVG) • 45 TKP",
+    "deskripsi": "Simulasi CAT SKD HOTS edisi ke-6 terupdate pola terbaru 2026/2027: Analisis Tabel Data 3 Tier, Hitung Cepat Estimasi & 3 Digit, Kuantitatif Negatif, Silogisme 2 Kesimpulan, 10 Figural ber-opsi_svg, TWK rasa TKP, dan TKP BerAKHLAK anti-bias.",
     "file_json": "data/paket-tryout-6.json"
   },
   {
