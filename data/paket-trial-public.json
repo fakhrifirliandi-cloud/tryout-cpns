@@ -2,7 +2,7 @@
   "id": "tryout-trial",
   "judul": "Paket Trial Try Out SKD (110 Soal)",
   "kategori": "tryout_utuh",
-  "deskripsi": "Paket Try Out Trial edisi HOTS Update 2026/2027 (sinkron 100% dengan siappns.my.id/trial): TWK Rasa TKP & Bahasa Indonesia 6 sub-materi, TIU Analisis Tabel Data 3-Tier, Silogisme 2 Kesimpulan, Analogi Kalimat, Hitung Cepat ×999, Kuantitatif Negatif, 10/10 Figural SVG lengkap opsi_svg, serta TKP BerAKHLAK anti-bias dengan pembahasan gaya mentor step-by-step.",
+  "deskripsi": "Paket Try Out Trial edisi HOTS Update 2026/2027 (sinkron 100% dengan siappns.my.id/trial): TWK Rasa TKP & Bahasa Indonesia 6 sub-materi, TIU Analisis Tabel Data 3-Tier, Silogisme 2 Kesimpulan, Analogi Kalimat, Hitung Cepat ×999, Kuantitatif Negatif, 10/10 Figural SVG lengkap opsi_svg, serta TKP BerAKHLAK anti-bias dengan pembahasan terstruktur step-by-step.",
   "durasi_menit": 100,
   "ambang_batas": {
     "TWK": 65,
@@ -28,8 +28,7 @@
         "C": "Menerima investasi dengan syarat tata ruang menjamin akses publik nelayan dan ruang adat setempat.",
         "D": "Menolak seluruh bentuk investasi asing di sektor pariwisata agar keaslian budaya lokal tetap terjaga murni.",
         "E": "Menyerahkan keputusan sepenuhnya kepada negosiasi langsung antara pihak investor asing dan nelayan setempat."
-      },
-      "kunci": "C"
+      }
     },
     {
       "no": 2,
@@ -42,8 +41,7 @@
         "C": "Bentuk sentralisasi kekuasaan pemerintah pusat yang membatasi kewenangan otonomi pemerintahan provinsi setempat.",
         "D": "Penerapan nasionalisme sipil dan sistem merit yang mengutamakan kompetensi di atas ikatan kedaerahan.",
         "E": "Sikap chauvinisme birokrasi kaku yang hanya menilai kelayakan calon pemimpin berdasarkan angka administratif semata."
-      },
-      "kunci": "D"
+      }
     },
     {
       "no": 3,
@@ -56,8 +54,7 @@
         "C": "Indische Partij secara khusus hanya menghimpun kaum bangsawan pribumi agar diplomasi lebih disegani pemerintah Belanda.",
         "D": "Indische Partij dibentuk langsung atas rekomendasi resmi pemerintah kolonial Hindia Belanda sebagai mitra dialog politik.",
         "E": "Indische Partij menggunakan kekuatan militer terorganisasi secara terbuka untuk mengusir pemerintah kolonial dari Nusantara."
-      },
-      "kunci": "B"
+      }
     },
     {
       "no": 4,
@@ -70,8 +67,7 @@
         "C": "Menyamakan seluruh tradisi lokal dari Sabang sampai Merauke menjadi satu bentuk budaya nasional tunggal.",
         "D": "Membatasi ruang diskusi isu politik kebangsaan hanya pada kalangan akademisi dan pejabat publik tertentu.",
         "E": "Mendorong penghapusan seluruh komunitas berbasis asal daerah di media sosial agar tidak memicu perpecahan."
-      },
-      "kunci": "B"
+      }
     },
     {
       "no": 5,
@@ -84,8 +80,7 @@
         "C": "Satu kesatuan ekonomi yang menjamin pemerataan perkembangan ekonomi serasi di seluruh wilayah.",
         "D": "Satu kesatuan politik guna menyeragamkan seluruh sistem pemerintahan adat di setiap provinsi kepulauan.",
         "E": "Satu kesatuan hukum nasional agar seluruh perkara pelanggaran perdagangan ditangani langsung pengadilan pusat."
-      },
-      "kunci": "C"
+      }
     },
     {
       "no": 6,
@@ -98,8 +93,7 @@
         "C": "Praktik oportunisme ekonomi jangka pendek tanpa mempertimbangkan kedaulatan politik negara lain.",
         "D": "Politik isolasionisme tertutup agar perekonomian domestik terpisah sepenuhnya dari rantai pasar global.",
         "E": "Kepatuhan mutlak negara berkembang terhadap seluruh klausul perjanjian perdagangan blok ekonomi terbesar."
-      },
-      "kunci": "A"
+      }
     },
     {
       "no": 7,
@@ -112,8 +106,7 @@
         "C": "Sikap prosedural yang terlalu kaku sehingga menghambat pencapaian target kinerja instansi secara kolektif.",
         "D": "Keberanian moral dan kejujuran menjaga akuntabilitas data di atas loyalitas semu pada atasan.",
         "E": "Upaya mencari aman demi menghindari tanggung jawab administratif bila terjadi keterlambatan proyek di akhir tahun."
-      },
-      "kunci": "D"
+      }
     },
     {
       "no": 8,
@@ -126,8 +119,7 @@
         "C": "Gratifikasi secara hukum hanya dianggap pelanggaran apabila diberikan dalam bentuk uang tunai sebelum keputusan.",
         "D": "Pemberian tersebut sah diterima karena proses audit sudah selesai tuntas dan tidak memengaruhi putusan apa pun.",
         "E": "Pemberian itu tetap gratifikasi terkait jabatan yang wajib ditolak atau dilaporkan maksimal 30 hari kerja."
-      },
-      "kunci": "E"
+      }
     },
     {
       "no": 9,
@@ -140,8 +132,7 @@
         "C": "Memberikan nilai rata-rata yang persis sama dengan panelis lain tanpa perlu memberitahukan adanya hubungan keluarga.",
         "D": "Mengungkapkan hubungan keluarga secara resmi ke ketua panitia lalu menarik diri dari penilaiannya.",
         "E": "Melanjutkan seluruh proses penilaian wawancara seperti biasa selama tidak ada peserta lain yang mengajukan protes."
-      },
-      "kunci": "D"
+      }
     },
     {
       "no": 10,
@@ -154,8 +145,7 @@
         "C": "Mengundang vendor tersebut memaparkan produknya secara tertutup hanya kepada Anda agar tim memperoleh referensi fitur terbaru.",
         "D": "Menolak tawaran penyusunan spesifikasi tersebut dan menyusun spesifikasi secara independen bersama tim sesuai kebutuhan objektif.",
         "E": "Menerima bantuannya untuk tahap awal saja sembari menegaskan secara lisan bahwa panitia lelang tetap akan menilai objektif."
-      },
-      "kunci": "D"
+      }
     },
     {
       "no": 11,
@@ -168,8 +158,7 @@
         "C": "Tetap melanggar asas netralitas ASN karena dukungan simbolik digital dilarang tanpa melihat privasi akun.",
         "D": "Diperbolehkan asalkan ASN tersebut juga membagikan unggahan visi-misi pasangan calon lainnya pada hari berikutnya.",
         "E": "Hanya dikategorikan sebagai pelanggaran disiplin apabila unggahan tersebut disukai lebih dari seratus pengikut."
-      },
-      "kunci": "C"
+      }
     },
     {
       "no": 12,
@@ -182,8 +171,7 @@
         "C": "Kecepatan tindakan di lapangan otomatis menggugurkan seluruh kewajiban pelaporan administrasi keuangan negara.",
         "D": "Surat administrasi dan bukti serah terima sama sekali tidak diperlukan dalam setiap penyaluran bantuan bencana.",
         "E": "Stok logistik gudang merupakan aset pribadi instansi daerah yang tidak termasuk objek pemeriksaan keuangan BPK."
-      },
-      "kunci": "B"
+      }
     },
     {
       "no": 13,
@@ -196,8 +184,7 @@
         "C": "Bentuk wajar kebebasan berekspresi di ruang digital global yang tidak berkaitan dengan ketahanan nasional negara.",
         "D": "Pelanggaran administrasi perbankan ringan yang cukup diselesaikan sepihak oleh petugas layanan pelanggan bank.",
         "E": "Dinamika persaingan bisnis yang wajar antarlembaga perbankan swasta dan nasional di era keterbukaan informasi."
-      },
-      "kunci": "A"
+      }
     },
     {
       "no": 14,
@@ -210,8 +197,7 @@
         "C": "Bertugas utama menjalankan fungsi penegakan hukum pidana harian dan keamanan ketertiban di wilayah perkotaan.",
         "D": "Sukarela melalui seleksi untuk memperbesar dan memperkuat kekuatan Komponen Utama (TNI) saat mobilisasi.",
         "E": "Menggantikan kedudukan Tentara Nasional Indonesia sebagai kekuatan utama pertahanan negara pada masa damai."
-      },
-      "kunci": "D"
+      }
     },
     {
       "no": 15,
@@ -224,8 +210,7 @@
         "C": "Kewajiban administratif menjaga ketertiban lalu lintas dan kebersihan ruang publik di wilayah perkotaan padat.",
         "D": "Cinta tanah air dan pengabdian sesuai profesi untuk memperkokoh ketahanan serta kemandirian nasional.",
         "E": "Kesiapan fisik dan ketangkasan tempur darat untuk menghadapi konflik bersenjata di wilayah perbatasan negara."
-      },
-      "kunci": "D"
+      }
     },
     {
       "no": 16,
@@ -238,8 +223,7 @@
         "C": "Mencegah masuknya seluruh bentuk dana hibah maupun bantuan operasional swasta ke dalam sistem keuangan daerah.",
         "D": "Menghindari beban pekerjaan teknis tambahan menyalin berkas basis data berukuran besar ke perangkat penyimpanan luar.",
         "E": "Melindungi kedaulatan informasi dan privasi warga dari eksploitasi ilegal yang mengancam keamanan."
-      },
-      "kunci": "E"
+      }
     },
     {
       "no": 17,
@@ -252,8 +236,7 @@
         "C": "Kepatuhan administratif formal terhadap seluruh aturan tata cara berpakaian dinas harian di lingkungan kantor.",
         "D": "Kemampuan awal bela negara secara fisik berupa ketangkasan olahraga dan keterampilan baris-berbaris lapangan.",
         "E": "Kewenangan diskresi khusus aparatur negara untuk membatasi hak penyampaian pendapat warga di loket layanan."
-      },
-      "kunci": "B"
+      }
     },
     {
       "no": 18,
@@ -266,8 +249,7 @@
         "C": "Kewajiban administratif resmi yang khusus berlaku hanya bagi pegawai negeri yang tinggal di wilayah terdampak.",
         "D": "Bentuk ketergantungan permanen masyarakat pedesaan terhadap bantuan sukarela setiap kali memasuki musim kemarau.",
         "E": "Kesadaran berbangsa serta rela berkorban membantu sesama warga menghadapi krisis kemanusiaan."
-      },
-      "kunci": "E"
+      }
     },
     {
       "no": 19,
@@ -280,8 +262,7 @@
         "C": "Pemerintah berwenang penuh membatasi seluruh hak asasi manusia secara sepihak tanpa memerlukan dasar undang-undang.",
         "D": "Hak kebebasan berekspresi di ruang publik hanya berlaku bagi anggota lembaga legislatif di dalam gedung parlemen.",
         "E": "UUD NRI Tahun 1945 sejak awal memang tidak pernah menjamin kebebasan menyatakan pendapat bagi warga negara."
-      },
-      "kunci": "B"
+      }
     },
     {
       "no": 20,
@@ -294,8 +275,7 @@
         "C": "Pasal Undang-Undang diuji ke Mahkamah Agung (MA), sedangkan Peraturan Daerah diuji ke Mahkamah Konstitusi (MK).",
         "D": "Pasal Undang-Undang diuji ke Komisi Yudisial (KY), sedangkan Peraturan Daerah diuji ke lembaga Ombudsman RI.",
         "E": "Pasal Undang-Undang diuji ke Mahkamah Konstitusi (MK), sedangkan Peraturan Daerah diuji ke Mahkamah Agung (MA)."
-      },
-      "kunci": "E"
+      }
     },
     {
       "no": 21,
@@ -308,8 +288,7 @@
         "C": "Sila ke-2 (persamaan derajat dan martabat) lalu Sila ke-5 (keadilan sosial bagi seluruh rakyat).",
         "D": "Sila ke-4 (musyawarah mufakat) terlebih dahulu, lalu diikuti Sila ke-1 (ketuhanan yang maha esa).",
         "E": "Sila ke-1 (ketuhanan yang maha esa) terlebih dahulu, lalu diikuti Sila ke-3 (persatuan Indonesia)."
-      },
-      "kunci": "C"
+      }
     },
     {
       "no": 22,
@@ -322,8 +301,7 @@
         "C": "Tidak memiliki kedudukan hukum SKLN karena kewenangan KPK diberikan oleh undang-undang, bukan UUD 1945.",
         "D": "Memiliki kedudukan hukum penuh dalam SKLN karena KPK merupakan lembaga negara independen penegak hukum nasional.",
         "E": "Memiliki kedudukan hukum bersyarat sepanjang sengketa tersebut terlebih dahulu dimediasi tertulis oleh Presiden dan DPR."
-      },
-      "kunci": "C"
+      }
     },
     {
       "no": 23,
@@ -336,8 +314,7 @@
         "C": "Melibatkan perwakilan seluruh kelompok masyarakat adat dan pendatang dalam forum perencanaan pembangunan daerah.",
         "D": "Menyesuaikan jadwal musyawarah warga agar tidak berbenturan dengan waktu ibadah berbagai pemeluk agama setempat.",
         "E": "Menghormati keberagaman pakaian adat daerah pada peringatan hari besar nasional di lingkungan instansi pemerintah."
-      },
-      "kunci": "A"
+      }
     },
     {
       "no": 24,
@@ -350,8 +327,7 @@
         "C": "Dewan Perwakilan Rakyat pada sistem ketatanegaraan hanya bertugas menyetujui anggaran pengadilan tingkat pertama.",
         "D": "Presiden pada hakikatnya tidak memerlukan pertimbangan lembaga mana pun dalam memberikan hak amnesti nasional.",
         "E": "Mahkamah Konstitusi pasca-amandemen telah mengambil alih seluruh kewenangan pemberian grasi milik Presiden."
-      },
-      "kunci": "A"
+      }
     },
     {
       "no": 25,
@@ -364,8 +340,7 @@
         "C": "Penggunaan aplikasi perizinan daring pada praktiknya selalu membutuhkan biaya cetak kertas jauh lebih mahal.",
         "D": "Menghapus loket tatap muka akan menambah jumlah pegawai yang harus bertugas menjaga area ruang tunggu kantor.",
         "E": "Pelayanan perizinan berbasis dokumen kertas sebenarnya tidak pernah mengalami kendala keterlambatan verifikasi."
-      },
-      "kunci": "B"
+      }
     },
     {
       "no": 26,
@@ -378,8 +353,7 @@
         "C": "Peningkatan kualitas pelayanan publik adalah merupakan tanggung jawab utama setiap aparatur negara.",
         "D": "Bagi seluruh peserta yang telah lolos seleksi administrasi agar segera mencetak kartu ujian peserta.",
         "E": "Dalam pertemuan koordinasi tersebut membahas mengenai penyesuaian jadwal pelaksanaan seleksi nasional."
-      },
-      "kunci": "A"
+      }
     },
     {
       "no": 27,
@@ -392,8 +366,7 @@
         "C": "Dokumen perizinan yang sudah di tanda tangani pejabat berwenang dapat diambil di loket informasi.",
         "D": "Setiap peserta seleksi wajib mentaati seluruh jadwal ujian yang telah ditetapkan oleh panitia pusat.",
         "E": "Aktifitas pelayanan publik di hentikan sementara selama sistem server sedang mengalami pemeliharaan."
-      },
-      "kunci": "B"
+      }
     },
     {
       "no": 28,
@@ -406,8 +379,7 @@
         "C": "Kata 'wajib' pada kalimat tersebut seharusnya diganti menjadi 'diharuskan' agar sesuai ragam bahasa resmi.",
         "D": "Klausa 'yang dinyatakan lulus seleksi administrasi' merupakan anak kalimat yang wajib diapit tanda koma ganda.",
         "E": "Penggunaan kata 'sebelum' di bagian akhir kalimat menciptakan kerancuan keterangan waktu dengan kata 'telah ditentukan'."
-      },
-      "kunci": "A"
+      }
     },
     {
       "no": 29,
@@ -420,8 +392,7 @@
         "C": "Narasumber utama kegiatan ini adalah Dr. Nadia Kusuma, S.H., M.H., pakar hukum tata negara.",
         "D": "Oleh karena itu seluruh kepala bidang di lingkungan dinas wajib hadir tepat waktu pada rapat.",
         "E": "Seminar nasional tersebut dibuka oleh Prof. Dr. Ir. Santoso Wibowo M.Sc. pada pukul 09.00 WIB."
-      },
-      "kunci": "C"
+      }
     },
     {
       "no": 30,
@@ -434,8 +405,7 @@
         "C": "Program pendampingan terstruktur bagi pegawai baru oleh pegawai senior berpengalaman di unit kerja terkait.",
         "D": "Pemberian jabatan atau keistimewaan berdasar kedekatan pribadi maupun balas jasa, bukan kompetensi.",
         "E": "Mekanisme rotasi dan mutasi pegawai lintas wilayah kerja untuk pemerataan kualitas sumber daya manusia."
-      },
-      "kunci": "D"
+      }
     },
     {
       "subtes": "TIU",
@@ -448,7 +418,6 @@
         "D": "Kantor layanan publik di kabupaten tetangga juga sedang merancang aplikasi antrean daring serupa.",
         "E": "Warga yang datang lebih awal pada pagi hari umumnya memperoleh waktu pelayanan yang lebih singkat."
       },
-      "kunci": "B",
       "no": 31
     },
     {
@@ -462,7 +431,6 @@
         "D": "Lampu penerangan yang dipasang di kedua ruangan ujian menggunakan jenis dan tingkat kecerahan LED sama.",
         "E": "Biaya tagihan listrik ruang berpendingin udara tercatat sedikit lebih tinggi dibandingkan ruang tanpa pendingin."
       },
-      "kunci": "C",
       "no": 32
     },
     {
@@ -476,7 +444,6 @@
         "D": "Pengendara di Kabupaten S pada umumnya tidak bersedia membayar tarif parkir resmi berapa pun besarnya.",
         "E": "Seluruh pemerintah kota di Indonesia wajib segera membangun gedung parkir bertingkat di setiap jalan utama."
       },
-      "kunci": "C",
       "no": 33
     },
     {
@@ -489,7 +456,6 @@
         "D": "Para peneliti sedang berdiskusi di laboratorium bahasa sejak pagi.",
         "E": "Petugas layanan menerima tamu dari luar kota serta mencatat keperluannya."
       },
-      "kunci": "B",
       "no": 34,
       "subtes": "TIU"
     },
@@ -503,7 +469,6 @@
         "D": "Dito masih dapat lolos tahap akhir apabila nilai TWK dan TKP-nya sempurna.",
         "E": "Sebagian peserta yang skor TIU-nya 75 tetap lulus SKD."
       },
-      "kunci": "C",
       "no": 35,
       "subtes": "TIU"
     },
@@ -517,7 +482,6 @@
         "D": "Kedua kesimpulan pasti benar berdasarkan informasi yang diberikan.",
         "E": "Kedua kesimpulan tidak dapat dipastikan berdasarkan informasi yang diberikan."
       },
-      "kunci": "D",
       "no": 36,
       "subtes": "TIU"
     },
@@ -531,7 +495,6 @@
         "D": "Sesi 3",
         "E": "Sesi 6"
       },
-      "kunci": "A",
       "no": 37,
       "subtes": "TIU"
     },
@@ -545,7 +508,6 @@
         "D": "U",
         "E": "R"
       },
-      "kunci": "E",
       "no": 38,
       "subtes": "TIU"
     },
@@ -559,7 +521,6 @@
         "D": "K, M, P",
         "E": "K, O, P"
       },
-      "kunci": "B",
       "no": 39,
       "subtes": "TIU"
     },
@@ -573,7 +534,6 @@
         "D": "Barat dan Timur",
         "E": "Selatan dan Utara"
       },
-      "kunci": "A",
       "no": 40,
       "subtes": "TIU",
       "svg": "<svg viewBox=\"0 0 560 220\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full max-w-xl mx-auto\"><rect x=\"4\" y=\"4\" width=\"552\" height=\"212\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><rect x=\"14\" y=\"14\" width=\"532\" height=\"34\" rx=\"6\" fill=\"#f1f5f9\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"280\" y=\"36\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\">Jumlah Berkas Selesai Layanan Digital (Triwulan I–III)</text><rect x=\"14\" y=\"56\" width=\"532\" height=\"30\" fill=\"#e2e8f0\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"90\" y=\"76\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">Kecamatan</text><text x=\"225\" y=\"76\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">Triwulan I</text><text x=\"355\" y=\"76\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">Triwulan II</text><text x=\"480\" y=\"76\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">Triwulan III</text><line x1=\"165\" y1=\"56\" x2=\"165\" y2=\"206\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><line x1=\"290\" y1=\"56\" x2=\"290\" y2=\"206\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><line x1=\"420\" y1=\"56\" x2=\"420\" y2=\"206\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><rect x=\"14\" y=\"86\" width=\"532\" height=\"30\" fill=\"#ffffff\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"90\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">Utara</text><text x=\"225\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#334155\">120</text><text x=\"355\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#334155\">150</text><text x=\"480\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#334155\">180</text><rect x=\"14\" y=\"116\" width=\"532\" height=\"30\" fill=\"#f8fafc\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"90\" y=\"136\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">Timur</text><text x=\"225\" y=\"136\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#334155\">140</text><text x=\"355\" y=\"136\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#334155\">160</text><text x=\"480\" y=\"136\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#334155\">170</text><rect x=\"14\" y=\"146\" width=\"532\" height=\"30\" fill=\"#ffffff\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"90\" y=\"166\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">Selatan</text><text x=\"225\" y=\"166\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#334155\">130</text><text x=\"355\" y=\"166\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#334155\">145</text><text x=\"480\" y=\"166\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#334155\">165</text><rect x=\"14\" y=\"176\" width=\"532\" height=\"30\" fill=\"#f8fafc\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"90\" y=\"196\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">Barat</text><text x=\"225\" y=\"196\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#334155\">110</text><text x=\"355\" y=\"196\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#334155\">135</text><text x=\"480\" y=\"196\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#334155\">195</text></svg>"
@@ -589,7 +549,6 @@
         "D": "70",
         "E": "75"
       },
-      "kunci": "E",
       "no": 41
     },
     {
@@ -602,7 +561,6 @@
         "D": "48, 12",
         "E": "36, 10"
       },
-      "kunci": "C",
       "no": 42,
       "subtes": "TIU"
     },
@@ -616,7 +574,6 @@
         "D": "112",
         "E": "106"
       },
-      "kunci": "E",
       "no": 43,
       "subtes": "TIU"
     },
@@ -632,7 +589,6 @@
         "D": "Lembaga A sebesar Rp600.000/peserta",
         "E": "Lembaga D sebesar Rp600.000/peserta"
       },
-      "kunci": "C",
       "svg": "<svg viewBox=\"0 0 560 250\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-full max-w-xl mx-auto\"><rect x=\"4\" y=\"4\" width=\"552\" height=\"242\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><rect x=\"14\" y=\"14\" width=\"532\" height=\"34\" rx=\"6\" fill=\"#f1f5f9\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"280\" y=\"36\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\">Rekap Anggaran &amp; Peserta Pelatihan Literasi Digital (5 Lembaga)</text><rect x=\"14\" y=\"56\" width=\"532\" height=\"30\" fill=\"#e2e8f0\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"100\" y=\"76\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">Lembaga</text><text x=\"280\" y=\"76\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">Total Anggaran (Rp)</text><text x=\"455\" y=\"76\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">Jumlah Peserta</text><line x1=\"185\" y1=\"56\" x2=\"185\" y2=\"236\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><line x1=\"375\" y1=\"56\" x2=\"375\" y2=\"236\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><rect x=\"14\" y=\"86\" width=\"532\" height=\"30\" fill=\"#ffffff\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"100\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">Lembaga A</text><text x=\"280\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#334155\">18.000.000</text><text x=\"455\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#334155\">30 orang</text><rect x=\"14\" y=\"116\" width=\"532\" height=\"30\" fill=\"#f8fafc\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"100\" y=\"136\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">Lembaga B</text><text x=\"280\" y=\"136\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#334155\">24.000.000</text><text x=\"455\" y=\"136\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#334155\">48 orang</text><rect x=\"14\" y=\"146\" width=\"532\" height=\"30\" fill=\"#ffffff\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"100\" y=\"166\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">Lembaga C</text><text x=\"280\" y=\"166\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#334155\">22.000.000</text><text x=\"455\" y=\"166\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#334155\">40 orang</text><rect x=\"14\" y=\"176\" width=\"532\" height=\"30\" fill=\"#f8fafc\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"100\" y=\"196\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">Lembaga D</text><text x=\"280\" y=\"196\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#334155\">27.000.000</text><text x=\"455\" y=\"196\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#334155\">45 orang</text><rect x=\"14\" y=\"206\" width=\"532\" height=\"30\" fill=\"#ffffff\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"100\" y=\"226\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">Lembaga E</text><text x=\"280\" y=\"226\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#334155\">15.600.000</text><text x=\"455\" y=\"226\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#334155\">30 orang</text></svg>"
     },
     {
@@ -646,8 +602,7 @@
         "C": "641.000",
         "D": "642.000",
         "E": "644.000"
-      },
-      "kunci": "B"
+      }
     },
     {
       "topik": "Numerik - Soal Cerita HOTS (Proyek dengan Pengurangan Pekerja Sementara)",
@@ -659,7 +614,6 @@
         "D": "21 pekerja",
         "E": "24 pekerja"
       },
-      "kunci": "D",
       "no": 46,
       "subtes": "TIU"
     },
@@ -673,7 +627,6 @@
         "D": "10 menit",
         "E": "18 menit"
       },
-      "kunci": "A",
       "no": 47,
       "subtes": "TIU"
     },
@@ -688,8 +641,7 @@
         "C": "Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.",
         "D": "DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.",
         "E": "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA juga cukup."
-      },
-      "kunci": "B"
+      }
     },
     {
       "subtes": "TIU",
@@ -702,7 +654,6 @@
         "D": "Rp135.000",
         "E": "Rp120.000"
       },
-      "kunci": "E",
       "no": 49
     },
     {
@@ -716,7 +667,6 @@
         "D": "R < P < Q.",
         "E": "R < Q < P."
       },
-      "kunci": "D",
       "no": 50,
       "svg": "<svg viewBox=\"0 0 510 80\" class=\"w-full max-w-lg mx-auto rounded-xl border border-slate-200 bg-white shadow-xs\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"170\" height=\"30\" fill=\"#eff6ff\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><rect x=\"170\" y=\"0\" width=\"170\" height=\"30\" fill=\"#eff6ff\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><rect x=\"340\" y=\"0\" width=\"170\" height=\"30\" fill=\"#eff6ff\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"85\" y=\"20\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"14\" font-weight=\"800\" font-family=\"sans-serif\">P</text><text x=\"255\" y=\"20\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"14\" font-weight=\"800\" font-family=\"sans-serif\">Q</text><text x=\"425\" y=\"20\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"14\" font-weight=\"800\" font-family=\"sans-serif\">R</text><rect x=\"0\" y=\"30\" width=\"170\" height=\"50\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><rect x=\"170\" y=\"30\" width=\"170\" height=\"50\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><rect x=\"340\" y=\"30\" width=\"170\" height=\"50\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"85\" y=\"60\" text-anchor=\"middle\" fill=\"#0f172a\" font-size=\"14\" font-weight=\"700\" font-family=\"sans-serif\">x</text><text x=\"255\" y=\"60\" text-anchor=\"middle\" fill=\"#0f172a\" font-size=\"14\" font-weight=\"700\" font-family=\"sans-serif\">1 / x</text><text x=\"425\" y=\"60\" text-anchor=\"middle\" fill=\"#0f172a\" font-size=\"14\" font-weight=\"700\" font-family=\"sans-serif\">x²</text></svg>"
     },
@@ -731,7 +681,6 @@
         "D": "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.",
         "E": "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) saja tidak cukup."
       },
-      "kunci": "B",
       "no": 51
     },
     {
@@ -745,8 +694,7 @@
         "C": "R < P < Q",
         "D": "R < Q < P",
         "E": "Q < P < R"
-      },
-      "kunci": "D"
+      }
     },
     {
       "topik": "Numerik - Soal Cerita HOTS (Perbandingan Umur Dua Titik Waktu)",
@@ -758,7 +706,6 @@
         "D": "33 tahun",
         "E": "35 tahun"
       },
-      "kunci": "D",
       "no": 53,
       "subtes": "TIU"
     },
@@ -773,14 +720,13 @@
         "D": "DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan saja tidak cukup.",
         "E": "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) saja tidak cukup."
       },
-      "kunci": "E",
       "no": 54
     },
     {
       "subtes": "TIU",
       "topik": "Numerik - Deret Angka Bentuk Tabel Loncat [TREN 2026]",
       "soal": "Sebuah barisan aritmetika disajikan sebagian pada tabel berikut. Berapakah nilai pada urutan ke-15?",
-      "svg": "<svg viewBox=\"0 0 460 82\" class=\"w-full max-w-md mx-auto rounded-xl border border-slate-200 bg-white shadow-xs\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"120\" height=\"40\" fill=\"#f1f5f9\" stroke=\"#cbd5e1\"/><text x=\"60\" y=\"25\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"12\" font-weight=\"800\" font-family=\"sans-serif\">Urutan ke- (n)</text><rect x=\"120\" y=\"0\" width=\"85\" height=\"40\" fill=\"#f8fafc\" stroke=\"#cbd5e1\"/><text x=\"162\" y=\"25\" text-anchor=\"middle\" fill=\"#0f172a\" font-size=\"14\" font-weight=\"800\" font-family=\"sans-serif\">2</text><rect x=\"205\" y=\"0\" width=\"85\" height=\"40\" fill=\"#f8fafc\" stroke=\"#cbd5e1\"/><text x=\"247\" y=\"25\" text-anchor=\"middle\" fill=\"#0f172a\" font-size=\"14\" font-weight=\"800\" font-family=\"sans-serif\">5</text><rect x=\"290\" y=\"0\" width=\"85\" height=\"40\" fill=\"#f8fafc\" stroke=\"#cbd5e1\"/><text x=\"332\" y=\"25\" text-anchor=\"middle\" fill=\"#0f172a\" font-size=\"14\" font-weight=\"800\" font-family=\"sans-serif\">8</text><rect x=\"375\" y=\"0\" width=\"85\" height=\"40\" fill=\"#eff6ff\" stroke=\"#2563eb\"/><text x=\"417\" y=\"25\" text-anchor=\"middle\" fill=\"#1d4ed8\" font-size=\"14\" font-weight=\"800\" font-family=\"sans-serif\">15</text><rect x=\"0\" y=\"40\" width=\"120\" height=\"42\" fill=\"#f1f5f9\" stroke=\"#cbd5e1\"/><text x=\"60\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"12\" font-weight=\"800\" font-family=\"sans-serif\">Nilai (Uₙ)</text><rect x=\"120\" y=\"40\" width=\"85\" height=\"42\" fill=\"#ffffff\" stroke=\"#cbd5e1\"/><text x=\"162\" y=\"66\" text-anchor=\"middle\" fill=\"#0f172a\" font-size=\"14\" font-weight=\"700\" font-family=\"sans-serif\">11</text><rect x=\"205\" y=\"40\" width=\"85\" height=\"42\" fill=\"#ffffff\" stroke=\"#cbd5e1\"/><text x=\"247\" y=\"66\" text-anchor=\"middle\" fill=\"#0f172a\" font-size=\"14\" font-weight=\"700\" font-family=\"sans-serif\">23</text><rect x=\"290\" y=\"40\" width=\"85\" height=\"42\" fill=\"#ffffff\" stroke=\"#cbd5e1\"/><text x=\"332\" y=\"66\" text-anchor=\"middle\" fill=\"#0f172a\" font-size=\"14\" font-weight=\"700\" font-family=\"sans-serif\">35</text><rect x=\"375\" y=\"40\" width=\"85\" height=\"42\" fill=\"#dbeafe\" stroke=\"#2563eb\"/><text x=\"417\" y=\"67\" text-anchor=\"middle\" fill=\"#1d4ed8\" font-size=\"18\" font-weight=\"800\" font-family=\"sans-serif\">?</text></svg>",
+      "svg": "<svg viewBox=\"0 0 480 82\" class=\"w-full max-w-lg mx-auto rounded-xl border border-slate-200 bg-white shadow-xs\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"140\" height=\"40\" fill=\"#f1f5f9\" stroke=\"#cbd5e1\"/><text x=\"70\" y=\"25\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"12\" font-weight=\"800\" font-family=\"sans-serif\">Urutan ke- (n)</text><rect x=\"140\" y=\"0\" width=\"85\" height=\"40\" fill=\"#f8fafc\" stroke=\"#cbd5e1\"/><text x=\"182.5\" y=\"25\" text-anchor=\"middle\" fill=\"#0f172a\" font-size=\"14\" font-weight=\"800\" font-family=\"sans-serif\">2</text><rect x=\"225\" y=\"0\" width=\"85\" height=\"40\" fill=\"#f8fafc\" stroke=\"#cbd5e1\"/><text x=\"267.5\" y=\"25\" text-anchor=\"middle\" fill=\"#0f172a\" font-size=\"14\" font-weight=\"800\" font-family=\"sans-serif\">5</text><rect x=\"310\" y=\"0\" width=\"85\" height=\"40\" fill=\"#f8fafc\" stroke=\"#cbd5e1\"/><text x=\"352.5\" y=\"25\" text-anchor=\"middle\" fill=\"#0f172a\" font-size=\"14\" font-weight=\"800\" font-family=\"sans-serif\">8</text><rect x=\"395\" y=\"0\" width=\"85\" height=\"40\" fill=\"#eff6ff\" stroke=\"#2563eb\"/><text x=\"437.5\" y=\"25\" text-anchor=\"middle\" fill=\"#1d4ed8\" font-size=\"14\" font-weight=\"800\" font-family=\"sans-serif\">15</text><rect x=\"0\" y=\"40\" width=\"140\" height=\"42\" fill=\"#f1f5f9\" stroke=\"#cbd5e1\"/><text x=\"70\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"12\" font-weight=\"800\" font-family=\"sans-serif\">Nilai (Uₙ)</text><rect x=\"140\" y=\"40\" width=\"85\" height=\"42\" fill=\"#ffffff\" stroke=\"#cbd5e1\"/><text x=\"182.5\" y=\"66\" text-anchor=\"middle\" fill=\"#0f172a\" font-size=\"14\" font-weight=\"700\" font-family=\"sans-serif\">11</text><rect x=\"225\" y=\"40\" width=\"85\" height=\"42\" fill=\"#ffffff\" stroke=\"#cbd5e1\"/><text x=\"267.5\" y=\"66\" text-anchor=\"middle\" fill=\"#0f172a\" font-size=\"14\" font-weight=\"700\" font-family=\"sans-serif\">23</text><rect x=\"310\" y=\"40\" width=\"85\" height=\"42\" fill=\"#ffffff\" stroke=\"#cbd5e1\"/><text x=\"352.5\" y=\"66\" text-anchor=\"middle\" fill=\"#0f172a\" font-size=\"14\" font-weight=\"700\" font-family=\"sans-serif\">35</text><rect x=\"395\" y=\"40\" width=\"85\" height=\"42\" fill=\"#dbeafe\" stroke=\"#2563eb\"/><text x=\"437.5\" y=\"67\" text-anchor=\"middle\" fill=\"#1d4ed8\" font-size=\"18\" font-weight=\"800\" font-family=\"sans-serif\">?</text></svg>",
       "opsi": {
         "A": "59",
         "B": "63",
@@ -788,7 +734,6 @@
         "D": "71",
         "E": "67"
       },
-      "kunci": "B",
       "no": 55
     },
     {
@@ -803,7 +748,6 @@
         "D": "Segitiga hitam pekat menghadap ke kanan dengan 4 titik biru di bawahnya.",
         "E": "Segitiga putih menghadap ke kiri dengan 3 titik biru di sebelah kirinya."
       },
-      "kunci": "A",
       "no": 56,
       "opsi_svg": {
         "A": "<svg viewBox=\"0 0 110 110\" class=\"w-full h-auto rounded-lg border border-slate-200 bg-white\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"18,55 66,28 66,82\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"3\"/><circle cx=\"86\" cy=\"25\" r=\"5\" fill=\"#2563eb\"/><circle cx=\"86\" cy=\"45\" r=\"5\" fill=\"#2563eb\"/><circle cx=\"86\" cy=\"65\" r=\"5\" fill=\"#2563eb\"/><circle cx=\"86\" cy=\"85\" r=\"5\" fill=\"#2563eb\"/></svg>",
@@ -824,7 +768,6 @@
         "D": "Segi enam (6 sisi) dengan titik hitam di sisi ATAS dalamnya.",
         "E": "Segi lima (5 sisi) dengan titik hitam di sisi KIRI dalamnya."
       },
-      "kunci": "C",
       "no": 57,
       "subtes": "TIU",
       "opsi_svg": {
@@ -848,7 +791,6 @@
         "D": "Segitiga hitam dengan titik putih di bagian atas.",
         "E": "Persegi hitam pekat dengan titik putih di tengah."
       },
-      "kunci": "A",
       "opsi_svg": {
         "A": "<svg viewBox=\"0 0 110 110\" class=\"w-full h-auto rounded-lg border border-slate-200 bg-white\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"55,20 88,55 55,90 22,55\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"3\"/><circle cx=\"55\" cy=\"72\" r=\"5\" fill=\"#ffffff\"/></svg>",
         "B": "<svg viewBox=\"0 0 110 110\" class=\"w-full h-auto rounded-lg border border-slate-200 bg-white\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"55,20 88,55 55,90 22,55\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"3\"/><circle cx=\"55\" cy=\"38\" r=\"5\" fill=\"#0f172a\"/></svg>",
@@ -869,7 +811,6 @@
         "D": "Tiga persegi hitam berjejer",
         "E": "Tiga segitiga oranye berjejer"
       },
-      "kunci": "D",
       "no": 59,
       "opsi_svg": {
         "A": "<svg viewBox=\"0 0 110 110\" class=\"w-full h-auto rounded-lg border border-slate-200 bg-white\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"42\" y=\"42\" width=\"26\" height=\"26\" fill=\"#0f172a\"/></svg>",
@@ -892,7 +833,6 @@
         "D": "Tiang vertikal di sebelah kiri, lengan mengarah ke kanan, dan titik merah di kanan bawah.",
         "E": "Tiang vertikal di sebelah kanan, lengan mengarah ke kiri, dan titik merah di kiri bawah."
       },
-      "kunci": "E",
       "opsi_svg": {
         "A": "<svg viewBox=\"0 0 110 110\" class=\"w-full h-auto rounded-lg border border-slate-200 bg-white\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M55,25 L85,25 M55,25 L55,85 M55,55 L78,55\" stroke=\"#0f172a\" stroke-width=\"7\" stroke-linecap=\"round\" fill=\"none\"/><circle cx=\"80\" cy=\"78\" r=\"6\" fill=\"#dc2626\"/></svg>",
         "B": "<svg viewBox=\"0 0 110 110\" class=\"w-full h-auto rounded-lg border border-slate-200 bg-white\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M72,25 L32,25 M72,25 L72,85 M72,55 L42,55\" stroke=\"#0f172a\" stroke-width=\"7\" stroke-linecap=\"round\" fill=\"none\"/><circle cx=\"90\" cy=\"28\" r=\"6\" fill=\"#dc2626\"/></svg>",
@@ -914,7 +854,6 @@
         "D": "Kotak hitam di kiri bawah, lingkaran biru di kiri atas.",
         "E": "Kotak hitam di kiri atas, lingkaran biru di kanan bawah."
       },
-      "kunci": "A",
       "opsi_svg": {
         "A": "<svg viewBox=\"0 0 110 110\" class=\"w-full h-auto rounded-lg border border-slate-200 bg-white\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"20\" width=\"70\" height=\"70\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2\"/><line x1=\"55\" y1=\"20\" x2=\"55\" y2=\"90\" stroke=\"#cbd5e1\" stroke-width=\"2\"/><line x1=\"20\" y1=\"55\" x2=\"90\" y2=\"55\" stroke=\"#cbd5e1\" stroke-width=\"2\"/><rect x=\"26\" y=\"61\" width=\"22\" height=\"22\" fill=\"#0f172a\"/><circle cx=\"72\" cy=\"37\" r=\"9\" fill=\"#2563eb\"/></svg>",
         "B": "<svg viewBox=\"0 0 110 110\" class=\"w-full h-auto rounded-lg border border-slate-200 bg-white\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"20\" width=\"70\" height=\"70\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2\"/><line x1=\"55\" y1=\"20\" x2=\"55\" y2=\"90\" stroke=\"#cbd5e1\" stroke-width=\"2\"/><line x1=\"20\" y1=\"55\" x2=\"90\" y2=\"55\" stroke=\"#cbd5e1\" stroke-width=\"2\"/><rect x=\"61\" y=\"61\" width=\"22\" height=\"22\" fill=\"#0f172a\"/><circle cx=\"72\" cy=\"72\" r=\"7\" fill=\"#2563eb\" stroke=\"#ffffff\" stroke-width=\"2\"/></svg>",
@@ -935,7 +874,6 @@
         "D": "Garis horizontal mendatar di tengah.",
         "E": "Satu garis vertikal tegak di tengah tanpa segitiga."
       },
-      "kunci": "E",
       "no": 62,
       "opsi_svg": {
         "A": "<svg viewBox=\"0 0 110 110\" class=\"w-full h-auto rounded-lg border border-slate-200 bg-white\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"55,20 88,85 22,85\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"4\"/></svg>",
@@ -958,7 +896,6 @@
         "D": "Segitiga kosong tanpa titik biru.",
         "E": "Hanya lingkaran biru kecil tanpa segitiga."
       },
-      "kunci": "B",
       "opsi_svg": {
         "A": "<svg viewBox=\"0 0 110 110\" class=\"w-full h-auto rounded-lg border border-slate-200 bg-white\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"25\" y=\"25\" width=\"60\" height=\"60\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"3\"/><circle cx=\"55\" cy=\"55\" r=\"20\" fill=\"#2563eb\"/></svg>",
         "B": "<svg viewBox=\"0 0 110 110\" class=\"w-full h-auto rounded-lg border border-slate-200 bg-white\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"55,20 88,85 22,85\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"3\"/><circle cx=\"55\" cy=\"63\" r=\"10\" fill=\"#2563eb\"/></svg>",
@@ -980,7 +917,6 @@
         "D": "Panah putih menghadap kanan atas (45°) dengan 3 titik biru",
         "E": "Panah putih menghadap lurus ke kanan (90°) dengan 4 titik biru"
       },
-      "kunci": "C",
       "opsi_svg": {
         "A": "<svg viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-20 h-20 mx-auto\"><rect x=\"3\" y=\"3\" width=\"94\" height=\"94\" rx=\"8\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"2\"/><g transform=\"rotate(45 50 44)\"><polygon points=\"50,14 68,40 57,40 57,68 43,68 43,40 32,40\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/></g><circle cx=\"26\" cy=\"86\" r=\"4\" fill=\"#2563eb\"/><circle cx=\"42\" cy=\"86\" r=\"4\" fill=\"#2563eb\"/><circle cx=\"58\" cy=\"86\" r=\"4\" fill=\"#2563eb\"/><circle cx=\"74\" cy=\"86\" r=\"4\" fill=\"#2563eb\"/></svg>",
         "B": "<svg viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-20 h-20 mx-auto\"><rect x=\"3\" y=\"3\" width=\"94\" height=\"94\" rx=\"8\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"2\"/><g transform=\"rotate(315 50 44)\"><polygon points=\"50,14 68,40 57,40 57,68 43,68 43,40 32,40\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/></g><circle cx=\"26\" cy=\"86\" r=\"4\" fill=\"#2563eb\"/><circle cx=\"42\" cy=\"86\" r=\"4\" fill=\"#2563eb\"/><circle cx=\"58\" cy=\"86\" r=\"4\" fill=\"#2563eb\"/><circle cx=\"74\" cy=\"86\" r=\"4\" fill=\"#2563eb\"/></svg>",
@@ -1002,7 +938,6 @@
         "D": "Belah ketupat putih di luar dengan persegi kecil hitam di dalam",
         "E": "Belah ketupat putih di luar dengan lingkaran kecil hitam di dalam"
       },
-      "kunci": "D",
       "opsi_svg": {
         "A": "<svg viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-20 h-20 mx-auto\"><rect x=\"3\" y=\"3\" width=\"94\" height=\"94\" rx=\"8\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"2\"/><polygon points=\"50,18 82,50 50,82 18,50\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"2.2\"/><rect x=\"36\" y=\"36\" width=\"28\" height=\"28\" fill=\"#2563eb\" stroke=\"#0f172a\" stroke-width=\"2.2\"/></svg>",
         "B": "<svg viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-20 h-20 mx-auto\"><rect x=\"3\" y=\"3\" width=\"94\" height=\"94\" rx=\"8\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"2\"/><rect x=\"18\" y=\"18\" width=\"64\" height=\"64\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"2.2\"/><polygon points=\"50,36 64,50 50,64 36,50\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"2.2\"/></svg>",
@@ -1022,14 +957,6 @@
         "C": "Meminta ibu tersebut menunggu di ruang ramah anak hingga antrean reguler mereda agar tidak memicu protes warga yang datang sejak pagi.",
         "D": "Mengarahkan ibu tersebut ke meja pengaduan agar dibuatkan nomor antrean khusus sehingga tercatat rapi dalam sistem pemantauan harian.",
         "E": "Memproses berkas ibu tersebut di sela pergantian antrean sambil meminta rekan loket sebelah mempercepat layanan pemohon reguler."
-      },
-      "kunci": "B",
-      "skor_opsi": {
-        "A": 1,
-        "B": 5,
-        "C": 2,
-        "D": 3,
-        "E": 4
       }
     },
     {
@@ -1043,14 +970,6 @@
         "C": "Menjelaskan kondisi gangguan server kepada pemohon lalu mendata nomor kontak warga dari wilayah jauh agar segera dihubungi saat pulih.",
         "D": "Mengumumkan estimasi gangguan, tetap memverifikasi berkas fisik, dan menawarkan kirim dokumen digital atau kurir resmi.",
         "E": "Menutup sementara loket penerimaan berkas hingga jaringan server pulih total agar tidak terjadi penumpukan dokumen fisik rawan tercecer."
-      },
-      "kunci": "D",
-      "skor_opsi": {
-        "A": 3,
-        "B": 2,
-        "C": 4,
-        "D": 5,
-        "E": 1
       }
     },
     {
@@ -1064,14 +983,6 @@
         "C": "Menghubungi pemohon secara sopan lewat kanal resmi instansi untuk menjelaskan kekurangan berkasnya dan memandunya melengkapi syarat.",
         "D": "Memberikan penjelasan singkat di kolom komentar unggahan video viral tersebut memakai bahasa formal agar warganet memahami aturannya.",
         "E": "Membiarkan unggahan tersebut mereda sendiri karena petugas sudah bekerja sesuai prosedur dan bukti berkas lengkap terekam di sistem."
-      },
-      "kunci": "A",
-      "skor_opsi": {
-        "A": 5,
-        "B": 3,
-        "C": 4,
-        "D": 2,
-        "E": 1
       }
     },
     {
@@ -1085,14 +996,6 @@
         "C": "Mengusulkan kepada atasan untuk segera memperbaiki sistem lalu menghubungi langsung 3% warga terdampak secara personal tanpa menunda.",
         "D": "Menyiapkan data rinci seluruh pendaftar yang terlewat lalu menanyakan mekanisme koreksi resmi ke tim inspektorat sebelum melangkah.",
         "E": "Mengikuti arahan atasan memprioritaskan 3% warga tersebut pada tahap kedua bulan depan sambil memastikan sistem kalkulasi diperbaiki."
-      },
-      "kunci": "A",
-      "skor_opsi": {
-        "A": 5,
-        "B": 1,
-        "C": 4,
-        "D": 3,
-        "E": 2
       }
     },
     {
@@ -1106,14 +1009,6 @@
         "C": "Mencoba menenangkan pemohon dengan suara rendah dan menawarkan air minum sebelum memintanya menjelaskan kronologi masalah secara runtut.",
         "D": "Menjelaskan tegas bahwa keterlambatan terjadi di bagian lain bukan di loket Anda agar warga sekitar memahami duduk perkara sebenarnya.",
         "E": "Tetap tenang menyimak keluhannya, mengajaknya ke ruang konsultasi menelusuri hambatan, dan mendampingi hingga tuntas."
-      },
-      "kunci": "E",
-      "skor_opsi": {
-        "A": 4,
-        "B": 2,
-        "C": 3,
-        "D": 1,
-        "E": 5
       }
     },
     {
@@ -1127,14 +1022,6 @@
         "C": "Menyusun lembar panduan pengisian formulir berbahasa sederhana untuk diletakkan di setiap meja tunggu agar pemohon lebih mudah paham.",
         "D": "Mengusulkan penyederhanaan bahasa formulir, menambah contoh pengisian visual, dan mengujicobakannya bersama warga.",
         "E": "Mencatat seluruh masukan survei tersebut sebagai bahan laporan evaluasi tahunan untuk dibahas bersama tim penyusun standar prosedur."
-      },
-      "kunci": "D",
-      "skor_opsi": {
-        "A": 1,
-        "B": 2,
-        "C": 4,
-        "D": 5,
-        "E": 3
       }
     },
     {
@@ -1148,14 +1035,6 @@
         "C": "Tetap menerima dan menyelesaikan verifikasi berkasnya hingga tuntas secara tertib meski melewati jam tutup beberapa menit.",
         "D": "Memeriksa kelengkapan berkasnya secara cepat lalu meminta izin atasan terlebih dahulu apakah diperbolehkan memproses melewati jam loket.",
         "E": "Menerima berkas fisiknya lebih dahulu sebagai tanda masuk sebelum batas waktu, lalu menyelesaikan input datanya pada awal jam kerja esok pagi."
-      },
-      "kunci": "C",
-      "skor_opsi": {
-        "A": 2,
-        "B": 1,
-        "C": 5,
-        "D": 3,
-        "E": 4
       }
     },
     {
@@ -1169,14 +1048,6 @@
         "C": "Menolak seluruh permintaan data tersebut secara langsung karena seluruh informasi penerima bantuan sosial merupakan dokumen internal.",
         "D": "Meminta jurnalis menandatangani surat pernyataan tidak menyalahgunakan kontak warga sebelum memberikan sebagian data pribadi penerima.",
         "E": "Menyediakan data agregat terbuka sesuai UU KIP dan menjelaskan santun bahwa data pribadi warga dikecualikan."
-      },
-      "kunci": "E",
-      "skor_opsi": {
-        "A": 4,
-        "B": 3,
-        "C": 2,
-        "D": 1,
-        "E": 5
       }
     },
     {
@@ -1190,14 +1061,6 @@
         "C": "Meminta pimpinan rapat menengahi perdebatan dengan merujuk langsung pada dokumen peraturan daerah tentang pembagian urusan pemerintahan.",
         "D": "Menyarankan rapat ditunda hingga kedua pimpinan dinas terkait mencapai kesepakatan tertulis terlebih dahulu supaya pembahasan lebih efektif.",
         "E": "Mengusulkan pemetaan titik kewenangan di peta kerja dan menawarkan skema berbagi peran agar penanganan tetap jalan."
-      },
-      "kunci": "E",
-      "skor_opsi": {
-        "A": 2,
-        "B": 3,
-        "C": 4,
-        "D": 1,
-        "E": 5
       }
     },
     {
@@ -1211,14 +1074,6 @@
         "C": "Mengirimkan pesan pengingat sopan dengan melampirkan templat tabel sederhana agar rekan divisi keuangan tinggal mengisi angka utamanya.",
         "D": "Menggunakan data perkiraan sementara dari laporan triwulan lalu sambil memberi catatan kaki bahwa angka final masih menunggu konfirmasi.",
         "E": "Menunggu hingga sore hari sebelum mengirim surat dinas resmi karena divisi keuangan kemungkinan sedang sibuk menyelesaikan tutup buku."
-      },
-      "kunci": "B",
-      "skor_opsi": {
-        "A": 3,
-        "B": 5,
-        "C": 4,
-        "D": 2,
-        "E": 1
       }
     },
     {
@@ -1232,14 +1087,6 @@
         "C": "Memfokuskan pelatihan hanya pada beberapa desa terdekat dulu agar anggaran yang tersedia cukup tanpa melibatkan banyak pihak eksternal.",
         "D": "Mengajukan proposal permohonan dukungan sponsor operasional kepada beberapa perusahaan swasta sekitar sesuai tata kelola instansi.",
         "E": "Mengalihkan seluruh kegiatan menjadi unggahan modul panduan di situs web instansi agar hemat biaya tanpa pertemuan tatap muka."
-      },
-      "kunci": "A",
-      "skor_opsi": {
-        "A": 5,
-        "B": 4,
-        "C": 2,
-        "D": 3,
-        "E": 1
       }
     },
     {
@@ -1253,14 +1100,6 @@
         "C": "Mengusulkan alur hibrida: ringkasan rapat diunggah rutin ke aplikasi sambil mendampingi rekan senior memahami fitur dasar.",
         "D": "Menjadi penghubung informal yang merangkum hasil diskusi rekan senior ke papan tugas daring agar semua anggota melihat progres sama.",
         "E": "Mengikuti metode rekan senior saat berdiskusi dengannya dan memakai aplikasi daring saat bersama rekan junior agar sama-sama nyaman."
-      },
-      "kunci": "C",
-      "skor_opsi": {
-        "A": 1,
-        "B": 3,
-        "C": 5,
-        "D": 4,
-        "E": 2
       }
     },
     {
@@ -1274,14 +1113,6 @@
         "C": "Menyusun dokumen evaluasi internal tentang kinerja masing-masing mitra selama proyek berlangsung sebagai bahan pertimbangan tahun depan.",
         "D": "Menyimpan seluruh kontak mitra di direktori kerja unit lalu sesekali menyapa mereka pada momen hari besar atau pembaruan kebijakan.",
         "E": "Mengirim apresiasi resmi, berbagi laporan dampak akhir, dan menjaga komunikasi berkala lewat forum praktik baik."
-      },
-      "kunci": "E",
-      "skor_opsi": {
-        "A": 1,
-        "B": 3,
-        "C": 2,
-        "D": 4,
-        "E": 5
       }
     },
     {
@@ -1295,14 +1126,6 @@
         "C": "Menyetujui pencantuman logo mitra dengan ukuran lebih kecil di bagian belakang materi tanpa mengubah susunan naskah perjanjian utama.",
         "D": "Menjelaskan batasan aturan tata kelola secara elegan lalu menawarkan alternatif pengakuan kontribusi mitra yang proporsional.",
         "E": "Mengusulkan agar klausul publikasi dibahas pada tahap akhir saja supaya penyusunan substansi teknis pelatihan tidak ikut terhambat."
-      },
-      "kunci": "D",
-      "skor_opsi": {
-        "A": 4,
-        "B": 1,
-        "C": 2,
-        "D": 5,
-        "E": 3
       }
     },
     {
@@ -1316,14 +1139,6 @@
         "C": "Mengikuti sepenuhnya seluruh cara kerja yang sudah berjalan di unit baru agar tidak dianggap menggurui rekan kerja yang lebih lama bertugas.",
         "D": "Menerapkan sistem pelacakan tersebut pada porsi pekerjaan pribadi Anda dulu agar rekan lain melihat manfaatnya nyata sebelum diusulkan.",
         "E": "Mempelajari dulu konteks unit baru, berdiskusi santun menyelaraskan kebutuhan, lalu menawarkan uji coba kecil."
-      },
-      "kunci": "E",
-      "skor_opsi": {
-        "A": 4,
-        "B": 2,
-        "C": 1,
-        "D": 3,
-        "E": 5
       }
     },
     {
@@ -1337,14 +1152,6 @@
         "C": "Menghentikan sementara pengukuran, menemui tokoh adat dan warga secara santun, lalu menyepakati batas lewat musyawarah.",
         "D": "Tetap melanjutkan pengukuran pada bagian lahan milik pemerintah yang tidak bersinggungan dengan area warga sambil menunggu suasana kondusif.",
         "E": "Meminta kepala desa setempat menjelaskan manfaat proyek kepada warga agar pengukuran lahan dapat segera dilanjutkan sesuai jadwal kontrak."
-      },
-      "kunci": "C",
-      "skor_opsi": {
-        "A": 1,
-        "B": 3,
-        "C": 5,
-        "D": 2,
-        "E": 4
       }
     },
     {
@@ -1358,14 +1165,6 @@
         "C": "Menghibur rekan kerja baru tersebut secara pribadi seusai makan siang dan meyakinkannya bahwa rekan kantor tidak bermaksud buruk.",
         "D": "Tidak ikut campur karena menganggap hal tersebut sekadar candaan ringan antar-rekan kerja yang biasa terjadi pada jam istirahat.",
         "E": "Tersenyum tipis dan segera mengganti topik pembicaraan ke urusan pekerjaan kantor agar suasana canggung cepat berlalu begitu saja."
-      },
-      "kunci": "B",
-      "skor_opsi": {
-        "A": 4,
-        "B": 5,
-        "C": 3,
-        "D": 1,
-        "E": 2
       }
     },
     {
@@ -1379,14 +1178,6 @@
         "C": "Berkonsultasi dengan pegawai yang merayakan hari raya untuk mencari opsi waktu alternatif atau fleksibilitas kehadiran daring bila sulit digeser.",
         "D": "Mengusulkan penyesuaian jadwal rapat kerja ke hari lain agar seluruh pegawai dapat hadir tanpa mengganggu target.",
         "E": "Melakukan pemungutan suara di grup pegawai untuk menentukan apakah jadwal rapat perlu digeser atau tetap mengikuti pilihan mayoritas."
-      },
-      "kunci": "D",
-      "skor_opsi": {
-        "A": 3,
-        "B": 1,
-        "C": 4,
-        "D": 5,
-        "E": 2
       }
     },
     {
@@ -1400,14 +1191,6 @@
         "C": "Meminta pemohon lansia datang didampingi anggota keluarga lebih muda agar proses komunikasi dan pengisian berkas berjalan lancar.",
         "D": "Selalu meminta bantuan rekan kerja putra daerah menjadi penerjemah setiap kali melayani warga lanjut usia agar tidak salah informasi.",
         "E": "Mempelajari kosakata dasar pelayanan berbahasa daerah dan mengusulkan media informasi dwibahasa bersama rekan lokal."
-      },
-      "kunci": "E",
-      "skor_opsi": {
-        "A": 1,
-        "B": 3,
-        "C": 2,
-        "D": 4,
-        "E": 5
       }
     },
     {
@@ -1421,14 +1204,6 @@
         "C": "Membagi jadwal bakti sosial menjadi dua hari terpisah di masing-masing wilayah meski berisiko mengurangi kuota layanan per harinya.",
         "D": "Memfasilitasi pertemuan perwakilan kedua kelompok, memaparkan kriteria objektif, dan merancang titik layanan adil.",
         "E": "Memilih fasilitas umum tepat di titik tengah kedua wilayah tersebut lalu mengundang kedua tokoh masyarakat dalam pembukaan acara."
-      },
-      "kunci": "D",
-      "skor_opsi": {
-        "A": 3,
-        "B": 1,
-        "C": 2,
-        "D": 5,
-        "E": 4
       }
     },
     {
@@ -1442,14 +1217,6 @@
         "C": "Mengingatkan seluruh pegawai tentang ketentuan jam kerja ASN secara persuasif dalam apel pagi sambil mengapresiasi semangat gotong royong.",
         "D": "Memberikan toleransi keterlambatan setengah jam setiap Jumat pagi asalkan pegawai bersedia menggantinya menambah jam kerja sore hari.",
         "E": "Ikut serta dalam kegiatan gotong royong kampung tersebut bersama pegawai pada jam kerja sebagai wujud kedekatan instansi dengan warga."
-      },
-      "kunci": "A",
-      "skor_opsi": {
-        "A": 5,
-        "B": 2,
-        "C": 4,
-        "D": 3,
-        "E": 1
       }
     },
     {
@@ -1463,14 +1230,6 @@
         "C": "Menyampaikan secara pribadi kepada rekan tersebut agar sedikit menurunkan intonasi suaranya supaya gagasannya lebih mudah diterima tim.",
         "D": "Menjelaskan kepada rekan lain seusai rapat bahwa gaya bicara lugas tersebut karakter budaya yang wajar dan bukan bermaksud menyerang.",
         "E": "Memahami perbedaan budaya komunikasi itu, membangun kesepakatan umpan balik tim, dan fokus pada substansi."
-      },
-      "kunci": "E",
-      "skor_opsi": {
-        "A": 2,
-        "B": 1,
-        "C": 3,
-        "D": 4,
-        "E": 5
       }
     },
     {
@@ -1484,14 +1243,6 @@
         "C": "Menyarankan rekan hanya memanfaatkan AI untuk merapikan struktur bahasa umum tanpa mengunggah dokumen mentah sebelum ada aturan resmi.",
         "D": "Tetap menyusun analisis kebijakan secara manual sendiri tanpa memakai AI agar data yang Anda kelola aman dari risiko kebocoran.",
         "E": "Ikut memanfaatkan AI generatif untuk draf awal namun segera menghapus riwayat percakapan setelah selesai agar data tidak tersimpan."
-      },
-      "kunci": "B",
-      "skor_opsi": {
-        "A": 3,
-        "B": 5,
-        "C": 4,
-        "D": 2,
-        "E": 1
       }
     },
     {
@@ -1505,14 +1256,6 @@
         "C": "Melakukan koreksi manual pada bagian ringkasan yang keliru secepatnya lalu menambah catatan kaki metodologi penyesuaian data bagi peserta.",
         "D": "Memverifikasi klaster aspirasi adat secara terfokus, memperbaiki draf sebelum rapat, dan lapor celah algoritma ke TI.",
         "E": "Menghubungi tim TI agar segera memperbaiki parameter pembacaan kata kunci pada sistem AI sebelum ringkasan dipakai rapat hari ini."
-      },
-      "kunci": "D",
-      "skor_opsi": {
-        "A": 1,
-        "B": 3,
-        "C": 4,
-        "D": 5,
-        "E": 2
       }
     },
     {
@@ -1526,14 +1269,6 @@
         "C": "Membalas surel pengirim untuk menanyakan identitas resmi dan nomor surat edaran yang menjadi dasar permintaan pembaruan kata sandi.",
         "D": "Memeriksa terlebih dahulu apakah ada pengumuman serupa di portal resmi kepegawaian sebelum memutuskan untuk mengabaikan surel tersebut.",
         "E": "Menghapus surel tersebut segera dan meneruskan tangkapan layar alamat pengirimnya ke grup kantor agar rekan-rekan lain lebih berhati-hati."
-      },
-      "kunci": "B",
-      "skor_opsi": {
-        "A": 1,
-        "B": 5,
-        "C": 2,
-        "D": 3,
-        "E": 4
       }
     },
     {
@@ -1547,14 +1282,6 @@
         "C": "Merancang purwarupa templat otomatis, memvalidasi akurasinya, lalu mempresentasikannya ke atasan dan tim.",
         "D": "Mengusulkan pengadaan perangkat lunak pelaporan baru dalam rapat anggaran tahun depan agar seluruh rekap kecamatan terintegrasi penuh.",
         "E": "Menggunakan templat otomatis tersebut untuk mempercepat bagian rekap data tanggung jawab pribadi Anda dulu agar bebas salah ketik."
-      },
-      "kunci": "C",
-      "skor_opsi": {
-        "A": 1,
-        "B": 2,
-        "C": 5,
-        "D": 3,
-        "E": 4
       }
     },
     {
@@ -1568,14 +1295,6 @@
         "C": "Menggunakan Wi-Fi publik bandara sebentar saja untuk membuka surel dan membaca dokumen tanpa menyimpannya ke awan pribadi.",
         "D": "Mencari lokasi bersinyal seluler lebih kuat di sekitar terminal untuk memakai tethering ponsel pribadi meski memakan waktu sedikit lama.",
         "E": "Menunda peninjauan dokumen hingga tiba di hotel malam hari dan mengabari atasan bahwa sinyal di bandara tidak mendukung kerja daring."
-      },
-      "kunci": "A",
-      "skor_opsi": {
-        "A": 5,
-        "B": 3,
-        "C": 1,
-        "D": 4,
-        "E": 2
       }
     },
     {
@@ -1589,14 +1308,6 @@
         "C": "Langsung mengingatkan rekan di grup agar tidak mengklik tautan tersebut karena ciri pesan berantai semacam itu biasanya penipuan.",
         "D": "Meneruskan pesan tersebut ke bagian kepegawaian sambil menanyakan apakah benar ada program bantuan baru agar cepat mendapat kepastian.",
         "E": "Memeriksa kebenaran ke kanal resmi instansi, lalu membagikan hasil klarifikasi beserta tautan rujukan resmi di grup."
-      },
-      "kunci": "E",
-      "skor_opsi": {
-        "A": 2,
-        "B": 3,
-        "C": 4,
-        "D": 1,
-        "E": 5
       }
     },
     {
@@ -1610,14 +1321,6 @@
         "C": "Memadukan data analitik titik berhenti pengguna dengan kategori keluhan warga untuk rekomendasi perbaikan presisi.",
         "D": "Mengunduh seluruh data analitik mentah dari aplikasi dan melampirkannya pada laporan evaluasi agar pimpinan melihat gambaran lengkap.",
         "E": "Menganalisis laporan keluhan warga lebih dahulu lalu mencocokkannya dengan grafik total kunjungan bulanan untuk melihat tren penurunannya."
-      },
-      "kunci": "C",
-      "skor_opsi": {
-        "A": 2,
-        "B": 1,
-        "C": 5,
-        "D": 3,
-        "E": 4
       }
     },
     {
@@ -1631,14 +1334,6 @@
         "C": "Mengambil alih sementara kendali berbagi layar dari perangkat Anda agar beliau cukup fokus berbicara menyampaikan materi rapat.",
         "D": "Mendampingi atasan membenahi audio-layar, menyiapkan file cadangan, dan membuatkan catatan ringkas pengaturan.",
         "E": "Menyarankan beliau bergabung lewat panggilan telepon seluler saja agar suara terdengar jelas meski tanpa tampilan materi paparan."
-      },
-      "kunci": "D",
-      "skor_opsi": {
-        "A": 2,
-        "B": 3,
-        "C": 4,
-        "D": 5,
-        "E": 1
       }
     },
     {
@@ -1652,14 +1347,6 @@
         "C": "Memperbaiki file laporan diam-diam lalu mengganti lampiran pada folder bersama sebelum pimpinan sempat membuka versi pertama.",
         "D": "Langsung menghubungi pimpinan menginformasikan kekeliruan data tersebut lalu meminta waktu satu jam untuk mengirim laporan perbaikan.",
         "E": "Menyiapkan catatan koreksi pada lembar terpisah untuk disampaikan secara lisan saat rapat esok pagi agar tidak menimbulkan kepanikan."
-      },
-      "kunci": "B",
-      "skor_opsi": {
-        "A": 1,
-        "B": 5,
-        "C": 2,
-        "D": 4,
-        "E": 3
       }
     },
     {
@@ -1673,14 +1360,6 @@
         "C": "Menyampaikan kepada atasan bahwa Anda sedang mengerjakan laporan evaluasi sehingga bahan paparan sebaiknya dialihkan ke pegawai lain.",
         "D": "Memetakan estimasi waktu, menyelaraskan prioritas dengan atasan, lalu fokus paparan 15.00 sambil menata laporan.",
         "E": "Meminta bantuan rekan satu tim mengambil alih penyelesaian laporan evaluasi bulanan sementara Anda fokus menyusun bahan paparan."
-      },
-      "kunci": "D",
-      "skor_opsi": {
-        "A": 4,
-        "B": 2,
-        "C": 1,
-        "D": 5,
-        "E": 3
       }
     },
     {
@@ -1694,14 +1373,6 @@
         "C": "Meloloskan berkas tersebut dengan catatan bersyarat asalkan rekan senior bersedia menandatangani jaminan tertulis kelengkapan sertifikat.",
         "D": "Memberikan tambahan waktu satu hari kerja bagi seluruh penyedia tanpa terkecuali jika memang dimungkinkan dalam jadwal tahapan.",
         "E": "Membawa persoalan tersebut ke rapat pleno tim verifikasi agar penolakan diputuskan secara kolektif tanpa menyinggung rekan senior."
-      },
-      "kunci": "A",
-      "skor_opsi": {
-        "A": 5,
-        "B": 4,
-        "C": 1,
-        "D": 2,
-        "E": 3
       }
     },
     {
@@ -1715,14 +1386,6 @@
         "C": "Mendengarkan seluruh kritiknya sampai selesai dengan tenang lalu mengucapkan terima kasih sebagai bahan perbaikan seusai rapat.",
         "D": "Mengajak rekan tersebut berdiskusi empat mata seusai rapat untuk meminta penjelasan lebih rinci mengenai bagian analisis yang dianggap kurang.",
         "E": "Mempertahankan analisis yang sudah Anda buat dengan menegaskan bahwa seluruh poin utama sebenarnya telah memenuhi format laporan standar."
-      },
-      "kunci": "A",
-      "skor_opsi": {
-        "A": 5,
-        "B": 2,
-        "C": 4,
-        "D": 3,
-        "E": 1
       }
     },
     {
@@ -1736,14 +1399,6 @@
         "C": "Menyesuaikan ritme kerja dengan suasana ruangan agar tidak terkesan berlebihan, asalkan target utama tetap selesai sebelum akhir bulan.",
         "D": "Memanfaatkan waktu luang untuk mengikuti pelatihan daring pengembangan kompetensi sambil tetap menyelesaikan pekerjaan rutin yang mendesak.",
         "E": "Tetap menuntaskan target kerja serta penataan arsip sesuai jadwal, dan berinisiatif menyusun ringkasan progres tim."
-      },
-      "kunci": "E",
-      "skor_opsi": {
-        "A": 3,
-        "B": 4,
-        "C": 1,
-        "D": 2,
-        "E": 5
       }
     },
     {
@@ -1757,14 +1412,6 @@
         "C": "Menerima penugasan dengan terbuka sambil fokus membantu pekerjaan administratif tim sembari perlahan mengamati cara kerja anggota senior.",
         "D": "Meminta arahan rinci ketua tim mengenai porsi tugas teknis paling aman untuk pemula agar tidak menimbulkan risiko kesalahan prosedur.",
         "E": "Mengikuti pelatihan daring dasar pengadaan barang dan jasa secepatnya agar memiliki bekal teori sebelum terlibat dalam tahapan lelang."
-      },
-      "kunci": "A",
-      "skor_opsi": {
-        "A": 5,
-        "B": 1,
-        "C": 2,
-        "D": 3,
-        "E": 4
       }
     },
     {
@@ -1778,14 +1425,6 @@
         "C": "Menyampaikan terbuka kepada ketua panitia adanya hubungan kekerabatan lalu mengikuti keputusan panitia apakah tetap menilai atau diganti.",
         "D": "Melaporkan potensi konflik kepentingan secara tertulis ke ketua panitia dan mundur dari penilaian proposal terkait.",
         "E": "Memberikan nilai lebih ketat pada proposal milik saudara ipar tersebut agar tidak ada pihak yang menuduh Anda bersikap tidak adil."
-      },
-      "kunci": "D",
-      "skor_opsi": {
-        "A": 3,
-        "B": 2,
-        "C": 4,
-        "D": 5,
-        "E": 1
       }
     },
     {
@@ -1799,14 +1438,6 @@
         "C": "Menyusun laporan capaian yang menonjolkan aspek positif inovasi sembari menekankan faktor eksternal yang membuat adopsi warga lambat.",
         "D": "Mengusulkan penghentian program sementara waktu agar sumber daya tim segera dialihkan kembali ke layanan konvensional yang pasti jalan.",
         "E": "Mengakui terbuka bahwa target awal terlalu optimistis lalu meminta masukan seluruh anggota tim apakah program dilanjutkan atau dihentikan."
-      },
-      "kunci": "A",
-      "skor_opsi": {
-        "A": 5,
-        "B": 2,
-        "C": 3,
-        "D": 1,
-        "E": 4
       }
     },
     {
@@ -1820,14 +1451,6 @@
         "C": "Segera melaporkan rekan baru tersebut ke bagian pengawasan internal agar segera diberi surat peringatan tertulis sebagai efek jera.",
         "D": "Mengajaknya berdiskusi bersama tokoh agama moderat di lingkungan kantor agar ia memperoleh wawasan keagamaan selaras kebangsaan.",
         "E": "Menghargai perbedaan pandangannya secara pribadi namun menyarankan agar ia tetap berdiri tegak di barisan upacara demi menghindari sanksi."
-      },
-      "kunci": "B",
-      "skor_opsi": {
-        "A": 4,
-        "B": 5,
-        "C": 2,
-        "D": 3,
-        "E": 1
       }
     },
     {
@@ -1841,14 +1464,6 @@
         "C": "Tidak menanggapi unggahan tersebut di grup namun menyimpannya sebagai tangkapan layar untuk berjaga-jaga bila suatu saat diminta keterangan.",
         "D": "Keluar dari grup obrolan tersebut secara diam-diam agar tidak ikut terseret apabila grup itu dipantau oleh tim pengawas kepegawaian.",
         "E": "Meluruskan narasi secara santun berbasis fakta kebangsaan di grup, mengingatkan etika ASN, dan melapor kanal resmi bila berlanjut."
-      },
-      "kunci": "E",
-      "skor_opsi": {
-        "A": 4,
-        "B": 3,
-        "C": 2,
-        "D": 1,
-        "E": 5
       }
     },
     {
@@ -1862,14 +1477,6 @@
         "C": "Mengajaknya diskusi santun empat mata menegaskan sumpah ASN, dan berkonsultasi pembina kepegawaian jika berulang.",
         "D": "Meluruskan langsung dengan tenang di dalam forum rapat bahwa seluruh keputusan kerja wajib berlandaskan regulasi negara tanpa menjatuhkannya.",
         "E": "Berdiskusi terlebih dahulu dengan atasan langsung secara tertutup mengenai indikasi perubahan sikap tersebut agar pembinaan kebangsaan dirancang."
-      },
-      "kunci": "C",
-      "skor_opsi": {
-        "A": 2,
-        "B": 1,
-        "C": 5,
-        "D": 4,
-        "E": 3
       }
     },
     {
@@ -1883,14 +1490,6 @@
         "C": "Menyarankan kenalan tersebut mengubah tema kajiannya menjadi diskusi keagamaan umum agar tidak menimbulkan kecurigaan aparat keamanan.",
         "D": "Menolak tegas namun santun dengan menegaskan komitmen Pancasila, serta mewaspadai penyebaran paham tersebut.",
         "E": "Tetap hadir sekali saja untuk mendengarkan langsung isi kajiannya agar dapat menilai secara objektif apakah forum tersebut benar menyimpang."
-      },
-      "kunci": "D",
-      "skor_opsi": {
-        "A": 3,
-        "B": 4,
-        "C": 1,
-        "D": 5,
-        "E": 2
       }
     },
     {
@@ -1904,14 +1503,6 @@
         "C": "Tidak ikut terlibat dalam perdebatan warga tersebut demi menjaga netralitas pribadi sebagai pegawai pemerintah di lingkungan tempat tinggal.",
         "D": "Mengimbau kedua belah pihak menahan diri dan menyerahkan sepenuhnya penyelesaian persoalan kepada aparat kelurahan serta forum kerukunan.",
         "E": "Menyarankan panitia memindahkan lokasi bakti sosial ke halaman kantor kelurahan agar kegiatan terlaksana tanpa memicu ketegangan di RT."
-      },
-      "kunci": "B",
-      "skor_opsi": {
-        "A": 4,
-        "B": 5,
-        "C": 1,
-        "D": 2,
-        "E": 3
       }
     },
     {
@@ -1925,14 +1516,6 @@
         "C": "Tidak menyumbang, mengingatkan rekan santun menyalurkan lewat lembaga resmi berizin, dan konfirmasi ke pengelola kantor.",
         "D": "Menolak menyumbang secara sopan dan memilih menyalurkan bantuan kemanusiaan sendiri melalui lembaga resmi pemerintah yang terpercaya.",
         "E": "Tetap menyumbang sekadarnya demi menjaga hubungan baik dengan rekan kerja asalkan niat pribadi Anda murni untuk membantu korban kemanusiaan."
-      },
-      "kunci": "C",
-      "skor_opsi": {
-        "A": 2,
-        "B": 3,
-        "C": 5,
-        "D": 4,
-        "E": 1
       }
     },
     {
@@ -1946,14 +1529,6 @@
         "C": "Memberikan komentar penyejuk pada beberapa unggahan yang ramai agar warganet diingatkan menjaga persatuan dan tidak mudah terprovokasi.",
         "D": "Menonaktifkan kolom komentar pada akun pribadi dan menghapus pertemanan dengan siapa pun yang pernah membagikan unggahan berbeda pandangan.",
         "E": "Menahan diri untuk tidak berkomentar pada unggahan provokatif dan fokus memakai media sosial hanya untuk berbagi informasi layanan publik."
-      },
-      "kunci": "B",
-      "skor_opsi": {
-        "A": 2,
-        "B": 5,
-        "C": 3,
-        "D": 1,
-        "E": 4
       }
     }
   ]

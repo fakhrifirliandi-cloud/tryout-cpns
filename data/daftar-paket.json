@@ -15,7 +15,7 @@
       "total_maks": 550
     },
     "rincian": "30 TWK • 35 TIU (Analisis Tabel & 10 Figural SVG) • 45 TKP",
-    "deskripsi": "Paket Try Out Trial edisi Update 2026/2027 (sinkron 100% dengan siappns.my.id/trial): Analisis Tabel Data 3-Tier, Silogisme 2 Kesimpulan, Analogi Kalimat, Hitung Cepat ×999, Kuantitatif Negatif, 10 Figural ber-opsi_svg, TWK HOTS, & TKP BerAKHLAK dengan pembahasan mentor.",
+    "deskripsi": "Paket Try Out Trial edisi Update 2026/2027 (sinkron 100% dengan siappns.my.id/trial): Analisis Tabel Data 3-Tier, Silogisme 2 Kesimpulan, Analogi Kalimat, Hitung Cepat ×999, Kuantitatif Negatif, 10 Figural ber-opsi_svg, TWK HOTS, & TKP BerAKHLAK dengan pembahasan terstruktur.",
     "file_json": "data/paket-trial-full.json"
   },
   {
@@ -91,7 +91,7 @@
       "total_maks": 550
     },
     "rincian": "30 TWK • 35 TIU (Induktif & Matriks) • 45 TKP",
-    "deskripsi": "Simulasi CAT SKD edisi ke-4 pola FR & HOTS KepmenPANRB No. 674/2026 lengkap dengan kunci jawaban, skor 1–5 TKP, dan trik cepat mentor.",
+    "deskripsi": "Simulasi CAT SKD edisi ke-4 pola FR & HOTS KepmenPANRB No. 674/2026 lengkap dengan kunci jawaban, skor 1–5 TKP, dan trik cepat.",
     "file_json": "data/paket-tryout-4.json"
   },
   {
@@ -110,7 +110,7 @@
       "total_maks": 550
     },
     "rincian": "30 TWK • 35 TIU (Induktif & Matriks SVG) • 45 TKP",
-    "deskripsi": "Simulasi CAT SKD HOTS edisi ke-5 Kisi-Kisi KepmenPANRB No. 674/2026: 100% soal orisinal lengkap dengan pembahasan ala mentor, trik cepat <30 detik, opsi gambar Figural, dan kalibrasi TKP BerAKHLAK.",
+    "deskripsi": "Simulasi CAT SKD HOTS edisi ke-5 Kisi-Kisi KepmenPANRB No. 674/2026: 100% soal orisinal lengkap dengan pembahasan terstruktur, trik cepat <30 detik, opsi gambar Figural, dan kalibrasi TKP BerAKHLAK.",
     "file_json": "data/paket-tryout-5.json"
   },
   {
@@ -296,7 +296,7 @@
     "durasi_menit": 30,
     "jumlah_soal": 30,
     "rincian": "30 Soal TWK HOTS Kisi-Kisi 2026",
-    "deskripsi": "Latihan fokus 30 soal TWK HOTS edisi ke-4 (Nasionalisme, Integritas, Bela Negara, Empat Konsensus Kebangsaan, & Bahasa Indonesia EYD V) lengkap dengan bedah eliminasi dan trik mentor.",
+    "deskripsi": "Latihan fokus 30 soal TWK HOTS edisi ke-4 (Nasionalisme, Integritas, Bela Negara, Empat Konsensus Kebangsaan, & Bahasa Indonesia EYD V) lengkap dengan bedah eliminasi dan trik cepat.",
     "file_json": "data/latihan-twk-4.json"
   },
   {
