@@ -3,7 +3,7 @@
     "id": "tryout-trial",
     "judul": "Paket Trial Try Out SKD (110 Soal)",
     "kategori": "tryout_utuh",
-    "subtes_label": "Simulasi Try Out • Edisi Update 2026/2027",
+    "subtes_label": "Simulasi Try Out • Pemanasan",
     "minggu_rilis": "Tersedia",
     "status": "ready",
     "durasi_menit": 100,
@@ -14,15 +14,15 @@
       "TKP": 166,
       "total_maks": 550
     },
-    "rincian": "30 TWK • 35 TIU (Analisis Tabel & 10 Figural SVG) • 45 TKP",
-    "deskripsi": "Paket Try Out Trial edisi Update 2026/2027 (sinkron 100% dengan siappns.id/trial): Analisis Tabel Data 3-Tier, Silogisme 2 Kesimpulan, Analogi Kalimat, Hitung Cepat ×999, Kuantitatif Negatif, 10 Figural ber-opsi_svg, TWK HOTS, & TKP BerAKHLAK dengan pembahasan terstruktur.",
+    "rincian": "30 TWK • 35 TIU • 45 TKP",
+    "deskripsi": "Cocok untuk pemanasan dan mengukur skor awalmu. Melatih manajemen waktu 100 menit pada soal penalaran kebangsaan, hitung cepat, figural bergambar, dan studi kasus ASN lengkap dengan pembahasan.",
     "file_json": "data/paket-trial-full.json"
   },
   {
     "id": "tryout-skd-1",
     "judul": "Paket 1 Try Out SKD (110 Soal)",
     "kategori": "tryout_utuh",
-    "subtes_label": "Simulasi Try Out",
+    "subtes_label": "Simulasi Try Out • Tahap 1",
     "minggu_rilis": "Tersedia",
     "status": "ready",
     "durasi_menit": 100,
@@ -34,14 +34,14 @@
       "total_maks": 550
     },
     "rincian": "30 TWK • 35 TIU • 45 TKP",
-    "deskripsi": "Simulasi CAT BKN utuh edisi ke-1 mengacu KepmenPANRB No. 321/2024 & pola FR 2023–2026 lengkap dengan cara cepat dan rincian skor 1–5.",
+    "deskripsi": "Simulasi CAT SKD utuh untuk membangun ritme pengerjaan dan membiasakan diri dengan pola soal resmi. Dilengkapi pembahasan langkah demi langkah serta trik cepat di setiap nomor.",
     "file_json": "data/paket-tryout-1.json"
   },
   {
     "id": "tryout-skd-2",
     "judul": "Paket 2 Try Out SKD (110 Soal)",
     "kategori": "tryout_utuh",
-    "subtes_label": "Simulasi Try Out",
+    "subtes_label": "Simulasi Try Out • Tahap 2",
     "minggu_rilis": "Tersedia",
     "status": "ready",
     "durasi_menit": 100,
@@ -53,7 +53,7 @@
       "total_maks": 550
     },
     "rincian": "30 TWK • 35 TIU • 45 TKP",
-    "deskripsi": "Simulasi CAT BKN utuh edisi ke-2 hasil kompilasi dan verifikasi ulang soal FR CPNS terkini serta latihan terpadu (TWK, TIU SVG, dan TKP).",
+    "deskripsi": "Latihan simulasi lengkap untuk menguji konsistensi skor dan ketelitianmu pada variasi soal yang sering keluar di ujian CPNS, mencakup penalaran TWK, logika numerik & gambar TIU, serta TKP.",
     "file_json": "data/paket-tryout-2.json"
   },
   {
@@ -71,8 +71,8 @@
       "TKP": 166,
       "total_maks": 550
     },
-    "rincian": "30 TWK • 35 TIU (Induktif & Matriks) • 45 TKP",
-    "deskripsi": "Simulasi CAT SKD terbaru mengacu KepmenPANRB No. 674/2026: Empat Konsensus Kebangsaan, Penalaran Induktif, Deret Tabel, Kuantitatif 3 Data, Kecukupan Data, Matriks Figural 3×3, & Adaptasi TIK.",
+    "rincian": "30 TWK • 35 TIU • 45 TKP",
+    "deskripsi": "Melatih ketajaman analisis sesuai kisi-kisi terbaru KepmenPANRB No. 674/2026, mulai dari Empat Konsensus Kebangsaan, penalaran induktif, analisis tabel & matriks gambar, hingga adaptasi TIK.",
     "file_json": "data/paket-tryout-3.json"
   },
   {
@@ -90,15 +90,15 @@
       "TKP": 166,
       "total_maks": 550
     },
-    "rincian": "30 TWK • 35 TIU (Induktif & Matriks) • 45 TKP",
-    "deskripsi": "Simulasi CAT SKD edisi ke-4 pola FR & HOTS KepmenPANRB No. 674/2026 lengkap dengan kunci jawaban, skor 1–5 TKP, dan trik cepat.",
+    "rincian": "30 TWK • 35 TIU • 45 TKP",
+    "deskripsi": "Paket simulasi menengah–lanjut untuk mengasah kecepatan memilih jawaban tepat dan menghindari jebakan opsi pengecoh pada TWK penalaran, TIU berhitung cepat, dan prioritas sikap TKP.",
     "file_json": "data/paket-tryout-4.json"
   },
   {
     "id": "tryout-skd-5",
     "judul": "Paket 5 Try Out SKD (110 Soal)",
     "kategori": "tryout_utuh",
-    "subtes_label": "Simulasi Try Out • Edisi Pro HOTS 2026",
+    "subtes_label": "Simulasi Try Out • Level HOTS",
     "minggu_rilis": "BARU • 2026",
     "status": "ready",
     "durasi_menit": 100,
@@ -109,15 +109,15 @@
       "TKP": 166,
       "total_maks": 550
     },
-    "rincian": "30 TWK • 35 TIU (Induktif & Matriks SVG) • 45 TKP",
-    "deskripsi": "Simulasi CAT SKD HOTS edisi ke-5 Kisi-Kisi KepmenPANRB No. 674/2026: 100% soal orisinal lengkap dengan pembahasan terstruktur, trik cepat <30 detik, opsi gambar Figural, dan kalibrasi TKP BerAKHLAK.",
+    "rincian": "30 TWK • 35 TIU • 45 TKP",
+    "deskripsi": "Tantangan simulasi level HOTS untuk kamu yang menargetkan skor SKD di atas 400+. Fokus pada soal penalaran mendalam, trik pengerjaan cepat, dan analisis kasus TKP BerAKHLAK.",
     "file_json": "data/paket-tryout-5.json"
   },
   {
     "id": "tryout-skd-6",
     "judul": "Paket 6 Try Out SKD (110 Soal)",
     "kategori": "tryout_utuh",
-    "subtes_label": "Simulasi Try Out • Edisi Update 2026/2027",
+    "subtes_label": "Simulasi Try Out • Edisi Terbaru",
     "minggu_rilis": "BARU • 2026/2027",
     "status": "ready",
     "durasi_menit": 100,
@@ -128,8 +128,8 @@
       "TKP": 166,
       "total_maks": 550
     },
-    "rincian": "30 TWK • 35 TIU (Analisis Tabel & Figural SVG) • 45 TKP",
-    "deskripsi": "Simulasi CAT SKD HOTS edisi ke-6 terupdate pola terbaru 2026/2027: Analisis Tabel Data 3 Tier, Hitung Cepat Estimasi & 3 Digit, Kuantitatif Negatif, Silogisme 2 Kesimpulan, 10 Figural ber-opsi_svg, TWK rasa TKP, dan TKP BerAKHLAK anti-bias.",
+    "rincian": "30 TWK • 35 TIU • 45 TKP",
+    "deskripsi": "Simulasi SKD edisi terbaru dengan variasi soal terhangat: analisis tabel data bertingkat, hitung cepat estimasi, silogisme majemuk, figural bergambar, serta studi kasus TWK dan TKP modern.",
     "file_json": "data/paket-tryout-6.json"
   },
   {
@@ -147,8 +147,8 @@
       "TKP": 166,
       "total_maks": 550
     },
-    "rincian": "30 TWK • 35 TIU • 45 TKP (Segera Rilis)",
-    "deskripsi": "Slot Simulasi Try Out SKD Paket 7 edisi pemantapan HOTS Kisi-Kisi 2026. Akan dibuka otomatis pada jadwal update mingguan berikutnya.",
+    "rincian": "30 TWK • 35 TIU • 45 TKP",
+    "deskripsi": "Simulasi Try Out SKD edisi pemantapan berikutnya untuk menjaga ketajaman belajarmu. Akan terbuka otomatis saat jadwal update mingguan tiba.",
     "file_json": "data/paket-tryout-7.json"
   },
   {
@@ -166,8 +166,8 @@
       "TKP": 0,
       "total_maks": 150
     },
-    "rincian": "30 Soal TWK Penalaran & Bahasa Indonesia",
-    "deskripsi": "Fokus pendalaman Nasionalisme, Integritas, Bela Negara, Pilar Negara, dan Bahasa Indonesia berbasis penalaran studi kasus.",
+    "rincian": "30 Soal TWK • Fondasi Penalaran",
+    "deskripsi": "Langkah awal memperkuat penguasaan Nasionalisme, Integritas, Bela Negara, Pilar Negara, dan Bahasa Indonesia melalui soal studi kasus sehari-hari.",
     "file_json": "data/latihan-twk-1.json"
   },
   {
@@ -179,8 +179,14 @@
     "status": "ready",
     "durasi_menit": 30,
     "jumlah_soal": 30,
-    "rincian": "30 Soal TWK Kisi-Kisi 2026",
-    "deskripsi": "Latihan fokus 30 soal TWK terbaru (Nasionalisme, Integritas, Bela Negara, Empat Konsensus Kebangsaan, & Bahasa Indonesia).",
+    "ambang_batas": {
+      "TWK": 65,
+      "TIU": 0,
+      "TKP": 0,
+      "total_maks": 150
+    },
+    "rincian": "30 Soal TWK • Kisi-Kisi 2026",
+    "deskripsi": "Latihan terarah untuk membedakan konsep Nasionalisme, Integritas, Bela Negara, Empat Konsensus Kebangsaan, serta ketepatan ejaan dan kalimat efektif Bahasa Indonesia.",
     "file_json": "data/latihan-twk-2.json"
   },
   {
@@ -192,8 +198,14 @@
     "status": "ready",
     "durasi_menit": 30,
     "jumlah_soal": 30,
-    "rincian": "30 Soal TWK Kisi-Kisi 2026",
-    "deskripsi": "Latihan fokus 30 soal TWK penalaran HOTS edisi ke-3 mengacu KepmenPANRB No. 674/2026 lengkap dengan pembahasan cepat.",
+    "ambang_batas": {
+      "TWK": 65,
+      "TIU": 0,
+      "TKP": 0,
+      "total_maks": 150
+    },
+    "rincian": "30 Soal TWK • Penalaran HOTS",
+    "deskripsi": "Mengasah kemampuan membaca konteks kasus kebangsaan secara cepat tanpa menghafal mentah, dilengkapi kata kunci untuk menyingkirkan opsi pengecoh.",
     "file_json": "data/latihan-twk-3.json"
   },
   {
@@ -211,8 +223,8 @@
       "TKP": 0,
       "total_maks": 175
     },
-    "rincian": "35 Soal Verbal, Numerik P-Q, & Figural SVG",
-    "deskripsi": "Fokus penguasaan Analogi Kalimat, Silogisme 3 Premis, Analitis Meja/Antrean, Pecahan Istimewa, Tabel P-Q, dan Figural.",
+    "rincian": "35 Soal TIU • Verbal, Numerik & Figural",
+    "deskripsi": "Fondasi latihan TIU mencakup analogi kalimat, silogisme, penalaran analitis, hitung cepat pecahan, perbandingan P–Q, hingga pola gambar figural.",
     "file_json": "data/latihan-tiu-1.json"
   },
   {
@@ -224,8 +236,14 @@
     "status": "ready",
     "durasi_menit": 35,
     "jumlah_soal": 35,
-    "rincian": "35 Soal TIU Kisi-Kisi 2026",
-    "deskripsi": "Latihan fokus 35 soal TIU terbaru: Penalaran Induktif, Deret Tabel, Kuantitatif 3 Data, Kecukupan Data, & Matriks Figural 3×3.",
+    "ambang_batas": {
+      "TWK": 0,
+      "TIU": 80,
+      "TKP": 0,
+      "total_maks": 175
+    },
+    "rincian": "35 Soal TIU • Kisi-Kisi 2026",
+    "deskripsi": "Melatih ketelitian pada soal penalaran induktif, deret angka & tabel, perbandingan kuantitatif, kecukupan data, serta pola matriks gambar 3×3.",
     "file_json": "data/latihan-tiu-2.json"
   },
   {
@@ -237,8 +255,14 @@
     "status": "ready",
     "durasi_menit": 35,
     "jumlah_soal": 35,
-    "rincian": "35 Soal TIU Kisi-Kisi 2026",
-    "deskripsi": "Latihan fokus 35 soal TIU edisi ke-3 lengkap dengan trik cepat berhitung, silogisme, kecukupan data, dan figural SVG.",
+    "ambang_batas": {
+      "TWK": 0,
+      "TIU": 80,
+      "TKP": 0,
+      "total_maks": 175
+    },
+    "rincian": "35 Soal TIU • Strategi Cepat",
+    "deskripsi": "Dirancang untuk mempercepat tempo pengerjaan TIU lewat trik berhitung praktis, pemetaan silogisme, kecukupan data, dan latihan kejelian rotasi gambar.",
     "file_json": "data/latihan-tiu-3.json"
   },
   {
@@ -256,8 +280,8 @@
       "TKP": 166,
       "total_maks": 225
     },
-    "rincian": "45 Soal 6 Aspek TKP + Skor 1–5",
-    "deskripsi": "Fokus latihan Pelayanan Publik, Jejaring Kerja, Sosial Budaya, TIK, Profesionalisme, dan Anti Radikalisme.",
+    "rincian": "45 Soal TKP • 6 Aspek ASN",
+    "deskripsi": "Mengenalkan pola penilaian 6 aspek resmi TKP: Pelayanan Publik, Jejaring Kerja, Sosial Budaya, TIK, Profesionalisme, dan Anti Radikalisme.",
     "file_json": "data/latihan-tkp-1.json"
   },
   {
@@ -269,8 +293,14 @@
     "status": "ready",
     "durasi_menit": 40,
     "jumlah_soal": 45,
-    "rincian": "45 Soal TKP Kisi-Kisi 2026",
-    "deskripsi": "Latihan fokus 45 soal TKP 6 aspek terbaru termasuk Adaptasi terhadap Perkembangan TIK, lengkap dengan skor 1–5 setiap opsi.",
+    "ambang_batas": {
+      "TWK": 0,
+      "TIU": 0,
+      "TKP": 166,
+      "total_maks": 225
+    },
+    "rincian": "45 Soal TKP • Kisi-Kisi 2026",
+    "deskripsi": "Melatih kepekaan memilih tindakan terbaik berpoin 5 pada situasi kerja nyata ASN, termasuk adaptasi teknologi digital dan kolaborasi lintas tim.",
     "file_json": "data/latihan-tkp-2.json"
   },
   {
@@ -282,8 +312,14 @@
     "status": "ready",
     "durasi_menit": 40,
     "jumlah_soal": 45,
-    "rincian": "45 Soal TKP Kisi-Kisi 2026",
-    "deskripsi": "Latihan fokus 45 soal TKP edisi ke-3 berpola kasus ASN modern & anti-radikalisme lengkap dengan pembobotan skor 1–5.",
+    "ambang_batas": {
+      "TWK": 0,
+      "TIU": 0,
+      "TKP": 166,
+      "total_maks": 225
+    },
+    "rincian": "45 Soal TKP • Studi Kasus ASN",
+    "deskripsi": "Memperkuat naluri pengambilan keputusan profesional pada dilema pelayanan publik, konflik tim kerja, etika media sosial, dan pencegahan radikalisme.",
     "file_json": "data/latihan-tkp-3.json"
   },
   {
@@ -295,8 +331,14 @@
     "status": "ready",
     "durasi_menit": 30,
     "jumlah_soal": 30,
-    "rincian": "30 Soal TWK HOTS Kisi-Kisi 2026",
-    "deskripsi": "Latihan fokus 30 soal TWK HOTS edisi ke-4 (Nasionalisme, Integritas, Bela Negara, Empat Konsensus Kebangsaan, & Bahasa Indonesia EYD V) lengkap dengan bedah eliminasi dan trik cepat.",
+    "ambang_batas": {
+      "TWK": 65,
+      "TIU": 0,
+      "TKP": 0,
+      "total_maks": 150
+    },
+    "rincian": "30 Soal TWK • Level HOTS",
+    "deskripsi": "Mempertajam analisis dilema integritas ASN, konstitusi, wawasan nusantara, dan penalaran wacana EYD V agar kamu makin tenang menghadapi soal cerita panjang.",
     "file_json": "data/latihan-twk-4.json"
   },
   {
@@ -308,8 +350,14 @@
     "status": "ready",
     "durasi_menit": 30,
     "jumlah_soal": 30,
-    "rincian": "30 Soal TWK HOTS Pemantapan 2026",
-    "deskripsi": "Latihan pemantapan 30 soal TWK HOTS edisi ke-5 mengacu KepmenPANRB No. 674/2026 berbasis studi kasus tata negara, integritas ASN, dan penalaran wacana EYD V.",
+    "ambang_batas": {
+      "TWK": 65,
+      "TIU": 0,
+      "TKP": 0,
+      "total_maks": 150
+    },
+    "rincian": "30 Soal TWK • Pemantapan",
+    "deskripsi": "Paket pemantapan TWK untuk mengejar skor 110+. Berisi studi kasus tata negara, etika kebangsaan, dan Bahasa Indonesia dengan tingkat kesulitan setara ujian asli.",
     "file_json": "data/latihan-twk-5.json"
   },
   {
@@ -321,8 +369,14 @@
     "status": "ready",
     "durasi_menit": 35,
     "jumlah_soal": 35,
-    "rincian": "35 Soal TIU HOTS + Opsi Gambar Figural",
-    "deskripsi": "Latihan fokus 35 soal TIU HOTS edisi ke-4: Penalaran Induktif, Silogisme & Analitis, Deret Tabel, Kuantitatif 3 Data, Kecukupan Data, serta 10 Figural SVG lengkap opsi gambar A–E.",
+    "ambang_batas": {
+      "TWK": 0,
+      "TIU": 80,
+      "TKP": 0,
+      "total_maks": 175
+    },
+    "rincian": "35 Soal TIU • Level HOTS",
+    "deskripsi": "Tantangan TIU HOTS untuk mengasah logika penalaran induktif, soal cerita tabel, kecukupan data, dan seri gambar visual agar siap menghadapi soal tersulit.",
     "file_json": "data/latihan-tiu-4.json"
   },
   {
@@ -334,8 +388,14 @@
     "status": "ready",
     "durasi_menit": 35,
     "jumlah_soal": 35,
-    "rincian": "35 Soal TIU HOTS Pemantapan + Figural SVG",
-    "deskripsi": "Latihan pemantapan 35 soal TIU HOTS edisi ke-5 Kisi-Kisi 2026 dengan trik cepat berhitung <30 detik, matriks angka, kecukupan data geometri, dan 10 Figural SVG opsi gambar A–E.",
+    "ambang_batas": {
+      "TWK": 0,
+      "TIU": 80,
+      "TKP": 0,
+      "total_maks": 175
+    },
+    "rincian": "35 Soal TIU • Pemantapan",
+    "deskripsi": "Paket pemantapan untuk menargetkan skor TIU 135+. Fokus pada trik hitung cepat, analisis matriks angka, geometri dasar, dan pola figural bergambar.",
     "file_json": "data/latihan-tiu-5.json"
   },
   {
@@ -347,8 +407,14 @@
     "status": "ready",
     "durasi_menit": 40,
     "jumlah_soal": 45,
-    "rincian": "45 Soal TKP BerAKHLAK 2026 (Skor 1–5)",
-    "deskripsi": "Latihan fokus 45 soal TKP HOTS edisi ke-4 mencakup 6 aspek resmi termasuk Adaptasi terhadap Perkembangan TIK & Anti-Radikalisme dengan bedah skor 5→1 terkalibrasi.",
+    "ambang_batas": {
+      "TWK": 0,
+      "TIU": 0,
+      "TKP": 166,
+      "total_maks": 225
+    },
+    "rincian": "45 Soal TKP • Nilai BerAKHLAK",
+    "deskripsi": "Latihan TKP HOTS dengan pilihan jawaban yang sama-sama terlihat baik agar kamu terlatih membedakan solusi terbaik (poin 5) dari jawaban sekadar normatif.",
     "file_json": "data/latihan-tkp-4.json"
   },
   {
@@ -360,8 +426,14 @@
     "status": "ready",
     "durasi_menit": 40,
     "jumlah_soal": 45,
-    "rincian": "45 Soal TKP HOTS Pemantapan (Skor 1–5)",
-    "deskripsi": "Latihan pemantapan 45 soal TKP HOTS edisi ke-5 berpola kasus ASN modern (UU PDP, AI human-in-the-loop, moderasi beragama, & value for money) lengkap skor 1–5 tiap opsi.",
+    "ambang_batas": {
+      "TWK": 0,
+      "TIU": 0,
+      "TKP": 166,
+      "total_maks": 225
+    },
+    "rincian": "45 Soal TKP • Pemantapan",
+    "deskripsi": "Paket pemantapan TKP berlatar tantangan ASN modern seperti pelindungan data pribadi, pemanfaatan AI secara etis, moderasi beragama, dan efisiensi layanan.",
     "file_json": "data/latihan-tkp-5.json"
   },
   {
@@ -373,8 +445,14 @@
     "status": "upcoming",
     "durasi_menit": 30,
     "jumlah_soal": 30,
-    "rincian": "30 Soal TWK (Segera Rilis)",
-    "deskripsi": "Slot latihan TWK Paket 6 edisi lanjutan Kisi-Kisi 2026. Akan dibuka otomatis pada jadwal update mingguan berikutnya.",
+    "ambang_batas": {
+      "TWK": 65,
+      "TIU": 0,
+      "TKP": 0,
+      "total_maks": 150
+    },
+    "rincian": "30 Soal TWK • Update Mingguan",
+    "deskripsi": "Latihan lanjutan TWK dengan variasi studi kasus baru untuk menjaga skor kebangsaanmu tetap stabil. Terbuka otomatis saat jadwal rilis mingguan.",
     "file_json": "data/latihan-twk-6.json"
   },
   {
@@ -386,8 +464,14 @@
     "status": "upcoming",
     "durasi_menit": 30,
     "jumlah_soal": 30,
-    "rincian": "30 Soal TWK (Segera Rilis)",
-    "deskripsi": "Slot latihan TWK Paket 7 edisi pemantapan Kisi-Kisi 2026. Akan dibuka otomatis pada jadwal update mingguan berikutnya.",
+    "ambang_batas": {
+      "TWK": 65,
+      "TIU": 0,
+      "TKP": 0,
+      "total_maks": 150
+    },
+    "rincian": "30 Soal TWK • Update Mingguan",
+    "deskripsi": "Latihan pemantapan akhir TWK untuk membiasakan diri menghadapi soal penalaran panjang. Terbuka otomatis saat jadwal rilis mingguan.",
     "file_json": "data/latihan-twk-7.json"
   },
   {
@@ -399,8 +483,14 @@
     "status": "upcoming",
     "durasi_menit": 35,
     "jumlah_soal": 35,
-    "rincian": "35 Soal TIU (Segera Rilis)",
-    "deskripsi": "Slot latihan TIU Paket 6 edisi lanjutan Kisi-Kisi 2026. Akan dibuka otomatis pada jadwal update mingguan berikutnya.",
+    "ambang_batas": {
+      "TWK": 0,
+      "TIU": 80,
+      "TKP": 0,
+      "total_maks": 175
+    },
+    "rincian": "35 Soal TIU • Update Mingguan",
+    "deskripsi": "Latihan lanjutan TIU dengan variasi soal hitung cepat, logika, dan figural baru. Terbuka otomatis saat jadwal rilis mingguan.",
     "file_json": "data/latihan-tiu-6.json"
   },
   {
@@ -412,8 +502,14 @@
     "status": "upcoming",
     "durasi_menit": 35,
     "jumlah_soal": 35,
-    "rincian": "35 Soal TIU (Segera Rilis)",
-    "deskripsi": "Slot latihan TIU Paket 7 edisi pemantapan Kisi-Kisi 2026. Akan dibuka otomatis pada jadwal update mingguan berikutnya.",
+    "ambang_batas": {
+      "TWK": 0,
+      "TIU": 80,
+      "TKP": 0,
+      "total_maks": 175
+    },
+    "rincian": "35 Soal TIU • Update Mingguan",
+    "deskripsi": "Latihan pemantapan akhir TIU untuk melatih kecepatan dan akurasi di bawah tekanan waktu. Terbuka otomatis saat jadwal rilis mingguan.",
     "file_json": "data/latihan-tiu-7.json"
   },
   {
@@ -425,8 +521,14 @@
     "status": "upcoming",
     "durasi_menit": 40,
     "jumlah_soal": 45,
-    "rincian": "45 Soal TKP (Segera Rilis)",
-    "deskripsi": "Slot latihan TKP Paket 6 edisi lanjutan Kisi-Kisi 2026. Akan dibuka otomatis pada jadwal update mingguan berikutnya.",
+    "ambang_batas": {
+      "TWK": 0,
+      "TIU": 0,
+      "TKP": 166,
+      "total_maks": 225
+    },
+    "rincian": "45 Soal TKP • Update Mingguan",
+    "deskripsi": "Latihan lanjutan TKP dengan skenario kerja baru untuk menjaga konsistensi perolehan skor tinggi. Terbuka otomatis saat jadwal rilis mingguan.",
     "file_json": "data/latihan-tkp-6.json"
   },
   {
@@ -438,8 +540,14 @@
     "status": "upcoming",
     "durasi_menit": 40,
     "jumlah_soal": 45,
-    "rincian": "45 Soal TKP (Segera Rilis)",
-    "deskripsi": "Slot latihan TKP Paket 7 edisi pemantapan Kisi-Kisi 2026. Akan dibuka otomatis pada jadwal update mingguan berikutnya.",
+    "ambang_batas": {
+      "TWK": 0,
+      "TIU": 0,
+      "TKP": 166,
+      "total_maks": 225
+    },
+    "rincian": "45 Soal TKP • Update Mingguan",
+    "deskripsi": "Latihan pemantapan akhir TKP untuk mematangkan strategi memilih opsi poin 5 secara cepat. Terbuka otomatis saat jadwal rilis mingguan.",
     "file_json": "data/latihan-tkp-7.json"
   }
 ]
