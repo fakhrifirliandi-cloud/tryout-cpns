@@ -1,6 +1,6 @@
 # SOP & Aturan Baku Pengembangan Bank Soal PORTAL SIAP PNS (Panduan Wajib Google Antigravity)
 
-Dokumen ini adalah **aturan baku (Source of Truth)** bagi agen AI (**Google Antigravity**) setiap kali menambah paket soal baru, memperbarui soal lama, mengaudit kualitas pembahasan, atau menyinkronkan kode portal **PORTAL SIAP PNS (`siappns.my.id`)**.
+Dokumen ini adalah **aturan baku (Source of Truth)** bagi agen AI (**Google Antigravity**) setiap kali menambah paket soal baru, memperbarui soal lama, mengaudit kualitas pembahasan, atau menyinkronkan kode portal **PORTAL SIAP PNS (`siappns.id`)**.
 
 **Prinsip Utama:** Kepercayaan pengguna (trust) dibangun dari **konsistensi 100%** antara teks soal, visual/tabel SVG, opsi A–E, kunci jawaban, skor TKP 1–5, pembahasan bernalar berbasis teori/regulasi, dan trik cepat. **Dilarang push atau menyatakan selesai sebelum seluruh audit forensik lulus dengan 0 error.**
 
@@ -14,7 +14,7 @@ Dokumen ini adalah **aturan baku (Source of Truth)** bagi agen AI (**Google Anti
 | `data/paket-tryout-1..4.json` | Paket Try Out SKD utuh (masing-masing 110 soal). | Format objek dengan key `soal` berisi array 110 item (30 TWK, 35 TIU, 45 TKP). |
 | `data/latihan-{twk,tiu,tkp}-1..5.json` | Paket latihan fokus per subtes. | TWK = 30 soal, TIU = 35 soal, TKP = 45 soal. |
 | `index.html` | Portal utama member (Login, Dashboard, CAT, Mode Belajar, Riwayat Skor). | `const PACKAGES_META` wajib sinkron dengan `data/daftar-paket.json`. `const QUESTIONS_DB[id]` **WAJIB berupa array (`pkg["soal"]`), BUKAN objek paket utuh**. |
-| `trial.html` | Halaman Try Out Gratis publik (`/trial`). | `const EMBEDDED_TRIAL_PUBLIC` wajib sinkron dengan `data/paket-trial-public.json`. `const CTA_PEMBAHASAN_URL` tetap `https://www.siappns.my.id/paket`. |
+| `trial.html` | Halaman Try Out Gratis publik (`/trial`). | `const EMBEDDED_TRIAL_PUBLIC` wajib sinkron dengan `data/paket-trial-public.json`. `const CTA_PEMBAHASAN_URL` tetap `https://www.siappns.id/paket`. |
 | `paket.html` | Halaman penawaran Paket Pintar & Paket Jenius. | Jangan ubah copywriting penawaran/harga kecuali diminta eksplisit oleh owner. |
 
 ### Daftar Hal yang Dilarang Disentuh Saat Update Soal
