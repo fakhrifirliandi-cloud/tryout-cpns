@@ -2,7 +2,7 @@
   "id": "tryout-skd-5",
   "judul": "Paket 5 Try Out SKD (110 Soal)",
   "kategori": "tryout_utuh",
-  "deskripsi": "Simulasi CAT SKD HOTS edisi ke-5 Kisi-Kisi KepmenPANRB No. 674/2026 level Pro (pembahasan terstruktur step-by-step): Empat Konsensus Kebangsaan, Penalaran Induktif, Deret Tabel/Matriks, Kuantitatif 3 Data, Kecukupan Data, Matriks Figural 3×3 ber-opsi_svg, dan TKP BerAKHLAK Adaptasi TIK.",
+  "deskripsi": "Tantangan simulasi level HOTS untuk kamu yang menargetkan skor SKD di atas 400+. Fokus pada soal penalaran mendalam, trik pengerjaan cepat, dan analisis kasus TKP BerAKHLAK.",
   "durasi_menit": 100,
   "ambang_batas": {
     "TWK": 65,
@@ -598,7 +598,7 @@
     {
       "no": 35,
       "subtes": "TIU",
-      "topik": "Kemampuan Verbal - Penalaran Induktif (Generalisasi Pola Data) [BARU 2026]",
+      "topik": "Kemampuan Verbal - Penalaran Induktif (Generalisasi Pola Data)",
       "soal": "Empat kantor pelayanan publik di sebuah provinsi dievaluasi setelah memangkas waktu tunggu antrean secara drastis:\n• Kantor 1: Menambah 2 loket fisik, jam buka tetap, menerapkan sistem antrean daring -> waktu tunggu turun 48%.\n• Kantor 2: Jumlah loket fisik tetap, memperpanjang jam buka 1 jam, menerapkan sistem antrean daring -> waktu tunggu turun 45%.\n• Kantor 3: Jumlah loket fisik tetap, jam buka tetap, menerapkan sistem antrean daring -> waktu tunggu turun 44%.\n• Kantor 4: Menambah 2 loket fisik, memperpanjang jam buka 1 jam, tanpa sistem antrean daring -> waktu tunggu hanya turun 9%.\n\nBerdasarkan pola empat kasus tersebut, generalisasi induktif yang PALING KUAT adalah...",
       "opsi": {
         "A": "Penambahan loket fisik merupakan satu-satunya faktor yang mampu menurunkan waktu tunggu pelayanan publik.",
@@ -615,7 +615,7 @@
     {
       "no": 36,
       "subtes": "TIU",
-      "topik": "Kemampuan Verbal - Penalaran Induktif (Memperkuat Argumen) [BARU 2026]",
+      "topik": "Kemampuan Verbal - Penalaran Induktif (Memperkuat Argumen)",
       "soal": "Sebuah badan penelitian menyimpulkan bahwa penerapan skema kerja hibrida (3 hari di kantor, 2 hari kerja jarak jauh) pada unit analis kebijakan meningkatkan kualitas naskah akademik yang dihasilkan dibandingkan skema kerja penuh di kantor.\n\nManakah temuan tambahan berikut yang PALING MEMPERKUAT simpulan badan penelitian tersebut?",
       "opsi": {
         "A": "Sebagian besar analis kebijakan mengaku lebih menyukai kerja jarak jauh karena dapat menghemat ongkos transportasi harian.",
@@ -632,7 +632,7 @@
     {
       "no": 37,
       "subtes": "TIU",
-      "topik": "Kemampuan Verbal - Penalaran Induktif (Melemahkan Argumen) [BARU 2026]",
+      "topik": "Kemampuan Verbal - Penalaran Induktif (Melemahkan Argumen)",
       "soal": "Pemerintah Kota Z mencatat bahwa sejak jalur khusus sepeda sepanjang 15 km diresmikan pada Januari 2026, volume kemacetan lalu lintas di pusat kota menurun sebesar 22% pada kuartal pertama. Berdasarkan data tersebut, seorang pengamat menyimpulkan bahwa pembangunan jalur sepeda merupakan penyebab utama turunnya kemacetan di pusat Kota Z.\n\nPernyataan manakah yang PALING MELEMAHKAN simpulan pengamat tersebut?",
       "opsi": {
         "A": "Biaya pemeliharaan cat marka jalur sepeda tersebut ternyata lebih tinggi 10% dari estimasi anggaran awal dinas perhubungan.",
@@ -785,7 +785,7 @@
     {
       "no": 46,
       "subtes": "TIU",
-      "topik": "Kemampuan Numerik - Deret Angka dalam Tabel 3×3 [BARU 2026]",
+      "topik": "Kemampuan Numerik - Deret Angka dalam Tabel 3×3",
       "soal": "Perhatikan tabel angka 3×3 berikut. Setiap baris mengikuti pola operasi bilangan yang sama. Bilangan yang tepat untuk menggantikan tanda '?' adalah...",
       "opsi": {
         "A": "52",
@@ -803,7 +803,7 @@
     {
       "no": 47,
       "subtes": "TIU",
-      "topik": "Kemampuan Numerik - Deret Angka dalam Matriks 3×4 [BARU 2026]",
+      "topik": "Kemampuan Numerik - Deret Angka dalam Matriks 3×4",
       "soal": "Perhatikan matriks angka berikut. Setiap baris dibentuk oleh aturan operasi bilangan yang konsisten dari kolom kiri ke kolom paling kanan. Bilangan yang tepat mengisi '?' adalah...",
       "opsi": {
         "A": "36",
@@ -839,7 +839,7 @@
     {
       "no": 49,
       "subtes": "TIU",
-      "topik": "Kemampuan Numerik - Perbandingan Kuantitatif 3 Variabel (P | Q | R) [BARU 2026]",
+      "topik": "Kemampuan Numerik - Perbandingan Kuantitatif 3 Variabel (P | Q | R)",
       "soal": "Perhatikan nilai ketiga kuantitas P, Q, dan R pada tabel berikut. Manakah pernyataan hubungan urutan yang paling tepat?",
       "opsi": {
         "A": "P < Q < R",
@@ -857,7 +857,7 @@
     {
       "no": 50,
       "subtes": "TIU",
-      "topik": "Kemampuan Numerik - Kecukupan Data Aljabar [BARU 2026]",
+      "topik": "Kemampuan Numerik - Kecukupan Data Aljabar",
       "soal": "Diketahui x dan y adalah bilangan real. Apakah x > y?\nPutuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.\n(1) x² > y²\n(2) x > 0 dan y < 0",
       "opsi": {
         "A": "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.",
@@ -874,7 +874,7 @@
     {
       "no": 51,
       "subtes": "TIU",
-      "topik": "Kemampuan Numerik - Kecukupan Data Geometri [BARU 2026]",
+      "topik": "Kemampuan Numerik - Kecukupan Data Geometri",
       "soal": "Perhatikan gambar persegi panjang ABCD dengan garis diagonal AC berikut. Berapakah luas persegi panjang ABCD tersebut?\nPutuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.\n(1) Panjang diagonal AC adalah 13 cm.\n(2) Keliling persegi panjang ABCD adalah 34 cm.",
       "opsi": {
         "A": "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.",
@@ -1110,7 +1110,7 @@
     {
       "no": 62,
       "subtes": "TIU",
-      "topik": "Kemampuan Figural - Penalaran Matriks 3×3 (Distribusi 3 Atribut) [BARU 2026]",
+      "topik": "Kemampuan Figural - Penalaran Matriks 3×3 (Distribusi 3 Atribut)",
       "soal": "Perhatikan matriks gambar 3×3 berikut. Setiap baris dan setiap kolom memuat tepat tiga bentuk berbeda, tiga warna berbeda, dan tiga motif isi berbeda. Gambar manakah yang tepat melengkapi kotak '?'?",
       "opsi": {
         "A": "Persegi hitam dengan titik putih di tengah.",
@@ -1135,7 +1135,7 @@
     {
       "no": 63,
       "subtes": "TIU",
-      "topik": "Kemampuan Figural - Penalaran Matriks 3×3 (Operasi Garis XOR) [BARU 2026]",
+      "topik": "Kemampuan Figural - Penalaran Matriks 3×3 (Operasi Garis XOR)",
       "soal": "Pada matriks 3×3 berikut, gambar pada Kolom 3 diperoleh dengan menggabungkan garis dari Kolom 1 dan Kolom 2 menggunakan aturan: garis yang muncul di KEDUA kolom akan hilang (saling menghapus), sedangkan garis yang hanya muncul di salah satu kolom tetap dipertahankan. Gambar manakah yang mengisi kotak '?'?",
       "opsi": {
         "A": "Dua garis diagonal bersilangan membentuk huruf X tanpa bingkai persegi.",
@@ -1160,7 +1160,7 @@
     {
       "no": 64,
       "subtes": "TIU",
-      "topik": "Kemampuan Figural - Penalaran Matriks 3×3 (Rotasi Bertahap Baris & Kolom) [BARU 2026]",
+      "topik": "Kemampuan Figural - Penalaran Matriks 3×3 (Rotasi Bertahap Baris & Kolom)",
       "soal": "Perhatikan matriks 3×3 berikut. Setiap bergeser satu kolom ke kanan, bangun huruf 'T' bertitik merah berputar 90° searah jarum jam; demikian pula setiap turun satu baris. Gambar manakah yang tepat mengisi kotak '?'?",
       "opsi": {
         "A": "Huruf 'T' tegak dengan palang mendatar di atas dan titik merah di ujung kaki bawah.",
@@ -1185,7 +1185,7 @@
     {
       "no": 65,
       "subtes": "TIU",
-      "topik": "Kemampuan Figural - Penalaran Matriks 3×3 (Operasi Pengurangan Titik & Bingkai) [BARU 2026]",
+      "topik": "Kemampuan Figural - Penalaran Matriks 3×3 (Operasi Pengurangan Titik & Bingkai)",
       "soal": "Pada matriks 3×3 berikut, Kolom 3 mempertahankan bingkai luar dari Kolom 1, sedangkan jumlah titik biru di dalamnya merupakan hasil pengurangan jumlah titik Kolom 1 oleh jumlah titik Kolom 2. Gambar manakah yang tepat mengisi kotak '?'?",
       "opsi": {
         "A": "Bingkai belah ketupat berisi 3 titik biru.",

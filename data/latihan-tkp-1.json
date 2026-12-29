@@ -2,7 +2,7 @@
   "id": "latihan-tkp-1",
   "judul": "Latihan Bab TKP - Paket 1 (45 Soal)",
   "kategori": "latihan_bab",
-  "deskripsi": "Latihan fokus 45 soal TKP lengkap dengan bedah peringkat skor 5 → 1.",
+  "deskripsi": "Mengenalkan pola penilaian 6 aspek resmi TKP: Pelayanan Publik, Jejaring Kerja, Sosial Budaya, TIK, Profesionalisme, dan Anti Radikalisme.",
   "durasi_menit": 40,
   "jumlah_soal": 45,
   "soal": [
@@ -273,7 +273,7 @@
     {
       "no": 12,
       "subtes": "TKP",
-      "topik": "Pelayanan Publik - Dilema Transparansi Krisis vs Kepanikan Publik [LEVEL EKSTREM]",
+      "topik": "Pelayanan Publik - Dilema Transparansi Krisis vs Kepanikan Publik",
       "soal": "Anda mengetahui ada celah kesalahan kalkulasi pada sistem antrean subsidi pangan daerah yang membuat sekitar 3% pendaftar berhak sempat terlewat dari daftar tahap pertama. Pengumuman baru saja tayang 15 menit lalu dan belum ada warga yang menyadari. Atasan meminta agar perbaikan dilakukan diam-diam pada tahap kedua bulan depan agar tidak memicu kegaduhan. Sikap Anda yang paling tepat adalah...",
       "opsi": {
         "E": "Menyampaikan data 3% warga terdampak kepada atasan dengan opsi rilis pembaruan daftar resmi hari ini agar hak warga tetap terpenuhi secara transparan dan tertib.",
@@ -849,7 +849,7 @@
     {
       "no": 36,
       "subtes": "TKP",
-      "topik": "Profesionalisme - Dilema Loyalitas Tim vs Akuntabilitas Audit [LEVEL EKSTREM]",
+      "topik": "Profesionalisme - Dilema Loyalitas Tim vs Akuntabilitas Audit",
       "soal": "Menjelang audit kinerja tahunan, ketua tim Anda meminta agar dokumen bukti kegiatan yang sebenarnya terlaksana terlambat dua pekan diberi tanggal mundur agar serapan triwulan terlihat rapi, dengan alasan substansi kegiatan tetap tuntas dan demi melindungi tunjangan kinerja seluruh anggota tim. Sikap Anda adalah...",
       "opsi": {
         "C": "Menolak perubahan tanggal secara santun namun tegas, lalu membantu menyusun catatan penjelasan objektif mengenai kendala riil keterlambatan sebagai lampiran audit yang akuntabel.",
